@@ -28,6 +28,7 @@ export interface SpeechControllerState {
   replay: () => void;
   setRate: (rate: SpeechRate) => void;
   setVoiceURI: (voiceURI: string) => void;
+  replacePrefs: (next: AudioPreferences) => void;
   clearWarning: () => void;
 }
 
@@ -246,6 +247,10 @@ export function useSpeech(): SpeechControllerState {
     setPrefs((prev) => ({ ...prev, voiceURI }));
   }, []);
 
+  const replacePrefs = useCallback((next: AudioPreferences) => {
+    setPrefs(next);
+  }, []);
+
   const clearWarning = useCallback(() => setWarning(null), []);
 
   return {
@@ -268,6 +273,7 @@ export function useSpeech(): SpeechControllerState {
     replay,
     setRate,
     setVoiceURI,
+    replacePrefs,
     clearWarning,
   };
 }

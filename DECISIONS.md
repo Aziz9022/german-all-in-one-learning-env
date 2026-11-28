@@ -31,3 +31,7 @@
 ## 8. Honest Mastery Tracking & Structured Mistake Feedback (Phase 6)
 - **Decision:** Compute chapter readiness (`unread`, `read`, `practised`, `understood_provisionally`, `needs_revision`) strictly from reading + latest exercise outcomes, never from page views alone, and surface a structured 5-part explanation on every incorrect answer without gamification, scores, or streak UI.
 - **Reason:** Preserves genuine comprehension over superficial completion metrics and keeps revision grounded in specific grammatical reasoning.
+
+## 9. IndexedDB Primary Persistence & Privacy-Safe Personal Backups (Phase 7)
+- **Decision:** Use a zero-dependency native `IndexedDB` wrapper (`german-all-in-one-db`) paired with synchronous `localStorage` fallback for instant boot, and define a strict `schemaVersion: 1` JSON backup format (`LearningBackupV1`) containing only learner state (never copyrighted book HTML).
+- **Reason:** Avoids `localStorage` size limits when caching extracted chapters/segments offline, ensures lossless upgrade from Phases 2–6, and allows safe cross-device backup/restore without redistributing publisher text.

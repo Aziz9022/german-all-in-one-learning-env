@@ -1,5 +1,6 @@
 import {
   Bookmark,
+  Database,
   Layers,
   Library,
   Maximize2,
@@ -22,6 +23,7 @@ interface TopBarProps {
   notesOpen: boolean;
   vocabOpen: boolean;
   vocabCount: number;
+  backupOpen: boolean;
   referenceOpen: boolean;
   audioOpen: boolean;
   audioRate: number;
@@ -33,6 +35,7 @@ interface TopBarProps {
   onToggleBookmark: () => void;
   onToggleNotes: () => void;
   onToggleVocab: () => void;
+  onToggleBackup: () => void;
   onToggleTypography: () => void;
   onToggleDistractionFree: () => void;
 }
@@ -48,6 +51,7 @@ export function TopBar({
   notesOpen,
   vocabOpen,
   vocabCount,
+  backupOpen,
   referenceOpen,
   audioOpen,
   audioRate,
@@ -59,6 +63,7 @@ export function TopBar({
   onToggleBookmark,
   onToggleNotes,
   onToggleVocab,
+  onToggleBackup,
   onToggleTypography,
   onToggleDistractionFree,
 }: TopBarProps) {
@@ -223,6 +228,18 @@ export function TopBar({
         >
           <Type className="h-4 w-4" />
           <span className="hidden sm:inline">Aa</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={onToggleBackup}
+          aria-pressed={backupOpen}
+          className="inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-xs transition-colors hover:bg-black/5 dark:hover:bg-white/5"
+          style={{ color: backupOpen ? 'var(--accent)' : 'var(--text-secondary)' }}
+          aria-label="Local persistence and backup"
+          title="Local Storage & Backup"
+        >
+          <Database className="h-4 w-4" />
         </button>
 
         <button

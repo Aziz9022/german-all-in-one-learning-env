@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { BookOpen } from 'lucide-react';
 import type {
+  BackupImportMode,
   BookmarkRecord,
   BookToc,
   ChapterDocument,
@@ -8,6 +9,8 @@ import type {
   ExerciseAttemptRecord,
   ExerciseItem,
   GermanSegment,
+  LearningBackupData,
+  LearningBackupV1,
   LexiconEntry,
   NoteRecord,
   ReadingLocation,
@@ -20,6 +23,7 @@ import type {
   VerbEntry,
 } from './types/book';
 import {
+  loadAudioPrefs,
   loadBookmarks,
   loadExerciseAttempts,
   loadLastLocation,
@@ -38,7 +42,19 @@ import {
   saveSavedVocab,
   saveTypographyPrefs,
   saveUiPrefs,
+  writeLocalSnapshotToLocalStorage,
 } from './utils/storage';
+import {
+  hydrateOrMigrateLearningData,
+  idbCacheChapter,
+  idbCacheSegments,
+  idbGetCachedChapter,
+  idbGetCachedSegments,
+  idbGetImportedBootData,
+  persistFullLearningData,
+  type ImportedBookBundle,
+} from './utils/db';
+import { mergeLearningData } from './utils/backup';
 import { lookupWordLocally } from './utils/lookup';
 import {
   advanceSrsState,
@@ -59,6 +75,7 @@ import { AudioPopover } from './components/AudioPopover';
 import { AudioMiniBar } from './components/AudioMiniBar';
 import { SectionPractice } from './components/SectionPractice';
 import { VocabularyDrawer } from './components/VocabularyDrawer';
+import { DataBackupModal } from './components/DataBackupModal';
 
 const FONT_STACKS: Record<TypographyPreferences['fontFamily'], string> = {
   system: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
@@ -107,6 +124,7 @@ export function App() {
   const [typographyOpen, setTypographyOpen] = useState(false);
   const [notesOpen, setNotesOpen] = useState(false);
   const [vocabOpen, setVocabOpen] = useState(false);
+  const [backupOpen, setBackupOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [audioOpen, setAudioOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -164,6 +182,48 @@ export function App() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
+  // Hydrate or migrate localStorage learning state into IndexedDB on startup
+  useEffect(() => {
+    let cancelled = false;
+    const localSnapshot: LearningBackupData = {
+      lastLocation: loadLastLocation(),
+      typography: loadTypographyPrefs(),
+      ui: loadUiPrefs(),
+      audio: loadAudioPrefs(),
+      bookmarks: loadBookmarks(),
+      notes: loadNotes(),
+      readSections: loadReadSections(),
+      savedVocab: loadSavedVocab(),
+      savedSentences: loadSavedSentences(),
+      exerciseAttempts: loadExerciseAttempts(),
+    };
+    hydrateOrMigrateLearningData(localSnapshot).then((hydrated) => {
+      if (cancelled || !hydrated) return;
+      writeLocalSnapshotToLocalStorage(hydrated);
+      const locChanged =
+        hydrated.lastLocation.chapterId !== localSnapshot.lastLocation.chapterId ||
+        hydrated.lastLocation.anchor !== localSnapshot.lastLocation.anchor;
+      if (locChanged) {
+        setLocation(hydrated.lastLocation);
+        setScrollRequest((prev) => ({ anchor: hydrated.lastLocation.anchor, seq: prev.seq + 1 }));
+      }
+      setTypography(hydrated.typography);
+      setUi(hydrated.ui);
+      speech.replacePrefs(hydrated.audio);
+      setBookmarks(hydrated.bookmarks);
+      setNotes(hydrated.notes);
+      setReadSections(hydrated.readSections);
+      setSavedVocab(hydrated.savedVocab);
+      setSavedSentences(hydrated.savedSentences);
+      setExerciseAttempts(hydrated.exerciseAttempts);
+    });
+    return () => {
+      cancelled = true;
+    };
+    // Run once on initial mount
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // Load TOC, compact global search index, Appendix A verbs & unified lexicon on startup
   useEffect(() => {
     let cancelled = false;
@@ -175,20 +235,30 @@ export function App() {
           fetch('/local-book-data/verbs.json'),
           fetch('/local-book-data/lexicon.json'),
         ]);
-        if (!tocRes.ok) throw new Error(`Failed to load TOC (${tocRes.status})`);
-        const tocData = (await tocRes.json()) as BookToc;
-        const idxData = idxRes.ok ? ((await idxRes.json()) as SearchIndexDocument) : { entries: [] };
-        const verbsData = verbsRes.ok ? ((await verbsRes.json()) as { verbs: VerbEntry[] }) : { verbs: [] };
-        const lexData = lexRes.ok ? ((await lexRes.json()) as { entries: LexiconEntry[] }) : { entries: [] };
-        if (cancelled) return;
-        setToc(tocData);
-        setSearchIndex(idxData);
-        setVerbs(verbsData.verbs ?? []);
-        setLexicon(lexData.entries ?? []);
-      } catch (err) {
-        if (!cancelled) {
-          setLoadError(err instanceof Error ? err.message : 'Unable to load local book data.');
+        if (tocRes.ok) {
+          const tocData = (await tocRes.json()) as BookToc;
+          const idxData = idxRes.ok ? ((await idxRes.json()) as SearchIndexDocument) : { entries: [] };
+          const verbsData = verbsRes.ok ? ((await verbsRes.json()) as { verbs: VerbEntry[] }) : { verbs: [] };
+          const lexData = lexRes.ok ? ((await lexRes.json()) as { entries: LexiconEntry[] }) : { entries: [] };
+          if (cancelled) return;
+          setToc(tocData);
+          setSearchIndex(idxData);
+          setVerbs(verbsData.verbs ?? []);
+          setLexicon(lexData.entries ?? []);
+          return;
         }
+        throw new Error(`Failed to load TOC (${tocRes.status})`);
+      } catch (err) {
+        const imported = await idbGetImportedBootData();
+        if (cancelled) return;
+        if (imported.toc) {
+          setToc(imported.toc);
+          setSearchIndex(imported.searchIndex ?? { entries: [] });
+          setVerbs(imported.verbs ?? []);
+          setLexicon(imported.lexicon ?? []);
+          return;
+        }
+        setLoadError(err instanceof Error ? err.message : 'Unable to load local book data.');
       }
     }
     boot();
@@ -197,7 +267,7 @@ export function App() {
     };
   }, []);
 
-  // Lazy-load active chapter + its structured segments on demand and cache in memory
+  // Lazy-load active chapter + its structured segments (with IndexedDB offline cache)
   useEffect(() => {
     if (!toc || (loadedChapters[location.chapterId] && loadedSegments[location.chapterId])) return;
     let cancelled = false;
@@ -205,19 +275,39 @@ export function App() {
       setLoadingChapterId(location.chapterId);
     }
 
-    Promise.all([
-      loadedChapters[location.chapterId]
-        ? Promise.resolve(loadedChapters[location.chapterId])
-        : fetch(`/local-book-data/chapters/${location.chapterId}.json`).then((res) => {
-            if (!res.ok) throw new Error(`Failed to load chapter ${location.chapterId} (${res.status})`);
-            return res.json() as Promise<ChapterDocument>;
-          }),
-      loadedSegments[location.chapterId]
-        ? Promise.resolve(null)
-        : fetch(`/local-book-data/segments/${location.chapterId}.json`)
-            .then((res) => (res.ok ? (res.json() as Promise<ChapterSegmentsDocument>) : null))
-            .catch(() => null),
-    ])
+    const loadChapter = async (): Promise<ChapterDocument> => {
+      if (loadedChapters[location.chapterId]) return loadedChapters[location.chapterId];
+      try {
+        const res = await fetch(`/local-book-data/chapters/${location.chapterId}.json`);
+        if (res.ok) {
+          const doc = (await res.json()) as ChapterDocument;
+          void idbCacheChapter(doc);
+          return doc;
+        }
+      } catch {
+        // Fallback cleanly to IndexedDB offline cache below
+      }
+      const cached = await idbGetCachedChapter(location.chapterId);
+      if (cached) return cached;
+      throw new Error(`Failed to load chapter ${location.chapterId}`);
+    };
+
+    const loadSegs = async (): Promise<ChapterSegmentsDocument | null> => {
+      if (loadedSegments[location.chapterId]) return null;
+      try {
+        const res = await fetch(`/local-book-data/segments/${location.chapterId}.json`);
+        if (res.ok) {
+          const doc = (await res.json()) as ChapterSegmentsDocument;
+          void idbCacheSegments(doc);
+          return doc;
+        }
+      } catch {
+        // Fallback cleanly to IndexedDB offline cache below
+      }
+      return idbGetCachedSegments(location.chapterId);
+    };
+
+    Promise.all([loadChapter(), loadSegs()])
       .then(([chData, segDoc]) => {
         if (cancelled) return;
         setLoadedChapters((prev) => ({ ...prev, [chData.id]: chData }));
@@ -614,6 +704,83 @@ export function App() {
     [],
   );
 
+  const currentBackupData = useMemo<LearningBackupData>(
+    () => ({
+      lastLocation: location,
+      typography,
+      ui,
+      audio: speech.prefs,
+      bookmarks,
+      notes,
+      readSections,
+      savedVocab,
+      savedSentences,
+      exerciseAttempts,
+    }),
+    [
+      location,
+      typography,
+      ui,
+      speech.prefs,
+      bookmarks,
+      notes,
+      readSections,
+      savedVocab,
+      savedSentences,
+      exerciseAttempts,
+    ],
+  );
+
+  const handleRestoreBackup = useCallback(
+    (backup: LearningBackupV1, mode: BackupImportMode) => {
+      const next =
+        mode === 'merge'
+          ? mergeLearningData(currentBackupData, backup.data)
+          : backup.data;
+      writeLocalSnapshotToLocalStorage(next);
+      void persistFullLearningData(next);
+      setBookmarks(next.bookmarks);
+      setNotes(next.notes);
+      setReadSections(next.readSections);
+      setSavedVocab(next.savedVocab);
+      setSavedSentences(next.savedSentences);
+      setExerciseAttempts(next.exerciseAttempts);
+      if (mode === 'replace') {
+        setTypography(next.typography);
+        setUi(next.ui);
+        speech.replacePrefs(next.audio);
+        setLocation(next.lastLocation);
+        setScrollRequest((prev) => ({
+          anchor: next.lastLocation.anchor,
+          seq: prev.seq + 1,
+        }));
+      }
+    },
+    [currentBackupData, speech],
+  );
+
+  const handleImportedBookBundle = useCallback((bundle: ImportedBookBundle) => {
+    setToc(bundle.toc);
+    if (bundle.searchIndex) setSearchIndex(bundle.searchIndex);
+    if (bundle.verbs) setVerbs(bundle.verbs);
+    if (bundle.lexicon) setLexicon(bundle.lexicon);
+    if (Array.isArray(bundle.chapters)) {
+      const chMap: Record<string, ChapterDocument> = {};
+      for (const c of bundle.chapters) chMap[c.id] = c;
+      setLoadedChapters((prev) => ({ ...prev, ...chMap }));
+    }
+    if (Array.isArray(bundle.segments)) {
+      const segMapByCh: Record<string, Record<string, GermanSegment>> = {};
+      for (const doc of bundle.segments) {
+        const inner: Record<string, GermanSegment> = {};
+        for (const s of doc.segments) inner[s.id] = s;
+        segMapByCh[doc.chapterId] = inner;
+      }
+      setLoadedSegments((prev) => ({ ...prev, ...segMapByCh }));
+    }
+    setLoadError(null);
+  }, []);
+
   if (loadError) {
     return (
       <div className="flex min-h-screen items-center justify-center p-6">
@@ -670,6 +837,7 @@ export function App() {
           notesOpen={notesOpen}
           vocabOpen={vocabOpen}
           vocabCount={savedVocab.length + savedSentences.length}
+          backupOpen={backupOpen}
           referenceOpen={referenceState.open}
           audioOpen={audioOpen}
           audioRate={speech.prefs.rate}
@@ -697,6 +865,7 @@ export function App() {
             setNotesOpen(false);
             setVocabOpen((v) => !v);
           }}
+          onToggleBackup={() => setBackupOpen((v) => !v)}
           onToggleTypography={() => setTypographyOpen((v) => !v)}
           onToggleDistractionFree={() =>
             setUi((prev) => ({ ...prev, distractionFree: !prev.distractionFree }))
@@ -858,6 +1027,15 @@ export function App() {
           speech={speech}
           onJumpToTextbook={(chId, anchor) => navigateTo(chId, anchor)}
           onClose={() => setReferenceState((prev) => ({ ...prev, open: false }))}
+        />
+      )}
+
+      {backupOpen && (
+        <DataBackupModal
+          currentData={currentBackupData}
+          onRestoreBackup={handleRestoreBackup}
+          onImportedBookBundle={handleImportedBookBundle}
+          onClose={() => setBackupOpen(false)}
         />
       )}
     </div>

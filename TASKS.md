@@ -28,9 +28,13 @@
   - Built inline `SectionPractice` inside `ChapterReader` (`src/data/exercises.ts` — 22 exercises covering multiple choice, fill-in-the-blank, article identification, verb conjugation, sentence ordering, error correction, listening via TTS, and word matching) with mandatory **5-part mistake explanations** on wrong answers and direct links to the integrated Grammar Reference.
   - Implemented honest concept/chapter mastery tracking (`src/utils/srs.ts`: `unread`, `read`, `practised`, `understood_provisionally`, `needs_revision`) driven strictly by reading + exercise performance (zero scores, streaks, or badges).
   - Built `VocabularyDrawer` (`TopBar` -> `Vocab`) supporting saved words (with personal notes, gender/plural, pronunciation, and source links), saved sentences, and distraction-free spaced-repetition revision (`German → English`, `English → German`, `Needs Review`, `Sentences`).
+- **Phase 7 — IndexedDB Persistence & JSON Backup/Restore:**
+  - Built native `IndexedDB` persistence layer (`src/utils/db.ts`, database `german-all-in-one-db`, stores `kv`, `bookmarks`, `notes`, `vocab`, `sentences`, `chapters`, `segments`) with automatic one-time migration from existing `localStorage` data, boot hydration, and offline caching of fetched chapters/segments.
+  - Built versioned personal backup utilities (`src/utils/backup.ts`, `LearningBackupV1` schema) with strict JSON validation (`validateLearningBackupJson`), non-destructive `mergeLearningData`, and optional local textbook bundle import into IndexedDB (`idbImportBookBundle`).
+  - Added `DataBackupModal` (`src/components/DataBackupModal.tsx`) accessible from the `TopBar` database icon button for live IndexedDB status inspection, JSON export, merge/replace restore with preview, and offline textbook bundle import.
 
 ## Current Task
-- Awaiting user approval to begin **Phase 7 — IndexedDB Persistence & JSON Backup/Restore**.
+- Awaiting user approval to begin **Phase 8 — Full Textbook Processing & Content Audit**.
 
 ## Pending Tasks
 - **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.

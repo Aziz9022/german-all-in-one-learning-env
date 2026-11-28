@@ -2,6 +2,7 @@ import type {
   AudioPreferences,
   BookmarkRecord,
   ExerciseAttemptRecord,
+  LearningBackupData,
   NoteRecord,
   ReadingLocation,
   SavedSentenceItem,
@@ -10,6 +11,13 @@ import type {
   TypographyPreferences,
   UiPreferences,
 } from '../types/book';
+import {
+  idbSetKv,
+  idbSyncBookmarks,
+  idbSyncNotes,
+  idbSyncSentences,
+  idbSyncVocab,
+} from './db';
 
 const KEYS = {
   typography: 'gd_typography_v1',
@@ -78,6 +86,7 @@ export function loadTypographyPrefs(): TypographyPreferences {
 
 export function saveTypographyPrefs(prefs: TypographyPreferences): void {
   writeJson(KEYS.typography, prefs);
+  void idbSetKv('typography', prefs);
 }
 
 export function loadUiPrefs(): UiPreferences {
@@ -87,6 +96,7 @@ export function loadUiPrefs(): UiPreferences {
 
 export function saveUiPrefs(prefs: UiPreferences): void {
   writeJson(KEYS.ui, prefs);
+  void idbSetKv('ui', prefs);
 }
 
 export function loadBookmarks(): BookmarkRecord[] {
@@ -95,6 +105,7 @@ export function loadBookmarks(): BookmarkRecord[] {
 
 export function saveBookmarks(items: BookmarkRecord[]): void {
   writeJson(KEYS.bookmarks, items);
+  void idbSyncBookmarks(items);
 }
 
 export function loadNotes(): NoteRecord[] {
@@ -103,6 +114,7 @@ export function loadNotes(): NoteRecord[] {
 
 export function saveNotes(items: NoteRecord[]): void {
   writeJson(KEYS.notes, items);
+  void idbSyncNotes(items);
 }
 
 export function loadReadSections(): Record<string, boolean> {
@@ -111,6 +123,7 @@ export function loadReadSections(): Record<string, boolean> {
 
 export function saveReadSections(map: Record<string, boolean>): void {
   writeJson(KEYS.readSections, map);
+  void idbSetKv('readSections', map);
 }
 
 export function loadLastLocation(): ReadingLocation {
@@ -119,6 +132,7 @@ export function loadLastLocation(): ReadingLocation {
 
 export function saveLastLocation(loc: ReadingLocation): void {
   writeJson(KEYS.lastLocation, loc);
+  void idbSetKv('lastLocation', loc);
 }
 
 export function loadAudioPrefs(): AudioPreferences {
@@ -135,6 +149,7 @@ export function loadAudioPrefs(): AudioPreferences {
 
 export function saveAudioPrefs(prefs: AudioPreferences): void {
   writeJson(KEYS.audio, prefs);
+  void idbSetKv('audio', prefs);
 }
 
 export function loadSavedVocab(): SavedVocabItem[] {
@@ -143,6 +158,7 @@ export function loadSavedVocab(): SavedVocabItem[] {
 
 export function saveSavedVocab(items: SavedVocabItem[]): void {
   writeJson(KEYS.vocab, items);
+  void idbSyncVocab(items);
 }
 
 export function loadSavedSentences(): SavedSentenceItem[] {
@@ -151,6 +167,7 @@ export function loadSavedSentences(): SavedSentenceItem[] {
 
 export function saveSavedSentences(items: SavedSentenceItem[]): void {
   writeJson(KEYS.savedSentences, items);
+  void idbSyncSentences(items);
 }
 
 export function loadExerciseAttempts(): Record<string, ExerciseAttemptRecord> {
@@ -159,4 +176,18 @@ export function loadExerciseAttempts(): Record<string, ExerciseAttemptRecord> {
 
 export function saveExerciseAttempts(map: Record<string, ExerciseAttemptRecord>): void {
   writeJson(KEYS.exerciseAttempts, map);
+  void idbSetKv('exerciseAttempts', map);
+}
+
+export function writeLocalSnapshotToLocalStorage(data: LearningBackupData): void {
+  writeJson(KEYS.lastLocation, data.lastLocation);
+  writeJson(KEYS.typography, data.typography);
+  writeJson(KEYS.ui, data.ui);
+  writeJson(KEYS.audio, data.audio);
+  writeJson(KEYS.bookmarks, data.bookmarks);
+  writeJson(KEYS.notes, data.notes);
+  writeJson(KEYS.readSections, data.readSections);
+  writeJson(KEYS.vocab, data.savedVocab);
+  writeJson(KEYS.savedSentences, data.savedSentences);
+  writeJson(KEYS.exerciseAttempts, data.exerciseAttempts);
 }

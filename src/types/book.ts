@@ -323,3 +323,33 @@ export interface GrammarTopic {
     explanation: string;
   };
 }
+
+export interface LearningBackupData {
+  lastLocation: ReadingLocation;
+  typography: TypographyPreferences;
+  ui: UiPreferences;
+  audio: AudioPreferences;
+  bookmarks: BookmarkRecord[];
+  notes: NoteRecord[];
+  readSections: Record<string, boolean>;
+  savedVocab: SavedVocabItem[];
+  savedSentences: SavedSentenceItem[];
+  exerciseAttempts: Record<string, ExerciseAttemptRecord>;
+}
+
+export interface LearningBackupV1 {
+  schemaVersion: 1;
+  app: 'german-all-in-one-reader';
+  exportedAt: string;
+  data: LearningBackupData;
+}
+
+export type BackupImportMode = 'merge' | 'replace';
+
+export interface PersistenceSummary {
+  indexedDbAvailable: boolean;
+  dbName: string;
+  cachedChapterCount: number;
+  cachedSegmentChapterCount: number;
+  importedBundleStored: boolean;
+}
