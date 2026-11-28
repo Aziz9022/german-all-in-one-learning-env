@@ -1,0 +1,108 @@
+import type {
+  BookmarkRecord,
+  NoteRecord,
+  ReadingLocation,
+  TypographyPreferences,
+  UiPreferences,
+} from '../types/book';
+
+const KEYS = {
+  typography: 'gd_typography_v1',
+  ui: 'gd_ui_v1',
+  bookmarks: 'gd_bookmarks_v1',
+  notes: 'gd_notes_v1',
+  readSections: 'gd_read_sections_v1',
+  lastLocation: 'gd_last_location_v1',
+} as const;
+
+export const DEFAULT_TYPOGRAPHY: TypographyPreferences = {
+  fontSize: 105,
+  fontFamily: 'serif',
+  lineHeight: 1.7,
+  paragraphSpacing: 'comfortable',
+  contentWidth: 'medium',
+  theme: 'system',
+};
+
+export const DEFAULT_UI: UiPreferences = {
+  sidebarOpen: true,
+  distractionFree: false,
+};
+
+export const DEFAULT_LOCATION: ReadingLocation = {
+  chapterId: '05_9781118491409-bk01ch01',
+  anchor: 'a1',
+};
+
+function readJson<T>(key: string, fallback: T): T {
+  try {
+    const raw = localStorage.getItem(key);
+    if (!raw) return fallback;
+    return JSON.parse(raw) as T;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeJson<T>(key: string, value: T): void {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    // Ignore storage quota errors cleanly
+  }
+}
+
+export function loadTypographyPrefs(): TypographyPreferences {
+  const saved = readJson<Partial<TypographyPreferences>>(KEYS.typography, {});
+  return {
+    ...DEFAULT_TYPOGRAPHY,
+    ...saved,
+    fontSize: Math.min(160, Math.max(80, Number(saved.fontSize ?? DEFAULT_TYPOGRAPHY.fontSize))),
+    lineHeight: Math.min(2.0, Math.max(1.4, Number(saved.lineHeight ?? DEFAULT_TYPOGRAPHY.lineHeight))),
+  };
+}
+
+export function saveTypographyPrefs(prefs: TypographyPreferences): void {
+  writeJson(KEYS.typography, prefs);
+}
+
+export function loadUiPrefs(): UiPreferences {
+  const saved = readJson<Partial<UiPreferences>>(KEYS.ui, {});
+  return { ...DEFAULT_UI, ...saved };
+}
+
+export function saveUiPrefs(prefs: UiPreferences): void {
+  writeJson(KEYS.ui, prefs);
+}
+
+export function loadBookmarks(): BookmarkRecord[] {
+  return readJson<BookmarkRecord[]>(KEYS.bookmarks, []);
+}
+
+export function saveBookmarks(items: BookmarkRecord[]): void {
+  writeJson(KEYS.bookmarks, items);
+}
+
+export function loadNotes(): NoteRecord[] {
+  return readJson<NoteRecord[]>(KEYS.notes, []);
+}
+
+export function saveNotes(items: NoteRecord[]): void {
+  writeJson(KEYS.notes, items);
+}
+
+export function loadReadSections(): Record<string, boolean> {
+  return readJson<Record<string, boolean>>(KEYS.readSections, {});
+}
+
+export function saveReadSections(map: Record<string, boolean>): void {
+  writeJson(KEYS.readSections, map);
+}
+
+export function loadLastLocation(): ReadingLocation {
+  return readJson<ReadingLocation>(KEYS.lastLocation, DEFAULT_LOCATION);
+}
+
+export function saveLastLocation(loc: ReadingLocation): void {
+  writeJson(KEYS.lastLocation, loc);
+}

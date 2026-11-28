@@ -1,0 +1,465 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { BookOpen } from 'lucide-react';
+import type {
+  BookmarkRecord,
+  BookToc,
+  ChapterDocument,
+  NoteRecord,
+  ReadingLocation,
+  TocChapter,
+  TypographyPreferences,
+  UiPreferences,
+} from './types/book';
+import {
+  loadBookmarks,
+  loadLastLocation,
+  loadNotes,
+  loadReadSections,
+  loadTypographyPrefs,
+  loadUiPrefs,
+  saveBookmarks,
+  saveLastLocation,
+  saveNotes,
+  saveReadSections,
+  saveTypographyPrefs,
+  saveUiPrefs,
+} from './utils/storage';
+import { Sidebar } from './components/Sidebar';
+import { TopBar } from './components/TopBar';
+import { ChapterReader } from './components/ChapterReader';
+import { TypographyPopover } from './components/TypographyPopover';
+import { NotesDrawer } from './components/NotesDrawer';
+import { SearchModal } from './components/SearchModal';
+
+const FONT_STACKS: Record<TypographyPreferences['fontFamily'], string> = {
+  system: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+  sans: '"Inter", "Segoe UI", Arial, Helvetica, sans-serif',
+  serif: 'Georgia, Cambria, "Times New Roman", Times, serif',
+};
+
+const PARA_SPACINGS: Record<TypographyPreferences['paragraphSpacing'], string> = {
+  compact: '0.65rem',
+  comfortable: '1.05rem',
+  spacious: '1.5rem',
+};
+
+const CONTENT_WIDTHS: Record<TypographyPreferences['contentWidth'], string> = {
+  narrow: '58ch',
+  medium: '72ch',
+  wide: '88ch',
+};
+
+export function App() {
+  const [toc, setToc] = useState<BookToc | null>(null);
+  const [loadedChapters, setLoadedChapters] = useState<Record<string, ChapterDocument>>({});
+  const [location, setLocation] = useState<ReadingLocation>(loadLastLocation);
+  const [scrollRequest, setScrollRequest] = useState<{ anchor: string; seq: number }>(() => ({
+    anchor: loadLastLocation().anchor,
+    seq: 0,
+  }));
+  const [pendingUnavailable, setPendingUnavailable] = useState<TocChapter | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
+
+  const [typography, setTypography] = useState<TypographyPreferences>(loadTypographyPrefs);
+  const [ui, setUi] = useState<UiPreferences>(loadUiPrefs);
+  const [bookmarks, setBookmarks] = useState<BookmarkRecord[]>(loadBookmarks);
+  const [notes, setNotes] = useState<NoteRecord[]>(loadNotes);
+  const [readSections, setReadSections] = useState<Record<string, boolean>>(loadReadSections);
+
+  const [typographyOpen, setTypographyOpen] = useState(false);
+  const [notesOpen, setNotesOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  // Apply global CSS typography variables & Light/Dark/System theme
+  useEffect(() => {
+    const root = document.documentElement;
+    root.style.setProperty('--reader-font-size', `${typography.fontSize}%`);
+    root.style.setProperty('--reader-font-family', FONT_STACKS[typography.fontFamily]);
+    root.style.setProperty('--reader-line-height', String(typography.lineHeight));
+    root.style.setProperty('--reader-para-spacing', PARA_SPACINGS[typography.paragraphSpacing]);
+    root.style.setProperty('--reader-max-width', CONTENT_WIDTHS[typography.contentWidth]);
+
+    const applyTheme = () => {
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark =
+        typography.theme === 'dark' || (typography.theme === 'system' && prefersDark);
+      root.classList.toggle('dark', isDark);
+    };
+
+    applyTheme();
+    saveTypographyPrefs(typography);
+
+    if (typography.theme === 'system') {
+      const mq = window.matchMedia('(prefers-color-scheme: dark)');
+      mq.addEventListener('change', applyTheme);
+      return () => mq.removeEventListener('change', applyTheme);
+    }
+  }, [typography]);
+
+  useEffect(() => {
+    saveUiPrefs(ui);
+  }, [ui]);
+
+  useEffect(() => {
+    saveLastLocation(location);
+  }, [location]);
+
+  // Ctrl+K shortcut for search
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen(true);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  // Load TOC and preload sample chapters for fast search/navigation
+  useEffect(() => {
+    let cancelled = false;
+    async function boot() {
+      try {
+        const res = await fetch('/local-book-data/toc.json');
+        if (!res.ok) throw new Error(`Failed to load TOC (${res.status})`);
+        const data = (await res.json()) as BookToc;
+        if (cancelled) return;
+        setToc(data);
+
+        // Preload the Phase 2 sample chapters
+        const entries = await Promise.all(
+          data.sampleChapters.map(async (id) => {
+            const chRes = await fetch(`/local-book-data/chapters/${id}.json`);
+            if (!chRes.ok) throw new Error(`Failed to load chapter ${id}`);
+            const chData = (await chRes.json()) as ChapterDocument;
+            return [id, chData] as const;
+          }),
+        );
+        if (cancelled) return;
+        setLoadedChapters(Object.fromEntries(entries));
+      } catch (err) {
+        if (!cancelled) {
+          setLoadError(err instanceof Error ? err.message : 'Unable to load local book data.');
+        }
+      }
+    }
+    boot();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const currentChapter = loadedChapters[location.chapterId] ?? null;
+
+  const currentMeta = useMemo(() => {
+    if (!toc) return { bookTitle: '', chapterTitle: '', chapter: null as TocChapter | null };
+    for (const b of toc.books) {
+      const ch = b.chapters.find((c) => c.id === location.chapterId);
+      if (ch) {
+        return { bookTitle: b.title, chapterTitle: ch.title, chapter: ch };
+      }
+    }
+    return { bookTitle: toc.bookTitle, chapterTitle: '', chapter: null };
+  }, [toc, location.chapterId]);
+
+  const currentSectionTitle = useMemo(() => {
+    const sec = currentChapter?.sections.find((s) => s.anchor === location.anchor);
+    return sec?.title || currentChapter?.title || currentMeta.chapterTitle;
+  }, [currentChapter, location.anchor, currentMeta.chapterTitle]);
+
+  const sectionIndex = useMemo(() => {
+    if (!currentChapter || currentChapter.sections.length === 0) return -1;
+    return currentChapter.sections.findIndex((s) => s.anchor === location.anchor);
+  }, [currentChapter, location.anchor]);
+
+  const sectionProgressText = useMemo(() => {
+    if (!currentChapter || currentChapter.sections.length === 0) return '';
+    if (sectionIndex < 0) return `Intro · ${currentChapter.sections.length} sections`;
+    return `Section ${sectionIndex + 1} of ${currentChapter.sections.length}`;
+  }, [currentChapter, sectionIndex]);
+
+  const navigateTo = useCallback(
+    (chapterId: string, anchor = 'a1') => {
+      if (!toc) return;
+      for (const b of toc.books) {
+        const ch = b.chapters.find((c) => c.id === chapterId);
+        if (ch) {
+          if (!ch.available) {
+            setPendingUnavailable(ch);
+            setMobileMenuOpen(false);
+            return;
+          }
+          setPendingUnavailable(null);
+          setLocation({ chapterId, anchor });
+          setScrollRequest((prev) => ({ anchor, seq: prev.seq + 1 }));
+          setMobileMenuOpen(false);
+          return;
+        }
+      }
+    },
+    [toc],
+  );
+
+  // Previous and Next section/chapter navigation across available sample chapters
+  const { prevTarget, nextTarget } = useMemo(() => {
+    if (!toc || !currentChapter) return { prevTarget: null, nextTarget: null };
+
+    const availableChapters: TocChapter[] = [];
+    for (const b of toc.books) {
+      for (const ch of b.chapters) {
+        if (ch.available) availableChapters.push(ch);
+      }
+    }
+    const chPos = availableChapters.findIndex((c) => c.id === currentChapter.id);
+    const sections = currentChapter.sections;
+    const secPos = sectionIndex >= 0 ? sectionIndex : 0;
+
+    let prev: { label: string; onClick: () => void } | null = null;
+    if (sections.length > 0 && secPos > 0) {
+      const targetSec = sections[secPos - 1];
+      prev = {
+        label: `Prev: ${targetSec.title}`,
+        onClick: () => navigateTo(currentChapter.id, targetSec.anchor),
+      };
+    } else if (chPos > 0) {
+      const prevCh = availableChapters[chPos - 1];
+      const lastAnchor = prevCh.sections[prevCh.sections.length - 1]?.anchor ?? 'a1';
+      prev = {
+        label: `Prev Chapter: ${prevCh.title}`,
+        onClick: () => navigateTo(prevCh.id, lastAnchor),
+      };
+    }
+
+    let next: { label: string; onClick: () => void } | null = null;
+    if (sections.length > 0 && secPos < sections.length - 1) {
+      const targetSec = sections[secPos + 1];
+      next = {
+        label: `Next: ${targetSec.title}`,
+        onClick: () => navigateTo(currentChapter.id, targetSec.anchor),
+      };
+    } else if (chPos >= 0 && chPos < availableChapters.length - 1) {
+      const nextCh = availableChapters[chPos + 1];
+      next = {
+        label: `Next Chapter: ${nextCh.title}`,
+        onClick: () => navigateTo(nextCh.id, 'a1'),
+      };
+    }
+
+    return { prevTarget: prev, nextTarget: next };
+  }, [toc, currentChapter, sectionIndex, navigateTo]);
+
+  const currentSectionKey = `${location.chapterId}#${location.anchor}`;
+  const isBookmarked = bookmarks.some((b) => b.id === currentSectionKey);
+  const isSectionRead = !!readSections[currentSectionKey];
+
+  const handleToggleBookmark = () => {
+    const next = isBookmarked
+      ? bookmarks.filter((b) => b.id !== currentSectionKey)
+      : [
+          {
+            id: currentSectionKey,
+            chapterId: location.chapterId,
+            anchor: location.anchor,
+            chapterTitle: currentMeta.chapterTitle,
+            sectionTitle: currentSectionTitle,
+            createdAt: new Date().toISOString(),
+          },
+          ...bookmarks,
+        ];
+    setBookmarks(next);
+    saveBookmarks(next);
+  };
+
+  const handleToggleSectionRead = () => {
+    const next = { ...readSections, [currentSectionKey]: !isSectionRead };
+    setReadSections(next);
+    saveReadSections(next);
+  };
+
+  const handleSaveNote = (content: string) => {
+    const existingIdx = notes.findIndex(
+      (n) => n.chapterId === location.chapterId && n.anchor === location.anchor,
+    );
+    let next: NoteRecord[];
+    if (!content) {
+      next = existingIdx >= 0 ? notes.filter((_, i) => i !== existingIdx) : notes;
+    } else if (existingIdx >= 0) {
+      next = notes.map((n, i) =>
+        i === existingIdx ? { ...n, content, updatedAt: new Date().toISOString() } : n,
+      );
+    } else {
+      next = [
+        {
+          id: `${currentSectionKey}-${Date.now()}`,
+          chapterId: location.chapterId,
+          anchor: location.anchor,
+          sectionTitle: currentSectionTitle,
+          content,
+          updatedAt: new Date().toISOString(),
+        },
+        ...notes,
+      ];
+    }
+    setNotes(next);
+    saveNotes(next);
+  };
+
+  const handleDeleteNote = (id: string) => {
+    const next = notes.filter((n) => n.id !== id);
+    setNotes(next);
+    saveNotes(next);
+  };
+
+  if (loadError) {
+    return (
+      <div className="flex min-h-screen items-center justify-center p-6">
+        <div
+          className="max-w-md rounded-xl border p-6"
+          style={{
+            backgroundColor: 'var(--bg-surface)',
+            borderColor: 'var(--border-subtle)',
+          }}
+        >
+          <h1 className="text-base font-bold">Could not load local textbook data</h1>
+          <p className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
+            {loadError}. Run <code>npm run extract:sample</code> to prepare local sample chapters.
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  if (!toc || !currentChapter) {
+    return (
+      <div className="flex min-h-screen items-center justify-center gap-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
+        <BookOpen className="h-4 w-4 animate-pulse" />
+        <span>Loading textbook reader...</span>
+      </div>
+    );
+  }
+
+  return (
+    <div className="flex h-screen w-screen overflow-hidden" style={{ backgroundColor: 'var(--bg-canvas)' }}>
+      {!ui.distractionFree && (
+        <Sidebar
+          toc={toc}
+          activeChapterId={location.chapterId}
+          activeAnchor={location.anchor}
+          readSections={readSections}
+          desktopOpen={ui.sidebarOpen}
+          mobileOpen={mobileMenuOpen}
+          onCloseMobile={() => setMobileMenuOpen(false)}
+          onCollapseDesktop={() => setUi((prev) => ({ ...prev, sidebarOpen: false }))}
+          onSelectLocation={(ch, anchor) => navigateTo(ch.id, anchor)}
+        />
+      )}
+
+      <div className="flex min-w-0 flex-1 flex-col">
+        <TopBar
+          bookTitle={currentMeta.bookTitle}
+          chapterTitle={currentMeta.chapterTitle || currentChapter.title}
+          sectionProgressText={sectionProgressText}
+          sidebarOpen={ui.sidebarOpen}
+          distractionFree={ui.distractionFree}
+          isBookmarked={isBookmarked}
+          typographyOpen={typographyOpen}
+          notesOpen={notesOpen}
+          onToggleSidebar={() => {
+            if (window.innerWidth < 1024) {
+              setMobileMenuOpen((v) => !v);
+            } else {
+              setUi((prev) => ({ ...prev, sidebarOpen: !prev.sidebarOpen }));
+            }
+          }}
+          onOpenSearch={() => setSearchOpen(true)}
+          onToggleBookmark={handleToggleBookmark}
+          onToggleNotes={() => setNotesOpen((v) => !v)}
+          onToggleTypography={() => setTypographyOpen((v) => !v)}
+          onToggleDistractionFree={() =>
+            setUi((prev) => ({ ...prev, distractionFree: !prev.distractionFree }))
+          }
+        />
+
+        {pendingUnavailable && (
+          <div
+            role="status"
+            className="app-ui-chrome flex items-center justify-between gap-3 border-b px-4 py-2 text-xs"
+            style={{
+              backgroundColor: 'var(--accent-soft)',
+              borderColor: 'var(--border-subtle)',
+              color: 'var(--text-primary)',
+            }}
+          >
+            <span>
+              <strong>{pendingUnavailable.title}</strong> is mapped in the table of contents and scheduled for full extraction in Phase 3/8. Loaded Phase 2 sample chapters: Introduction, Book I (Ch 1 &amp; 3), Book III (Ch 1 &amp; 2).
+            </span>
+            <button
+              type="button"
+              onClick={() => setPendingUnavailable(null)}
+              className="shrink-0 font-semibold underline"
+              style={{ color: 'var(--accent)' }}
+            >
+              Dismiss
+            </button>
+          </div>
+        )}
+
+        <div className="flex min-h-0 flex-1">
+          <ChapterReader
+            chapter={currentChapter}
+            scrollRequest={scrollRequest}
+            isSectionRead={isSectionRead}
+            prevTarget={prevTarget}
+            nextTarget={nextTarget}
+            onActiveAnchorChange={(anchor) =>
+              setLocation((prev) => (prev.anchor === anchor ? prev : { ...prev, anchor }))
+            }
+            onToggleSectionRead={handleToggleSectionRead}
+            onNavigateInternal={(chId, anchor) => navigateTo(chId, anchor)}
+          />
+
+          {notesOpen && (
+            <NotesDrawer
+              key={currentSectionKey}
+              chapterId={location.chapterId}
+              anchor={location.anchor}
+              sectionTitle={currentSectionTitle}
+              bookmarks={bookmarks}
+              notes={notes}
+              onSaveNote={handleSaveNote}
+              onDeleteNote={handleDeleteNote}
+              onRemoveBookmark={(id) => {
+                const next = bookmarks.filter((b) => b.id !== id);
+                setBookmarks(next);
+                saveBookmarks(next);
+              }}
+              onJumpTo={(chId, anchor) => navigateTo(chId, anchor)}
+              onClose={() => setNotesOpen(false)}
+            />
+          )}
+        </div>
+      </div>
+
+      {typographyOpen && (
+        <TypographyPopover
+          prefs={typography}
+          onChange={setTypography}
+          onClose={() => setTypographyOpen(false)}
+        />
+      )}
+
+      {searchOpen && (
+        <SearchModal
+          toc={toc}
+          loadedChapters={loadedChapters}
+          onSelect={(chId, anchor) => navigateTo(chId, anchor)}
+          onClose={() => setSearchOpen(false)}
+        />
+      )}
+    </div>
+  );
+}
+
+export default App;

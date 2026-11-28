@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+tsconfig.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+
+# Copyrighted source textbook & extracted full-text data (MUST NOT be committed)
+5fzmlxy5.html
+5fzmlxy5_files/
+folder-structure.txt
+local-book-data/
+
+# Editor / OS artifacts
+.DS_Store
+Thumbs.db
+.vscode/

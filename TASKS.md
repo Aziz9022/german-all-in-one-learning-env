@@ -1,0 +1,32 @@
+# TASKS.md — Development Progress
+
+## Completed
+- **Phase 1 — Source Inspection & Architecture Analysis:**
+  - Inspected workspace directory (`5fzmlxy5.html`, `5fzmlxy5_files/OEBPS/`, 43 OEBPS HTML/XHTML files, 3 CSS files, 218 PNGs + 1 cover JPEG).
+  - Verified 0 broken file links, 0 broken `#aN` anchor fragments, 0 missing images.
+  - Identified 96 rasterized `-tb*.png` tables and 105 `-un*.png` chalkboards/figures, plus 160+ potential publisher cross-book link mismatches in prose.
+  - Confirmed `node v22.23.1`, `npm 10.9.8`, `Python 3.13.9`, `git 2.55.0`, `gh` auth.
+- **Phase 2 — Core Reading Experience:**
+  - Initialized Git repository with `.gitignore` excluding `5fzmlxy5.html`, `5fzmlxy5_files/`, `folder-structure.txt`, and `local-book-data/`.
+  - Created `PROJECT.md`, `TASKS.md`, `CONTENT_STATUS.md`, and `DECISIONS.md`.
+  - Scaffolded React 19 + TypeScript + Vite + Tailwind CSS v4 + DOMPurify + Lucide React application.
+  - Built `scripts/extract_sample.py` extracting full `toc.xhtml` hierarchy and 5 representative chapters (`intro`, `bk01ch01`, `bk01ch03`, `bk03ch01`, `bk03ch02`).
+  - Implemented collapsible `Book → Chapter → Section` sidebar, global typography controls (`80%–160%`, System/Sans/Serif, line height, paragraph spacing, reading width), Light/Dark/System themes, distraction-free mode, bookmarks, personal notes, and full-text + TOC search.
+  - Verified desktop (`1440x900`) and mobile (`390x844`) layouts, persistence across reload, cross-chapter search jumps, and zero console/network errors in headless browser testing.
+
+## Current Task
+- Awaiting user approval to begin **Phase 3 — Content Extraction Pipeline**.
+
+## Pending Tasks
+- **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.
+- **Phase 4:** Translation extraction, contextual breakdown, 9-step Grammar Explanation Engine, Appendix A/B/C integration.
+- **Phase 5:** Browser SpeechSynthesis audio engine (`de-DE` voice detection, speed controls, dialogue playback).
+- **Phase 6:** Contextual word/sentence panel, section exercises with mistake explanations, vocabulary & spaced repetition.
+- **Phase 7:** IndexedDB persistence & versioned JSON backup/restore.
+- **Phase 8:** Full textbook processing & content audit.
+- **Phase 9:** End-to-end desktop & mobile testing.
+- **Phase 10:** Optional GitHub deployment (public app only, no copyrighted content).
+
+## Known Issues / Notes
+- Cross-book `Chapter X` hyperlinks in original EPUB prose sometimes link to Book I instead of Book III/IV; link normalization will resolve these using surrounding `Book I–V` context.
+- 96 tables and 105 "Words to Know"/figures are raster PNGs and require structured transcription in Phase 3/8.
