@@ -382,6 +382,11 @@ export function App() {
           setLocation({ chapterId, anchor });
           setScrollRequest((prev) => ({ anchor, seq: prev.seq + 1 }));
           setMobileMenuOpen(false);
+          if (typeof window !== 'undefined' && window.innerWidth < 768) {
+            setContextualSelection(null);
+            setVocabOpen(false);
+            setNotesOpen(false);
+          }
           return;
         }
       }

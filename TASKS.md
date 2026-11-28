@@ -36,9 +36,13 @@
   - Fixed all `25` cross-book publisher link bugs in `scripts/extract_book.py` (`(IV|III|II|I)` precedence + block-parent matching), filtered empty dialogue tokens and English meta-headings (`ENGLISH_BOLD_STOPWORDS`), and re-extracted all `42 / 42` chapters (`9,603` segments).
   - Built Windows `de-DE` OCR pipeline (`scripts/ocr_rasters.ps1` + `scripts/transcribe_rasters.py`) transcribing `202` raster table/chalkboard PNGs (`198` `ocr_draft` flagged `needsReview: true`, `4` `no_text`), enriching `121` search-index sections so table/chalkboard terms are searchable.
   - Built automated structural verifier (`scripts/audit_book.py`, `npm run audit`) confirming `492 / 492` valid internal links (`0` broken, `0` cross-book mismatches), `2,209 / 2,209` images on disk, `0` orphan DOM segments, and `0` soft hyphens (`local-book-data/full-content-audit.json`).
+- **Phase 9 — End-to-End Desktop & Mobile Verification:**
+  - Verified `npm run build` (`tsc -b && vite build`) and `npm run audit` (`0` structural defects across all `42` chapters).
+  - Ran full desktop (`1440x900`) and mobile (`390x844`) end-to-end browser QA across reading, themes/typography, distraction-free focus, contextual breakdowns, Grammar/Verbs/Dictionary references, TTS dialogue audio, inline practice exercises, vocabulary SRS, and local storage backup/restore.
+  - Caught and fixed mobile right-drawer squeezing (`ContextualPanel`, `VocabularyDrawer`, and `NotesDrawer` now open as full-screen `fixed inset-0 z-40` sheets on `< 768px` and auto-close on mobile source navigation, while preserving side-by-side split-pane layout on `md:` and desktop viewports).
 
 ## Current Task
-- Awaiting user approval to begin **Phase 9 — End-to-End Desktop & Mobile Verification**.
+- All core learning, audio, persistence, audit, and desktop/mobile checks complete (`Phase 10` GitHub repository setup awaits explicit user request/approval).
 
 ## Pending Tasks
 - **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.

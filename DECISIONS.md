@@ -39,3 +39,7 @@
 ## 10. Raster PNG OCR Search Indexing with Honest Draft Provenance (Phase 8)
 - **Decision:** Run local Windows `de-DE` OCR (`Windows.Media.Ocr`) over the 202 rasterized `-tb*.png` tables and `-un*.png` chalkboards after alpha-to-white compositing, store transcripts as `transcriptionStatus: "ocr_draft"` (`needsReview: true`), and append them only to `search-index.json` while keeping the original raster images intact in the reader.
 - **Reason:** Makes vocabulary inside raster tables/chalkboards searchable without altering original textbook visuals or presenting unreviewed OCR output as publisher-verified text.
+
+## 11. Responsive Mobile Full-Screen Drawers & Auto-Close on Navigation (Phase 9)
+- **Decision:** Render `ContextualPanel`, `VocabularyDrawer`, and `NotesDrawer` as full-viewport overlays (`fixed inset-0 z-40 w-full`) on `< 768px` screens while retaining side-by-side split-pane layout (`md:static md:w-80 lg:w-96`) on tablets and desktops, and auto-close active overlays on mobile when jumping to a source location.
+- **Reason:** Prevents right-hand drawers from squeezing `<main>` into a ~70px column on `390px` mobile screens while keeping desktop multi-pane workflows smooth.

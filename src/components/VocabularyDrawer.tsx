@@ -77,7 +77,7 @@ export function VocabularyDrawer({
   return (
     <aside
       aria-label="Personal vocabulary and revision"
-      className="app-ui-chrome flex h-full w-80 max-w-[92vw] shrink-0 flex-col border-l lg:w-96"
+      className="app-ui-chrome fixed inset-0 z-40 flex h-full w-full flex-col md:static md:inset-auto md:z-auto md:w-80 md:shrink-0 md:border-l lg:w-96"
       style={{
         backgroundColor: 'var(--bg-surface)',
         borderColor: 'var(--border-subtle)',
