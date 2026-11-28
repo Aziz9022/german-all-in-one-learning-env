@@ -75,6 +75,12 @@ ENGLISH_BOLD_STOPWORDS = {
     "table of contents", "about this book", "conventions used in this book",
     "foolish assumptions", "how this book is organized", "icons used in this book",
     "where to go from here", "customer care", "how to use the cd", "track listing",
+    "boldface", "talkin' the talk dialogues", "talkin’ the talk dialogues",
+    "words to know blackboards", "fun & games activities",
+    "present tense and simple past tense of weak regular verbs",
+    "simple past tense of weak irregular verbs and strong verbs",
+    "regular verbs (no stem change in the simple past)",
+    "simple past (1st/3rd-person singular)",
 }
 
 GERMAN_HINT_WORDS = {
@@ -260,25 +266,35 @@ def resolve_cross_book_href(a_tag: Tag, current_file: str, all_files: list[str])
         return f"{current_file}{href}"
 
     file_part, _, frag = href.partition("#")
-    parent_text = a_tag.parent.get_text(" ", strip=True) if a_tag.parent else ""
-    link_text = a_tag.get_text(" ", strip=True)
+    block_parent = a_tag.find_parent(["p", "li", "td", "dd"])
+    parent_text = (
+        " ".join(block_parent.get_text(" ", strip=True).split())
+        if block_parent
+        else (" ".join(a_tag.parent.get_text(" ", strip=True).split()) if a_tag.parent else "")
+    )
+    link_text = " ".join(a_tag.get_text(" ", strip=True).split())
 
     m_ch = re.search(r"Chapter\s+(\d+)", link_text)
     if m_ch:
         ch_num = int(m_ch.group(1))
         m_bk_before = re.search(
-            r"Book\s+(I|II|III|IV)\s*,?\s*" + re.escape(link_text), parent_text
+            r"Book\s+(IV|III|II|I)\s*,?\s*" + re.escape(link_text), parent_text
         )
         m_bk_after = re.search(
-            re.escape(link_text) + r"\s+(?:in|of)\s+Book\s+(I|II|III|IV)", parent_text
+            re.escape(link_text) + r"\s+(?:in|of)\s+Book\s+(IV|III|II|I)", parent_text
         )
-        m_bk = m_bk_before or m_bk_after
+        m_bk_multi = re.search(
+            r"Book\s+(IV|III|II|I)\s*,\s*Chapters?\s+[^.]*?\b" + str(ch_num) + r"\b",
+            parent_text,
+        )
+        m_bk = m_bk_before or m_bk_after or m_bk_multi
         if m_bk:
             bk_prefix = BOOK_FILE_PREFIX[m_bk.group(1)]
             target_suffix = f"-{bk_prefix}ch{ch_num:02d}.html"
             for candidate in all_files:
-                if candidate.endswith(target_suffix):
+                if candidate.endswith(target_suffix) and candidate != file_part:
                     file_part = candidate
+                    frag = "a1"
                     break
 
     return f"{file_part}#{frag}" if frag else file_part
@@ -414,14 +430,15 @@ def extract_segments_from_story(
                 ph_el = blocks[i + 2]
                 en_el = blocks[i + 3]
                 de_span = de_el.find(class_="zfrutigerbold")
-                if de_span:
+                de_text = " ".join(de_span.get_text(" ", strip=True).split()) if de_span else ""
+                if de_span and de_text:
                     seg_id = next_id()
                     de_el["data-seg-id"] = seg_id
                     de_el["data-seg-type"] = "dialogue_line"
                     segments.append(
                         {
                             "id": seg_id,
-                            "german": " ".join(de_span.get_text(" ", strip=True).split()),
+                            "german": de_text,
                             "speaker": speaker_txt.rstrip(":"),
                             "contentType": "dialogue_line",
                             "bookId": book_id,

@@ -35,3 +35,7 @@
 ## 9. IndexedDB Primary Persistence & Privacy-Safe Personal Backups (Phase 7)
 - **Decision:** Use a zero-dependency native `IndexedDB` wrapper (`german-all-in-one-db`) paired with synchronous `localStorage` fallback for instant boot, and define a strict `schemaVersion: 1` JSON backup format (`LearningBackupV1`) containing only learner state (never copyrighted book HTML).
 - **Reason:** Avoids `localStorage` size limits when caching extracted chapters/segments offline, ensures lossless upgrade from Phases 2–6, and allows safe cross-device backup/restore without redistributing publisher text.
+
+## 10. Raster PNG OCR Search Indexing with Honest Draft Provenance (Phase 8)
+- **Decision:** Run local Windows `de-DE` OCR (`Windows.Media.Ocr`) over the 202 rasterized `-tb*.png` tables and `-un*.png` chalkboards after alpha-to-white compositing, store transcripts as `transcriptionStatus: "ocr_draft"` (`needsReview: true`), and append them only to `search-index.json` while keeping the original raster images intact in the reader.
+- **Reason:** Makes vocabulary inside raster tables/chalkboards searchable without altering original textbook visuals or presenting unreviewed OCR output as publisher-verified text.

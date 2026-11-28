@@ -9,7 +9,9 @@
     "preview": "vite preview",
     "extract": "python scripts/extract_book.py",
     "extract:sample": "python scripts/extract_book.py --sample",
-    "comprehend": "python scripts/build_comprehension.py"
+    "comprehend": "python scripts/build_comprehension.py",
+    "ocr:rasters": "python scripts/transcribe_rasters.py",
+    "audit": "python scripts/audit_book.py"
   },
   "dependencies": {
     "dompurify": "^3.2.6",

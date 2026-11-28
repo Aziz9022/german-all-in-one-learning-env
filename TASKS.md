@@ -32,9 +32,13 @@
   - Built native `IndexedDB` persistence layer (`src/utils/db.ts`, database `german-all-in-one-db`, stores `kv`, `bookmarks`, `notes`, `vocab`, `sentences`, `chapters`, `segments`) with automatic one-time migration from existing `localStorage` data, boot hydration, and offline caching of fetched chapters/segments.
   - Built versioned personal backup utilities (`src/utils/backup.ts`, `LearningBackupV1` schema) with strict JSON validation (`validateLearningBackupJson`), non-destructive `mergeLearningData`, and optional local textbook bundle import into IndexedDB (`idbImportBookBundle`).
   - Added `DataBackupModal` (`src/components/DataBackupModal.tsx`) accessible from the `TopBar` database icon button for live IndexedDB status inspection, JSON export, merge/replace restore with preview, and offline textbook bundle import.
+- **Phase 8 — Full Textbook Processing & Content Audit:**
+  - Fixed all `25` cross-book publisher link bugs in `scripts/extract_book.py` (`(IV|III|II|I)` precedence + block-parent matching), filtered empty dialogue tokens and English meta-headings (`ENGLISH_BOLD_STOPWORDS`), and re-extracted all `42 / 42` chapters (`9,603` segments).
+  - Built Windows `de-DE` OCR pipeline (`scripts/ocr_rasters.ps1` + `scripts/transcribe_rasters.py`) transcribing `202` raster table/chalkboard PNGs (`198` `ocr_draft` flagged `needsReview: true`, `4` `no_text`), enriching `121` search-index sections so table/chalkboard terms are searchable.
+  - Built automated structural verifier (`scripts/audit_book.py`, `npm run audit`) confirming `492 / 492` valid internal links (`0` broken, `0` cross-book mismatches), `2,209 / 2,209` images on disk, `0` orphan DOM segments, and `0` soft hyphens (`local-book-data/full-content-audit.json`).
 
 ## Current Task
-- Awaiting user approval to begin **Phase 8 — Full Textbook Processing & Content Audit**.
+- Awaiting user approval to begin **Phase 9 — End-to-End Desktop & Mobile Verification**.
 
 ## Pending Tasks
 - **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.
