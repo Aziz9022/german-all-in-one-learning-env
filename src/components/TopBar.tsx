@@ -1,5 +1,6 @@
 import {
   Bookmark,
+  Layers,
   Library,
   Maximize2,
   Minimize2,
@@ -19,6 +20,8 @@ interface TopBarProps {
   isBookmarked: boolean;
   typographyOpen: boolean;
   notesOpen: boolean;
+  vocabOpen: boolean;
+  vocabCount: number;
   referenceOpen: boolean;
   audioOpen: boolean;
   audioRate: number;
@@ -29,6 +32,7 @@ interface TopBarProps {
   onToggleAudio: () => void;
   onToggleBookmark: () => void;
   onToggleNotes: () => void;
+  onToggleVocab: () => void;
   onToggleTypography: () => void;
   onToggleDistractionFree: () => void;
 }
@@ -42,6 +46,8 @@ export function TopBar({
   isBookmarked,
   typographyOpen,
   notesOpen,
+  vocabOpen,
+  vocabCount,
   referenceOpen,
   audioOpen,
   audioRate,
@@ -52,6 +58,7 @@ export function TopBar({
   onToggleAudio,
   onToggleBookmark,
   onToggleNotes,
+  onToggleVocab,
   onToggleTypography,
   onToggleDistractionFree,
 }: TopBarProps) {
@@ -179,6 +186,30 @@ export function TopBar({
           title="Notes & Bookmarks"
         >
           <StickyNote className="h-4 w-4" />
+        </button>
+
+        <button
+          type="button"
+          onClick={onToggleVocab}
+          aria-pressed={vocabOpen}
+          className="inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-xs transition-colors hover:bg-black/5 dark:hover:bg-white/5"
+          style={{ color: vocabOpen ? 'var(--accent)' : 'var(--text-secondary)' }}
+          aria-label="Open personal vocabulary and revision"
+          title="Vocabulary & Revision"
+        >
+          <Layers className="h-4 w-4" />
+          <span className="hidden sm:inline">Vocab</span>
+          {vocabCount > 0 && (
+            <span
+              className="rounded px-1 text-[10px] tabular-nums"
+              style={{
+                backgroundColor: 'var(--bg-elevated)',
+                color: 'var(--text-secondary)',
+              }}
+            >
+              {vocabCount}
+            </span>
+          )}
         </button>
 
         <button

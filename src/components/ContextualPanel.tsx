@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BookOpen, ChevronDown, ChevronRight, HelpCircle, Play, Volume2, X } from 'lucide-react';
+import { BookmarkCheck, BookmarkPlus, BookOpen, ChevronDown, ChevronRight, HelpCircle, Play, Volume2, X } from 'lucide-react';
 import type {
   GermanSegment,
   LexiconEntry,
@@ -24,6 +24,10 @@ export type ContextualSelection =
 interface ContextualPanelProps {
   selection: ContextualSelection;
   speech: SpeechControllerState;
+  isSavedWord: (german: string) => boolean;
+  isSavedSentence: (german: string) => boolean;
+  onSaveWord: (selection: Extract<ContextualSelection, { kind: 'word' }>) => void;
+  onSaveSentence: (segment: GermanSegment) => void;
   onSelectWord: (word: string, sourceSentence?: string) => void;
   onOpenGrammarTopic: (topicId: string) => void;
   onJumpToLocation: (chapterId: string, anchor: string) => void;
@@ -52,6 +56,10 @@ function provenanceBadge(prov: string): { label: string; tone: string } {
 export function ContextualPanel({
   selection,
   speech,
+  isSavedWord,
+  isSavedSentence,
+  onSaveWord,
+  onSaveSentence,
   onSelectWord,
   onOpenGrammarTopic,
   onJumpToLocation,
@@ -96,6 +104,8 @@ export function ContextualPanel({
           <SegmentView
             segment={selection.segment}
             deeperOpen={deeperOpen}
+            saved={isSavedSentence(selection.segment.german)}
+            onSaveSentence={() => onSaveSentence(selection.segment)}
             onToggleDeeper={() => setDeeperOpen((v) => !v)}
             onSelectWord={(w) => onSelectWord(w, selection.segment.german)}
             onOpenGrammarTopic={onOpenGrammarTopic}
@@ -104,6 +114,8 @@ export function ContextualPanel({
         ) : (
           <WordView
             selection={selection}
+            saved={isSavedWord(selection.entry?.german ?? selection.word)}
+            onSaveWord={() => onSaveWord(selection)}
             onOpenGrammarTopic={onOpenGrammarTopic}
             onJumpToLocation={onJumpToLocation}
             onPlay={(rate) =>
@@ -124,6 +136,8 @@ export function ContextualPanel({
 function SegmentView({
   segment,
   deeperOpen,
+  saved,
+  onSaveSentence,
   onToggleDeeper,
   onSelectWord,
   onOpenGrammarTopic,
@@ -131,6 +145,8 @@ function SegmentView({
 }: {
   segment: GermanSegment;
   deeperOpen: boolean;
+  saved: boolean;
+  onSaveSentence: () => void;
   onToggleDeeper: () => void;
   onSelectWord: (word: string) => void;
   onOpenGrammarTopic: (topicId: string) => void;
@@ -180,9 +196,18 @@ function SegmentView({
             <Play className="h-3 w-3" />
             Slow (0.75x)
           </button>
-          <span className="text-[10px]" style={{ color: 'var(--text-secondary)' }}>
-            Synthetic speech
-          </span>
+          <button
+            type="button"
+            onClick={onSaveSentence}
+            className="inline-flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-medium"
+            style={{
+              borderColor: saved ? 'var(--accent)' : 'var(--border-subtle)',
+              color: saved ? 'var(--accent)' : 'var(--text-primary)',
+            }}
+          >
+            {saved ? <BookmarkCheck className="h-3.5 w-3.5" /> : <BookmarkPlus className="h-3.5 w-3.5" />}
+            {saved ? 'Saved' : 'Save Sentence'}
+          </button>
         </div>
 
         {segment.phoneticGuide && (
@@ -343,11 +368,15 @@ function SegmentView({
 
 function WordView({
   selection,
+  saved,
+  onSaveWord,
   onOpenGrammarTopic,
   onJumpToLocation,
   onPlay,
 }: {
   selection: Extract<ContextualSelection, { kind: 'word' }>;
+  saved: boolean;
+  onSaveWord: () => void;
   onOpenGrammarTopic: (topicId: string) => void;
   onJumpToLocation: (chapterId: string, anchor: string) => void;
   onPlay: (rate?: SpeechRate) => void;
@@ -399,6 +428,18 @@ function WordView({
           >
             <Play className="h-3 w-3" />
             Slow (0.75x)
+          </button>
+          <button
+            type="button"
+            onClick={onSaveWord}
+            className="inline-flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-medium"
+            style={{
+              borderColor: saved ? 'var(--accent)' : 'var(--border-subtle)',
+              color: saved ? 'var(--accent)' : 'var(--text-primary)',
+            }}
+          >
+            {saved ? <BookmarkCheck className="h-3.5 w-3.5" /> : <BookmarkPlus className="h-3.5 w-3.5" />}
+            {saved ? 'Saved' : 'Save Word'}
           </button>
         </div>
 

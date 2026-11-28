@@ -27,3 +27,7 @@
 ## 7. Honest Provenance Tagging & Pending Raster Transcription
 - **Decision:** Tag inline textbook translations as `translationProvenance: "textbook"`, leave segments without inline glosses as `translationProvenance: "none"` (`status: "extracted"`, `needsReview: true`), and inventory all 202 `-tb`/`-un`/`IFC_` PNG assets in `raster-assets.json` (`transcriptionStatus: "pending"`).
 - **Reason:** Never marks unverified or missing translations as verified and tracks raster tables/chalkboards explicitly for Phase 4/8 processing.
+
+## 8. Honest Mastery Tracking & Structured Mistake Feedback (Phase 6)
+- **Decision:** Compute chapter readiness (`unread`, `read`, `practised`, `understood_provisionally`, `needs_revision`) strictly from reading + latest exercise outcomes, never from page views alone, and surface a structured 5-part explanation on every incorrect answer without gamification, scores, or streak UI.
+- **Reason:** Preserves genuine comprehension over superficial completion metrics and keeps revision grounded in specific grammatical reasoning.

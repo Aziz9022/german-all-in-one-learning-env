@@ -23,9 +23,14 @@
 - **Phase 5 — Audio (`SpeechSynthesis` Pronunciation & Dialogue Playback):**
   - Implemented `src/utils/speech.ts` and `src/hooks/useSpeech.ts` with `de-DE`-prioritized German voice detection, strict no-English-voice fallback guardrail, overlap cancellation, safe sentence chunking, and `0.75x / 0.85x / 1.0x / 1.15x` rate controls.
   - Added `AudioPopover`, `AudioMiniBar`, inline **"Listen to Dialogue"** / **"Slow (0.75x)"** bars on *Talkin' the Talk* blocks, active spoken-line highlighting, and pronunciation buttons across `ContextualPanel` and `ReferenceDrawer`, explicitly labeled as synthetic browser speech.
+- **Phase 6 — Integrated Learning, Practice & Personal Vocabulary:**
+  - Added one-click **Save Word** / **Save Sentence** actions inside `ContextualPanel` with local persistence (`gd_vocab_v1`, `gd_saved_sentences_v1`, `gd_exercise_attempts_v1`).
+  - Built inline `SectionPractice` inside `ChapterReader` (`src/data/exercises.ts` — 22 exercises covering multiple choice, fill-in-the-blank, article identification, verb conjugation, sentence ordering, error correction, listening via TTS, and word matching) with mandatory **5-part mistake explanations** on wrong answers and direct links to the integrated Grammar Reference.
+  - Implemented honest concept/chapter mastery tracking (`src/utils/srs.ts`: `unread`, `read`, `practised`, `understood_provisionally`, `needs_revision`) driven strictly by reading + exercise performance (zero scores, streaks, or badges).
+  - Built `VocabularyDrawer` (`TopBar` -> `Vocab`) supporting saved words (with personal notes, gender/plural, pronunciation, and source links), saved sentences, and distraction-free spaced-repetition revision (`German → English`, `English → German`, `Needs Review`, `Sentences`).
 
 ## Current Task
-- Awaiting user approval to begin **Phase 6 — Integrated Learning, Practice & Vocabulary**.
+- Awaiting user approval to begin **Phase 7 — IndexedDB Persistence & JSON Backup/Restore**.
 
 ## Pending Tasks
 - **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.

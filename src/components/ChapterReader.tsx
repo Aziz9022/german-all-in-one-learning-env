@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, type ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, CheckCircle2, Circle } from 'lucide-react';
 import type { ChapterDocument, SpeechQueueItem, SpeechRate, TocSection } from '../types/book';
 import { sanitizeChapterHtml } from '../utils/sanitize';
@@ -11,6 +11,7 @@ interface ChapterReaderProps {
   isSectionRead: boolean;
   prevTarget: { label: string; onClick: () => void } | null;
   nextTarget: { label: string; onClick: () => void } | null;
+  practiceSlot?: ReactNode;
   onActiveAnchorChange: (anchor: string) => void;
   onToggleSectionRead: () => void;
   onNavigateInternal: (chapterId: string, anchor: string) => void;
@@ -27,6 +28,7 @@ export function ChapterReader({
   isSectionRead,
   prevTarget,
   nextTarget,
+  practiceSlot,
   onActiveAnchorChange,
   onToggleSectionRead,
   onNavigateInternal,
@@ -254,6 +256,8 @@ export function ChapterReader({
         }}
         dangerouslySetInnerHTML={{ __html: sanitizedHtml }}
       />
+
+      {practiceSlot}
 
       {/* Restrained Section / Chapter Footer */}
       <nav

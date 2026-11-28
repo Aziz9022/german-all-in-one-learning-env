@@ -1,8 +1,11 @@
 import type {
   AudioPreferences,
   BookmarkRecord,
+  ExerciseAttemptRecord,
   NoteRecord,
   ReadingLocation,
+  SavedSentenceItem,
+  SavedVocabItem,
   SpeechRate,
   TypographyPreferences,
   UiPreferences,
@@ -16,6 +19,9 @@ const KEYS = {
   notes: 'gd_notes_v1',
   readSections: 'gd_read_sections_v1',
   lastLocation: 'gd_last_location_v1',
+  vocab: 'gd_vocab_v1',
+  savedSentences: 'gd_saved_sentences_v1',
+  exerciseAttempts: 'gd_exercise_attempts_v1',
 } as const;
 
 export const DEFAULT_AUDIO: AudioPreferences = {
@@ -129,4 +135,28 @@ export function loadAudioPrefs(): AudioPreferences {
 
 export function saveAudioPrefs(prefs: AudioPreferences): void {
   writeJson(KEYS.audio, prefs);
+}
+
+export function loadSavedVocab(): SavedVocabItem[] {
+  return readJson<SavedVocabItem[]>(KEYS.vocab, []);
+}
+
+export function saveSavedVocab(items: SavedVocabItem[]): void {
+  writeJson(KEYS.vocab, items);
+}
+
+export function loadSavedSentences(): SavedSentenceItem[] {
+  return readJson<SavedSentenceItem[]>(KEYS.savedSentences, []);
+}
+
+export function saveSavedSentences(items: SavedSentenceItem[]): void {
+  writeJson(KEYS.savedSentences, items);
+}
+
+export function loadExerciseAttempts(): Record<string, ExerciseAttemptRecord> {
+  return readJson<Record<string, ExerciseAttemptRecord>>(KEYS.exerciseAttempts, {});
+}
+
+export function saveExerciseAttempts(map: Record<string, ExerciseAttemptRecord>): void {
+  writeJson(KEYS.exerciseAttempts, map);
 }

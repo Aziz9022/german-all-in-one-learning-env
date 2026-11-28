@@ -5,10 +5,14 @@ import type {
   BookToc,
   ChapterDocument,
   ChapterSegmentsDocument,
+  ExerciseAttemptRecord,
+  ExerciseItem,
   GermanSegment,
   LexiconEntry,
   NoteRecord,
   ReadingLocation,
+  SavedSentenceItem,
+  SavedVocabItem,
   SearchIndexDocument,
   TocChapter,
   TypographyPreferences,
@@ -17,19 +21,31 @@ import type {
 } from './types/book';
 import {
   loadBookmarks,
+  loadExerciseAttempts,
   loadLastLocation,
   loadNotes,
   loadReadSections,
+  loadSavedSentences,
+  loadSavedVocab,
   loadTypographyPrefs,
   loadUiPrefs,
   saveBookmarks,
+  saveExerciseAttempts,
   saveLastLocation,
   saveNotes,
   saveReadSections,
+  saveSavedSentences,
+  saveSavedVocab,
   saveTypographyPrefs,
   saveUiPrefs,
 } from './utils/storage';
 import { lookupWordLocally } from './utils/lookup';
+import {
+  advanceSrsState,
+  computeChapterMasteryStatus,
+  createInitialSrsState,
+} from './utils/srs';
+import { EXERCISES } from './data/exercises';
 import { useSpeech } from './hooks/useSpeech';
 import { Sidebar } from './components/Sidebar';
 import { TopBar } from './components/TopBar';
@@ -41,6 +57,8 @@ import { ContextualPanel, type ContextualSelection } from './components/Contextu
 import { ReferenceDrawer, type ReferenceTab } from './components/ReferenceDrawer';
 import { AudioPopover } from './components/AudioPopover';
 import { AudioMiniBar } from './components/AudioMiniBar';
+import { SectionPractice } from './components/SectionPractice';
+import { VocabularyDrawer } from './components/VocabularyDrawer';
 
 const FONT_STACKS: Record<TypographyPreferences['fontFamily'], string> = {
   system: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
@@ -81,9 +99,14 @@ export function App() {
   const [bookmarks, setBookmarks] = useState<BookmarkRecord[]>(loadBookmarks);
   const [notes, setNotes] = useState<NoteRecord[]>(loadNotes);
   const [readSections, setReadSections] = useState<Record<string, boolean>>(loadReadSections);
+  const [savedVocab, setSavedVocab] = useState<SavedVocabItem[]>(loadSavedVocab);
+  const [savedSentences, setSavedSentences] = useState<SavedSentenceItem[]>(loadSavedSentences);
+  const [exerciseAttempts, setExerciseAttempts] =
+    useState<Record<string, ExerciseAttemptRecord>>(loadExerciseAttempts);
 
   const [typographyOpen, setTypographyOpen] = useState(false);
   const [notesOpen, setNotesOpen] = useState(false);
+  const [vocabOpen, setVocabOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [audioOpen, setAudioOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -391,6 +414,7 @@ export function App() {
       const seg = loadedSegments[location.chapterId]?.[segId];
       if (!seg) return;
       setNotesOpen(false);
+      setVocabOpen(false);
       setContextualSelection({ kind: 'segment', segment: seg });
     },
     [loadedSegments, location.chapterId],
@@ -412,9 +436,182 @@ export function App() {
         }
       }
       setNotesOpen(false);
+      setVocabOpen(false);
       setContextualSelection({ kind: 'word', ...result, sourceSentence });
     },
     [lexiconMap, verbs],
+  );
+
+  const chapterExercises = useMemo(
+    () => EXERCISES.filter((ex) => ex.chapterId === location.chapterId),
+    [location.chapterId],
+  );
+
+  const chapterHasReadSection = useMemo(
+    () =>
+      Object.entries(readSections).some(
+        ([k, read]) => read && k.startsWith(`${location.chapterId}#`),
+      ),
+    [readSections, location.chapterId],
+  );
+
+  const chapterMasteryStatus = useMemo(
+    () =>
+      computeChapterMasteryStatus(
+        chapterExercises,
+        exerciseAttempts,
+        chapterHasReadSection,
+      ),
+    [chapterExercises, exerciseAttempts, chapterHasReadSection],
+  );
+
+  const handleSaveWord = useCallback(
+    (selection: Extract<ContextualSelection, { kind: 'word' }>) => {
+      const german = selection.entry?.german ?? selection.word;
+      const existing = savedVocab.find(
+        (v) => v.german.toLowerCase() === german.toLowerCase(),
+      );
+      let next: SavedVocabItem[];
+      if (existing) {
+        next = savedVocab.filter((v) => v.id !== existing.id);
+      } else {
+        const english =
+          selection.tokenInfo.meaning ??
+          selection.entry?.english ??
+          selection.verb?.english ??
+          'Meaning not yet recorded (needs review)';
+        const item: SavedVocabItem = {
+          id: `word-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+          german,
+          english,
+          article: selection.entry?.article ?? selection.tokenInfo.article ?? null,
+          gender: selection.entry?.gender ?? selection.tokenInfo.gender ?? null,
+          plural: selection.entry?.plural ?? null,
+          pos: selection.tokenInfo.pos || selection.entry?.pos || 'word',
+          exampleSentence: selection.sourceSentence ?? null,
+          exampleTranslation: null,
+          phonetic: selection.entry?.phonetic ?? null,
+          sourceChapterId: location.chapterId,
+          sourceSectionAnchor: location.anchor,
+          sourceLabel: currentSectionTitle || currentMeta.chapterTitle,
+          notes: '',
+          createdAt: new Date().toISOString(),
+          srs: createInitialSrsState(),
+        };
+        next = [item, ...savedVocab];
+      }
+      setSavedVocab(next);
+      saveSavedVocab(next);
+    },
+    [savedVocab, location.chapterId, location.anchor, currentSectionTitle, currentMeta.chapterTitle],
+  );
+
+  const handleSaveSentence = useCallback(
+    (segment: GermanSegment) => {
+      const existing = savedSentences.find((s) => s.german === segment.german);
+      let next: SavedSentenceItem[];
+      if (existing) {
+        next = savedSentences.filter((s) => s.id !== existing.id);
+      } else {
+        const sectionTitleForSegment =
+          currentChapter?.sections.find((s) => s.anchor === segment.sectionAnchor)?.title ||
+          currentSectionTitle ||
+          currentMeta.chapterTitle ||
+          segment.sourceLocation;
+        const item: SavedSentenceItem = {
+          id: `sent-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+          german: segment.german,
+          english:
+            segment.textbookTranslation ??
+            segment.appTranslation ??
+            'No stored translation (needs review)',
+          wordBreakdown: segment.wordBreakdown,
+          grammarRefs: segment.grammarRefs,
+          structurePattern: segment.structurePattern,
+          sourceChapterId: segment.chapterId || location.chapterId,
+          sourceSectionAnchor: segment.sectionAnchor || location.anchor,
+          sourceLabel: sectionTitleForSegment,
+          createdAt: new Date().toISOString(),
+          srs: createInitialSrsState(),
+        };
+        next = [item, ...savedSentences];
+      }
+      setSavedSentences(next);
+      saveSavedSentences(next);
+    },
+    [savedSentences, currentChapter, currentMeta.chapterTitle, location.chapterId, location.anchor, currentSectionTitle],
+  );
+
+  const handleRecordExerciseAttempt = useCallback(
+    (exercise: ExerciseItem, isCorrect: boolean) => {
+      setExerciseAttempts((prev) => {
+        const existing = prev[exercise.id];
+        const next: Record<string, ExerciseAttemptRecord> = {
+          ...prev,
+          [exercise.id]: {
+            exerciseId: exercise.id,
+            chapterId: exercise.chapterId,
+            attempts: (existing?.attempts ?? 0) + 1,
+            correctCount: (existing?.correctCount ?? 0) + (isCorrect ? 1 : 0),
+            lastCorrect: isCorrect,
+            lastAnsweredAt: new Date().toISOString(),
+          },
+        };
+        saveExerciseAttempts(next);
+        return next;
+      });
+    },
+    [],
+  );
+
+  const handleUpdateVocabNote = useCallback((id: string, note: string) => {
+    setSavedVocab((prev) => {
+      const next = prev.map((v) => (v.id === id ? { ...v, notes: note } : v));
+      saveSavedVocab(next);
+      return next;
+    });
+  }, []);
+
+  const handleDeleteVocab = useCallback((id: string) => {
+    setSavedVocab((prev) => {
+      const next = prev.filter((v) => v.id !== id);
+      saveSavedVocab(next);
+      return next;
+    });
+  }, []);
+
+  const handleDeleteSentence = useCallback((id: string) => {
+    setSavedSentences((prev) => {
+      const next = prev.filter((s) => s.id !== id);
+      saveSavedSentences(next);
+      return next;
+    });
+  }, []);
+
+  const handleReviewVocab = useCallback(
+    (id: string, outcome: 'again' | 'good' | 'easy') => {
+      setSavedVocab((prev) => {
+        const next = prev.map((v) =>
+          v.id === id ? { ...v, srs: advanceSrsState(v.srs, outcome) } : v,
+        );
+        saveSavedVocab(next);
+        return next;
+      });
+    },
+    [],
+  );
+
+  const handleReviewSentence = useCallback(
+    (id: string, outcome: 'again' | 'good' | 'easy') => {
+      setSavedSentences((prev) => {
+        const next = prev.map((s) =>
+          s.id === id ? { ...s, srs: advanceSrsState(s.srs, outcome) } : s,
+        );
+        saveSavedSentences(next);
+        return next;
+      });
+    },
+    [],
   );
 
   if (loadError) {
@@ -471,6 +668,8 @@ export function App() {
           isBookmarked={isBookmarked}
           typographyOpen={typographyOpen}
           notesOpen={notesOpen}
+          vocabOpen={vocabOpen}
+          vocabCount={savedVocab.length + savedSentences.length}
           referenceOpen={referenceState.open}
           audioOpen={audioOpen}
           audioRate={speech.prefs.rate}
@@ -490,7 +689,13 @@ export function App() {
           onToggleBookmark={handleToggleBookmark}
           onToggleNotes={() => {
             setContextualSelection(null);
+            setVocabOpen(false);
             setNotesOpen((v) => !v);
+          }}
+          onToggleVocab={() => {
+            setContextualSelection(null);
+            setNotesOpen(false);
+            setVocabOpen((v) => !v);
           }}
           onToggleTypography={() => setTypographyOpen((v) => !v)}
           onToggleDistractionFree={() =>
@@ -534,6 +739,21 @@ export function App() {
               isSectionRead={isSectionRead}
               prevTarget={prevTarget}
               nextTarget={nextTarget}
+              practiceSlot={
+                chapterExercises.length > 0 ? (
+                  <SectionPractice
+                    chapterTitle={currentMeta.chapterTitle || currentChapter.title}
+                    exercises={chapterExercises}
+                    attemptsMap={exerciseAttempts}
+                    masteryStatus={chapterMasteryStatus}
+                    speech={speech}
+                    onRecordAttempt={handleRecordExerciseAttempt}
+                    onOpenGrammarTopic={(topicId) =>
+                      setReferenceState({ open: true, tab: 'grammar', topicId })
+                    }
+                  />
+                ) : null
+              }
               onActiveAnchorChange={(anchor) =>
                 setLocation((prev) => (prev.anchor === anchor ? prev : { ...prev, anchor }))
               }
@@ -554,6 +774,12 @@ export function App() {
             <ContextualPanel
               selection={contextualSelection}
               speech={speech}
+              isSavedWord={(g) =>
+                savedVocab.some((v) => v.german.toLowerCase() === g.toLowerCase())
+              }
+              isSavedSentence={(g) => savedSentences.some((s) => s.german === g)}
+              onSaveWord={handleSaveWord}
+              onSaveSentence={handleSaveSentence}
               onSelectWord={(w, sent) => handleSelectWord(w, sent, true)}
               onOpenGrammarTopic={(topicId) =>
                 setReferenceState({ open: true, tab: 'grammar', topicId })
@@ -563,7 +789,7 @@ export function App() {
             />
           )}
 
-          {notesOpen && !contextualSelection && (
+          {notesOpen && !contextualSelection && !vocabOpen && (
             <NotesDrawer
               key={currentSectionKey}
               chapterId={location.chapterId}
@@ -580,6 +806,21 @@ export function App() {
               }}
               onJumpTo={(chId, anchor) => navigateTo(chId, anchor)}
               onClose={() => setNotesOpen(false)}
+            />
+          )}
+
+          {vocabOpen && !contextualSelection && !notesOpen && (
+            <VocabularyDrawer
+              vocab={savedVocab}
+              sentences={savedSentences}
+              speech={speech}
+              onUpdateVocabNote={handleUpdateVocabNote}
+              onDeleteVocab={handleDeleteVocab}
+              onDeleteSentence={handleDeleteSentence}
+              onReviewVocab={handleReviewVocab}
+              onReviewSentence={handleReviewSentence}
+              onJumpToSource={(chId, anchor) => navigateTo(chId, anchor)}
+              onClose={() => setVocabOpen(false)}
             />
           )}
         </div>

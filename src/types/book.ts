@@ -32,6 +32,100 @@ export interface SpeechQueueItem {
   speaker?: string;
 }
 
+export type ConceptMasteryStatus =
+  | 'unread'
+  | 'read'
+  | 'practised'
+  | 'understood_provisionally'
+  | 'needs_revision';
+
+export type ExerciseFormat =
+  | 'multiple_choice'
+  | 'fill_blank'
+  | 'article_id'
+  | 'verb_conjugation'
+  | 'sentence_order'
+  | 'translation'
+  | 'error_correction'
+  | 'listening_tts'
+  | 'word_match';
+
+export interface ExerciseMistakeGuide {
+  whyIncorrect: string;
+  wrongChoiceReasons?: Record<string, string>;
+  grammarRule: string;
+  howToIdentify: string;
+  extraExample: { german: string; english: string };
+}
+
+export interface ExerciseItem {
+  id: string;
+  chapterId: string;
+  sectionAnchor: string;
+  grammarTopicId?: string;
+  format: ExerciseFormat;
+  prompt: string;
+  germanContext?: string;
+  ttsText?: string;
+  options?: string[];
+  scrambledTokens?: string[];
+  matchPairs?: Array<{ german: string; english: string }>;
+  acceptedAnswers: string[];
+  displayAnswer: string;
+  mistakeGuide: ExerciseMistakeGuide;
+}
+
+export interface ExerciseAttemptRecord {
+  exerciseId: string;
+  chapterId: string;
+  attempts: number;
+  correctCount: number;
+  lastCorrect: boolean;
+  lastAnsweredAt: string;
+}
+
+export interface SrsState {
+  intervalDays: number;
+  ease: number;
+  reps: number;
+  lapses: number;
+  dueAt: string;
+  lastOutcome: 'again' | 'good' | 'easy' | null;
+}
+
+export interface SavedVocabItem {
+  id: string;
+  german: string;
+  english: string;
+  article: string | null;
+  gender: string | null;
+  plural: string | null;
+  pos: string;
+  exampleSentence: string | null;
+  exampleTranslation: string | null;
+  phonetic: string | null;
+  sourceChapterId: string;
+  sourceSectionAnchor: string;
+  sourceLabel: string;
+  notes: string;
+  createdAt: string;
+  srs: SrsState;
+}
+
+export interface SavedSentenceItem {
+  id: string;
+  german: string;
+  english: string;
+  wordBreakdown: WordBreakdownToken[];
+  grammarRefs: string[];
+  structurePattern: string | null;
+  sourceChapterId: string;
+  sourceSectionAnchor: string;
+  sourceLabel: string;
+  createdAt: string;
+  srs: SrsState;
+}
+
 export interface TocSection {
   id: string;
   anchor: string;
