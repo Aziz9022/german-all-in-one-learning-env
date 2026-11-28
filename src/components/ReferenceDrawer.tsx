@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
-import { ArrowRight, BookOpen, CheckCircle2, Search, X } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, Search, Volume2, X } from 'lucide-react';
 import type { GrammarTopic, LexiconEntry, VerbEntry } from '../types/book';
 import { GRAMMAR_TOPICS } from '../data/grammarTopics';
+import type { SpeechControllerState } from '../hooks/useSpeech';
 
 export type ReferenceTab = 'grammar' | 'verbs' | 'dictionary';
 
@@ -10,6 +11,7 @@ interface ReferenceDrawerProps {
   initialTopicId?: string | null;
   verbs: VerbEntry[];
   lexicon: LexiconEntry[];
+  speech: SpeechControllerState;
   onJumpToTextbook: (chapterId: string, anchor: string) => void;
   onClose: () => void;
 }
@@ -19,6 +21,7 @@ export function ReferenceDrawer({
   initialTopicId,
   verbs,
   lexicon,
+  speech,
   onJumpToTextbook,
   onClose,
 }: ReferenceDrawerProps) {
@@ -254,7 +257,19 @@ export function ReferenceDrawer({
                       className="rounded-lg border p-2.5 text-sm"
                       style={{ backgroundColor: 'var(--bg-canvas)', borderColor: 'var(--border-subtle)' }}
                     >
-                      <div className="font-bold">{ex.german}</div>
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="font-bold">{ex.german}</div>
+                        <button
+                          type="button"
+                          onClick={() => speech.speakItem(ex.german)}
+                          aria-label={`Pronounce ${ex.german}`}
+                          className="shrink-0 rounded p-1 hover:opacity-75"
+                          style={{ color: 'var(--accent)' }}
+                          title="Listen (synthetic speech)"
+                        >
+                          <Volume2 className="h-3.5 w-3.5" />
+                        </button>
+                      </div>
                       <div className="italic">{ex.english}</div>
                       <div className="mt-1 text-xs" style={{ color: 'var(--text-secondary)' }}>{ex.note}</div>
                     </div>
@@ -325,7 +340,17 @@ export function ReferenceDrawer({
                 style={{ backgroundColor: 'var(--bg-canvas)', borderColor: 'var(--border-subtle)' }}
               >
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <div>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => speech.speakItem(v.infinitive)}
+                      aria-label={`Pronounce ${v.infinitive}`}
+                      className="rounded p-1 hover:opacity-75"
+                      style={{ color: 'var(--accent)' }}
+                      title="Listen (synthetic speech)"
+                    >
+                      <Volume2 className="h-3.5 w-3.5" />
+                    </button>
                     <span className="text-base font-bold" style={{ color: 'var(--accent)' }}>
                       {v.infinitive}
                     </span>{' '}
@@ -363,22 +388,38 @@ export function ReferenceDrawer({
                   key={`${entry.german}-${entry.sources[0]}`}
                   className="flex flex-wrap items-baseline justify-between gap-2 px-3.5 py-2"
                 >
-                  <div>
-                    <span className="font-bold">
-                      {entry.article ? `${entry.article} ` : ''}
-                      {entry.german}
-                    </span>
-                    {entry.phonetic && (
-                      <span className="ml-1.5 text-xs italic" style={{ color: 'var(--text-secondary)' }}>
-                        ({entry.phonetic})
+                  <div className="flex items-baseline gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        speech.speakItem(
+                          entry.article ? `${entry.article} ${entry.german}` : entry.german,
+                        )
+                      }
+                      aria-label={`Pronounce ${entry.german}`}
+                      className="shrink-0 rounded p-0.5 hover:opacity-75"
+                      style={{ color: 'var(--accent)' }}
+                      title="Listen (synthetic speech)"
+                    >
+                      <Volume2 className="h-3.5 w-3.5" />
+                    </button>
+                    <div>
+                      <span className="font-bold">
+                        {entry.article ? `${entry.article} ` : ''}
+                        {entry.german}
                       </span>
-                    )}
-                    {entry.gender && (
-                      <span className="ml-1.5 text-[11px]" style={{ color: 'var(--accent)' }}>
-                        [{entry.gender}]
-                      </span>
-                    )}
-                    <span className="ml-2 text-sm">— {entry.english}</span>
+                      {entry.phonetic && (
+                        <span className="ml-1.5 text-xs italic" style={{ color: 'var(--text-secondary)' }}>
+                          ({entry.phonetic})
+                        </span>
+                      )}
+                      {entry.gender && (
+                        <span className="ml-1.5 text-[11px]" style={{ color: 'var(--accent)' }}>
+                          [{entry.gender}]
+                        </span>
+                      )}
+                      <span className="ml-2 text-sm">— {entry.english}</span>
+                    </div>
                   </div>
                   <span className="app-ui-chrome text-[10px]" style={{ color: 'var(--text-secondary)' }}>
                     {entry.sources.join(', ')}

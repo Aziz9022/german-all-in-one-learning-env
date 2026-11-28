@@ -17,6 +17,21 @@ export interface UiPreferences {
   distractionFree: boolean;
 }
 
+export type SpeechRate = 0.75 | 0.85 | 1.0 | 1.15;
+
+export interface AudioPreferences {
+  rate: SpeechRate;
+  voiceURI: string | null;
+}
+
+export type SpeechStatus = 'idle' | 'playing' | 'paused';
+
+export interface SpeechQueueItem {
+  text: string;
+  segId?: string | null;
+  speaker?: string;
+}
+
 export interface TocSection {
   id: string;
   anchor: string;

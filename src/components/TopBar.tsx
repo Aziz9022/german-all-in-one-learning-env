@@ -7,6 +7,7 @@ import {
   Search,
   StickyNote,
   Type,
+  Volume2,
 } from 'lucide-react';
 
 interface TopBarProps {
@@ -19,9 +20,13 @@ interface TopBarProps {
   typographyOpen: boolean;
   notesOpen: boolean;
   referenceOpen: boolean;
+  audioOpen: boolean;
+  audioRate: number;
+  hasGermanVoice: boolean;
   onToggleSidebar: () => void;
   onOpenSearch: () => void;
   onToggleReference: () => void;
+  onToggleAudio: () => void;
   onToggleBookmark: () => void;
   onToggleNotes: () => void;
   onToggleTypography: () => void;
@@ -38,9 +43,13 @@ export function TopBar({
   typographyOpen,
   notesOpen,
   referenceOpen,
+  audioOpen,
+  audioRate,
+  hasGermanVoice,
   onToggleSidebar,
   onOpenSearch,
   onToggleReference,
+  onToggleAudio,
   onToggleBookmark,
   onToggleNotes,
   onToggleTypography,
@@ -127,6 +136,25 @@ export function TopBar({
         >
           <Library className="h-4 w-4" />
           <span className="hidden lg:inline">Reference</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={onToggleAudio}
+          aria-pressed={audioOpen}
+          className="relative inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-xs transition-colors hover:bg-black/5 dark:hover:bg-white/5"
+          style={{ color: audioOpen ? 'var(--accent)' : 'var(--text-secondary)' }}
+          aria-label="German pronunciation audio settings"
+          title="Audio & Pronunciation (Synthetic TTS)"
+        >
+          <Volume2 className="h-4 w-4" />
+          <span className="hidden sm:inline tabular-nums">{audioRate}x</span>
+          {!hasGermanVoice && (
+            <span
+              className="h-1.5 w-1.5 rounded-full bg-amber-500"
+              aria-label="No German voice detected"
+            />
+          )}
         </button>
 
         <button

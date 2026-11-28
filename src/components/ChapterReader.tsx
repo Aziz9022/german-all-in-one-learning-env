@@ -1,12 +1,13 @@
 import { useEffect, useLayoutEffect, useMemo, useRef } from 'react';
 import { ArrowLeft, ArrowRight, CheckCircle2, Circle } from 'lucide-react';
-import type { ChapterDocument, TocSection } from '../types/book';
+import type { ChapterDocument, SpeechQueueItem, SpeechRate, TocSection } from '../types/book';
 import { sanitizeChapterHtml } from '../utils/sanitize';
 
 interface ChapterReaderProps {
   chapter: ChapterDocument;
   scrollRequest: { anchor: string; seq: number };
   activeSegmentId?: string | null;
+  speakingSegmentId?: string | null;
   isSectionRead: boolean;
   prevTarget: { label: string; onClick: () => void } | null;
   nextTarget: { label: string; onClick: () => void } | null;
@@ -15,12 +16,14 @@ interface ChapterReaderProps {
   onNavigateInternal: (chapterId: string, anchor: string) => void;
   onSelectSegment: (segId: string) => void;
   onSelectWord: (word: string, sourceSentence?: string, fromExplicitSelection?: boolean) => void;
+  onPlayDialogue: (items: SpeechQueueItem[], rateOverride?: SpeechRate) => void;
 }
 
 export function ChapterReader({
   chapter,
   scrollRequest,
   activeSegmentId,
+  speakingSegmentId,
   isSectionRead,
   prevTarget,
   nextTarget,
@@ -29,9 +32,11 @@ export function ChapterReader({
   onNavigateInternal,
   onSelectSegment,
   onSelectWord,
+  onPlayDialogue,
 }: ChapterReaderProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const contentRef = useRef<HTMLDivElement | null>(null);
+  const dialogueMapRef = useRef<Map<string, SpeechQueueItem[]>>(new Map());
   const suppressObserverUntilRef = useRef(0);
   const prevChapterIdRef = useRef<string | null>(null);
   const onActiveAnchorChangeRef = useRef(onActiveAnchorChange);
@@ -100,21 +105,90 @@ export function ChapterReader({
     return () => observer.disconnect();
   }, [chapter.id, chapter.sections]);
 
-  // Highlight active inspected segment in the DOM
+  // Highlight active inspected & spoken segments in the DOM
   useEffect(() => {
     const content = contentRef.current;
     if (!content) return;
     content.querySelectorAll('[data-seg-active="true"]').forEach((el) => {
       el.removeAttribute('data-seg-active');
     });
+    content.querySelectorAll('[data-seg-speaking="true"]').forEach((el) => {
+      el.removeAttribute('data-seg-speaking');
+    });
     if (activeSegmentId) {
       const target = content.querySelector(`[data-seg-id="${CSS.escape(activeSegmentId)}"]`);
       target?.setAttribute('data-seg-active', 'true');
     }
-  }, [chapter.id, activeSegmentId]);
+    if (speakingSegmentId) {
+      const spTarget = content.querySelector(`[data-seg-id="${CSS.escape(speakingSegmentId)}"]`);
+      spTarget?.setAttribute('data-seg-speaking', 'true');
+    }
+  }, [chapter.id, activeSegmentId, speakingSegmentId]);
+
+  // Inject clean inline "Play Dialogue" bars on Talkin' the Talk blocks
+  useEffect(() => {
+    const content = contentRef.current;
+    if (!content) return;
+
+    content.querySelectorAll('.dialogue-audio-bar').forEach((el) => el.remove());
+    const map = new Map<string, SpeechQueueItem[]>();
+
+    const heads = Array.from(content.querySelectorAll<HTMLElement>('.talkin-the-talk-head'));
+    heads.forEach((head, idx) => {
+      const items: SpeechQueueItem[] = [];
+      let cursor = head.nextElementSibling;
+      let lastSpeaker = '';
+
+      while (cursor && !cursor.classList.contains('talkin-the-talk-last-rule') && !cursor.classList.contains('talkin-the-talk-head')) {
+        if (cursor.classList.contains('talkin-the-talk-normal')) {
+          const segId = cursor.getAttribute('data-seg-id');
+          if (segId) {
+            const txt = cursor.textContent?.trim() ?? '';
+            if (txt) {
+              items.push({ text: txt, segId, speaker: lastSpeaker || undefined });
+            }
+          } else {
+            const rawSpeaker = cursor.textContent?.trim() ?? '';
+            if (rawSpeaker.endsWith(':')) {
+              lastSpeaker = rawSpeaker.slice(0, -1).trim();
+            }
+          }
+        }
+        cursor = cursor.nextElementSibling;
+      }
+
+      if (items.length === 0) return;
+      const key = `dlg-${idx}`;
+      map.set(key, items);
+
+      const bar = document.createElement('div');
+      bar.className = 'dialogue-audio-bar app-ui-chrome';
+      bar.innerHTML = `
+        <button type="button" class="dialogue-audio-btn" data-dialogue-key="${key}" data-dialogue-rate="1">▶ Listen to Dialogue</button>
+        <button type="button" class="dialogue-audio-btn" data-dialogue-key="${key}" data-dialogue-rate="0.75">Slow (0.75x)</button>
+        <span class="dialogue-audio-note">Synthetic browser speech (${items.length} lines)</span>
+      `;
+      head.insertAdjacentElement('afterend', bar);
+    });
+
+    dialogueMapRef.current = map;
+  }, [chapter.id, sanitizedHtml]);
 
   const handleContentClick = (e: React.MouseEvent<HTMLDivElement>) => {
     const targetEl = e.target as HTMLElement;
+
+    const dlgBtn = targetEl.closest<HTMLElement>('[data-dialogue-key]');
+    if (dlgBtn) {
+      e.preventDefault();
+      const key = dlgBtn.getAttribute('data-dialogue-key') ?? '';
+      const rateAttr = Number(dlgBtn.getAttribute('data-dialogue-rate') || '1') as SpeechRate;
+      const items = dialogueMapRef.current.get(key);
+      if (items && items.length > 0) {
+        onPlayDialogue(items, rateAttr === 0.75 ? 0.75 : undefined);
+      }
+      return;
+    }
+
     const link = targetEl.closest('a');
     if (link) {
       const targetChapter = link.getAttribute('data-book-chapter');

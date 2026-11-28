@@ -20,9 +20,12 @@
 - **Phase 4 — Translation & Comprehension Engine:**
   - Built resumable `scripts/build_comprehension.py` generating `verbs.json` (18 Appendix A paradigms), `lexicon.json` (2,423 unified entries), `translation-audit.json`, and enriched segment records (`9,609 / 9,627` word breakdowns, `6,424` textbook + `1,262` cross-ref + `341` generated + `1,600` untranslated `needs_review`).
   - Built 20-topic beginner-friendly 9-step Grammar Reference (`src/data/grammarTopics.ts`), integrated `ReferenceDrawer` (Grammar, Verb Tables, Mini-Dictionary), and contextual word/sentence `ContextualPanel` with step-by-step explanation drawer (`src/utils/lookup.ts`).
+- **Phase 5 — Audio (`SpeechSynthesis` Pronunciation & Dialogue Playback):**
+  - Implemented `src/utils/speech.ts` and `src/hooks/useSpeech.ts` with `de-DE`-prioritized German voice detection, strict no-English-voice fallback guardrail, overlap cancellation, safe sentence chunking, and `0.75x / 0.85x / 1.0x / 1.15x` rate controls.
+  - Added `AudioPopover`, `AudioMiniBar`, inline **"Listen to Dialogue"** / **"Slow (0.75x)"** bars on *Talkin' the Talk* blocks, active spoken-line highlighting, and pronunciation buttons across `ContextualPanel` and `ReferenceDrawer`, explicitly labeled as synthetic browser speech.
 
 ## Current Task
-- Awaiting user approval to begin **Phase 5 — Audio (`SpeechSynthesis`)**.
+- Awaiting user approval to begin **Phase 6 — Integrated Learning, Practice & Vocabulary**.
 
 ## Pending Tasks
 - **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.

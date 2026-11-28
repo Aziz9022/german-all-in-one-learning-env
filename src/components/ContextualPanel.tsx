@@ -1,12 +1,14 @@
 import { useState } from 'react';
-import { BookOpen, ChevronDown, ChevronRight, HelpCircle, X } from 'lucide-react';
+import { BookOpen, ChevronDown, ChevronRight, HelpCircle, Play, Volume2, X } from 'lucide-react';
 import type {
   GermanSegment,
   LexiconEntry,
+  SpeechRate,
   VerbEntry,
   WordBreakdownToken,
 } from '../types/book';
 import { GRAMMAR_TOPICS } from '../data/grammarTopics';
+import type { SpeechControllerState } from '../hooks/useSpeech';
 
 export type ContextualSelection =
   | { kind: 'segment'; segment: GermanSegment }
@@ -21,6 +23,7 @@ export type ContextualSelection =
 
 interface ContextualPanelProps {
   selection: ContextualSelection;
+  speech: SpeechControllerState;
   onSelectWord: (word: string, sourceSentence?: string) => void;
   onOpenGrammarTopic: (topicId: string) => void;
   onJumpToLocation: (chapterId: string, anchor: string) => void;
@@ -48,12 +51,17 @@ function provenanceBadge(prov: string): { label: string; tone: string } {
 
 export function ContextualPanel({
   selection,
+  speech,
   onSelectWord,
   onOpenGrammarTopic,
   onJumpToLocation,
   onClose,
 }: ContextualPanelProps) {
   const [deeperOpen, setDeeperOpen] = useState(false);
+
+  const speak = (text: string, rateOverride?: SpeechRate, segId?: string | null) => {
+    speech.speakItem(text, { segId, rateOverride });
+  };
 
   return (
     <aside
@@ -91,12 +99,21 @@ export function ContextualPanel({
             onToggleDeeper={() => setDeeperOpen((v) => !v)}
             onSelectWord={(w) => onSelectWord(w, selection.segment.german)}
             onOpenGrammarTopic={onOpenGrammarTopic}
+            onPlay={(rate) => speak(selection.segment.german, rate, selection.segment.id)}
           />
         ) : (
           <WordView
             selection={selection}
             onOpenGrammarTopic={onOpenGrammarTopic}
             onJumpToLocation={onJumpToLocation}
+            onPlay={(rate) =>
+              speak(
+                selection.entry?.article
+                  ? `${selection.entry.article} ${selection.entry.german}`
+                  : selection.word,
+                rate,
+              )
+            }
           />
         )}
       </div>
@@ -110,12 +127,14 @@ function SegmentView({
   onToggleDeeper,
   onSelectWord,
   onOpenGrammarTopic,
+  onPlay,
 }: {
   segment: GermanSegment;
   deeperOpen: boolean;
   onToggleDeeper: () => void;
   onSelectWord: (word: string) => void;
   onOpenGrammarTopic: (topicId: string) => void;
+  onPlay: (rate?: SpeechRate) => void;
 }) {
   const translation = segment.textbookTranslation ?? segment.appTranslation;
   const badge = provenanceBadge(segment.translationProvenance);
@@ -137,6 +156,34 @@ function SegmentView({
         </div>
 
         <div className="text-lg font-bold leading-snug">{segment.german}</div>
+
+        <div className="app-ui-chrome mt-2 flex flex-wrap items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => onPlay()}
+            className="inline-flex items-center gap-1 rounded-md border px-2.5 py-1 text-xs font-semibold"
+            style={{
+              borderColor: 'var(--accent)',
+              backgroundColor: 'var(--accent-soft)',
+              color: 'var(--accent)',
+            }}
+          >
+            <Volume2 className="h-3.5 w-3.5" />
+            Listen
+          </button>
+          <button
+            type="button"
+            onClick={() => onPlay(0.75)}
+            className="inline-flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-medium"
+            style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-primary)' }}
+          >
+            <Play className="h-3 w-3" />
+            Slow (0.75x)
+          </button>
+          <span className="text-[10px]" style={{ color: 'var(--text-secondary)' }}>
+            Synthetic speech
+          </span>
+        </div>
 
         {segment.phoneticGuide && (
           <div className="mt-1 text-sm italic" style={{ color: 'var(--text-secondary)' }}>
@@ -298,10 +345,12 @@ function WordView({
   selection,
   onOpenGrammarTopic,
   onJumpToLocation,
+  onPlay,
 }: {
   selection: Extract<ContextualSelection, { kind: 'word' }>;
   onOpenGrammarTopic: (topicId: string) => void;
   onJumpToLocation: (chapterId: string, anchor: string) => void;
+  onPlay: (rate?: SpeechRate) => void;
 }) {
   const { word, entry, verb, tokenInfo, sourceSentence } = selection;
   const badge = provenanceBadge(tokenInfo.provenance);
@@ -326,6 +375,31 @@ function WordView({
             <span style={{ color: 'var(--accent)' }}>{tokenInfo.article} </span>
           ) : null}
           {entry?.german ?? word}
+        </div>
+
+        <div className="app-ui-chrome mt-2 flex flex-wrap items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => onPlay()}
+            className="inline-flex items-center gap-1 rounded-md border px-2.5 py-1 text-xs font-semibold"
+            style={{
+              borderColor: 'var(--accent)',
+              backgroundColor: 'var(--accent-soft)',
+              color: 'var(--accent)',
+            }}
+          >
+            <Volume2 className="h-3.5 w-3.5" />
+            Pronounce
+          </button>
+          <button
+            type="button"
+            onClick={() => onPlay(0.75)}
+            className="inline-flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-medium"
+            style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-primary)' }}
+          >
+            <Play className="h-3 w-3" />
+            Slow (0.75x)
+          </button>
         </div>
 
         {tokenInfo.gender && (

@@ -30,6 +30,7 @@ import {
   saveUiPrefs,
 } from './utils/storage';
 import { lookupWordLocally } from './utils/lookup';
+import { useSpeech } from './hooks/useSpeech';
 import { Sidebar } from './components/Sidebar';
 import { TopBar } from './components/TopBar';
 import { ChapterReader } from './components/ChapterReader';
@@ -38,6 +39,8 @@ import { NotesDrawer } from './components/NotesDrawer';
 import { SearchModal } from './components/SearchModal';
 import { ContextualPanel, type ContextualSelection } from './components/ContextualPanel';
 import { ReferenceDrawer, type ReferenceTab } from './components/ReferenceDrawer';
+import { AudioPopover } from './components/AudioPopover';
+import { AudioMiniBar } from './components/AudioMiniBar';
 
 const FONT_STACKS: Record<TypographyPreferences['fontFamily'], string> = {
   system: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
@@ -82,7 +85,9 @@ export function App() {
   const [typographyOpen, setTypographyOpen] = useState(false);
   const [notesOpen, setNotesOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [audioOpen, setAudioOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const speech = useSpeech();
   const [contextualSelection, setContextualSelection] = useState<ContextualSelection | null>(null);
   const [referenceState, setReferenceState] = useState<{
     open: boolean;
@@ -467,6 +472,9 @@ export function App() {
           typographyOpen={typographyOpen}
           notesOpen={notesOpen}
           referenceOpen={referenceState.open}
+          audioOpen={audioOpen}
+          audioRate={speech.prefs.rate}
+          hasGermanVoice={speech.germanVoices.length > 0}
           onToggleSidebar={() => {
             if (window.innerWidth < 1024) {
               setMobileMenuOpen((v) => !v);
@@ -478,6 +486,7 @@ export function App() {
           onToggleReference={() =>
             setReferenceState((prev) => ({ ...prev, open: !prev.open }))
           }
+          onToggleAudio={() => setAudioOpen((v) => !v)}
           onToggleBookmark={handleToggleBookmark}
           onToggleNotes={() => {
             setContextualSelection(null);
@@ -521,6 +530,7 @@ export function App() {
               activeSegmentId={
                 contextualSelection?.kind === 'segment' ? contextualSelection.segment.id : null
               }
+              speakingSegmentId={speech.activeSegmentId}
               isSectionRead={isSectionRead}
               prevTarget={prevTarget}
               nextTarget={nextTarget}
@@ -531,6 +541,7 @@ export function App() {
               onNavigateInternal={(chId, anchor) => navigateTo(chId, anchor)}
               onSelectSegment={handleSelectSegment}
               onSelectWord={handleSelectWord}
+              onPlayDialogue={(items, rateOverride) => speech.speakSequence(items, rateOverride)}
             />
           ) : (
             <main className="flex flex-1 items-center justify-center gap-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
@@ -542,6 +553,7 @@ export function App() {
           {contextualSelection && (
             <ContextualPanel
               selection={contextualSelection}
+              speech={speech}
               onSelectWord={(w, sent) => handleSelectWord(w, sent, true)}
               onOpenGrammarTopic={(topicId) =>
                 setReferenceState({ open: true, tab: 'grammar', topicId })
@@ -571,6 +583,8 @@ export function App() {
             />
           )}
         </div>
+
+        <AudioMiniBar speech={speech} />
       </div>
 
       {typographyOpen && (
@@ -579,6 +593,10 @@ export function App() {
           onChange={setTypography}
           onClose={() => setTypographyOpen(false)}
         />
+      )}
+
+      {audioOpen && (
+        <AudioPopover speech={speech} onClose={() => setAudioOpen(false)} />
       )}
 
       {searchOpen && (
@@ -596,6 +614,7 @@ export function App() {
           initialTopicId={referenceState.topicId}
           verbs={verbs}
           lexicon={lexicon}
+          speech={speech}
           onJumpToTextbook={(chId, anchor) => navigateTo(chId, anchor)}
           onClose={() => setReferenceState((prev) => ({ ...prev, open: false }))}
         />

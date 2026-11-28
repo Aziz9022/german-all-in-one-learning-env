@@ -1,7 +1,9 @@
 import type {
+  AudioPreferences,
   BookmarkRecord,
   NoteRecord,
   ReadingLocation,
+  SpeechRate,
   TypographyPreferences,
   UiPreferences,
 } from '../types/book';
@@ -9,11 +11,17 @@ import type {
 const KEYS = {
   typography: 'gd_typography_v1',
   ui: 'gd_ui_v1',
+  audio: 'gd_audio_v1',
   bookmarks: 'gd_bookmarks_v1',
   notes: 'gd_notes_v1',
   readSections: 'gd_read_sections_v1',
   lastLocation: 'gd_last_location_v1',
 } as const;
+
+export const DEFAULT_AUDIO: AudioPreferences = {
+  rate: 1.0,
+  voiceURI: null,
+};
 
 export const DEFAULT_TYPOGRAPHY: TypographyPreferences = {
   fontSize: 105,
@@ -105,4 +113,20 @@ export function loadLastLocation(): ReadingLocation {
 
 export function saveLastLocation(loc: ReadingLocation): void {
   writeJson(KEYS.lastLocation, loc);
+}
+
+export function loadAudioPrefs(): AudioPreferences {
+  const saved = readJson<Partial<AudioPreferences>>(KEYS.audio, {});
+  const validRates: SpeechRate[] = [0.75, 0.85, 1.0, 1.15];
+  const rate = validRates.includes(saved.rate as SpeechRate)
+    ? (saved.rate as SpeechRate)
+    : DEFAULT_AUDIO.rate;
+  return {
+    rate,
+    voiceURI: typeof saved.voiceURI === 'string' ? saved.voiceURI : null,
+  };
+}
+
+export function saveAudioPrefs(prefs: AudioPreferences): void {
+  writeJson(KEYS.audio, prefs);
 }
