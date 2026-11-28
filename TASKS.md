@@ -17,9 +17,12 @@
   - Built resumable `scripts/extract_book.py` with SHA-256 checkpointing (`local-book-data/processing-manifest.json`), full-book extraction (`42 / 42` content files, `0` failed), `9,627` structured German segments with `data-seg-id` DOM hooks, `538`-entry `search-index.json`, `202`-item `raster-assets.json`, and `audit-report.json`.
   - Updated `App.tsx` and `SearchModal.tsx` for on-demand chapter-by-chapter loading + caching and full-book search via `search-index.json`.
   - Added styling in `src/index.css` for book part openers, mini-dictionaries (Appendix B & C), numbered exercises (Appendix D), and front matter.
+- **Phase 4 — Translation & Comprehension Engine:**
+  - Built resumable `scripts/build_comprehension.py` generating `verbs.json` (18 Appendix A paradigms), `lexicon.json` (2,423 unified entries), `translation-audit.json`, and enriched segment records (`9,609 / 9,627` word breakdowns, `6,424` textbook + `1,262` cross-ref + `341` generated + `1,600` untranslated `needs_review`).
+  - Built 20-topic beginner-friendly 9-step Grammar Reference (`src/data/grammarTopics.ts`), integrated `ReferenceDrawer` (Grammar, Verb Tables, Mini-Dictionary), and contextual word/sentence `ContextualPanel` with step-by-step explanation drawer (`src/utils/lookup.ts`).
 
 ## Current Task
-- Awaiting user approval to begin **Phase 4 — Translation & Comprehension Engine**.
+- Awaiting user approval to begin **Phase 5 — Audio (`SpeechSynthesis`)**.
 
 ## Pending Tasks
 - **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.

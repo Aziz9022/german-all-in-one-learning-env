@@ -1,5 +1,6 @@
 import {
   Bookmark,
+  Library,
   Maximize2,
   Minimize2,
   PanelLeftOpen,
@@ -17,8 +18,10 @@ interface TopBarProps {
   isBookmarked: boolean;
   typographyOpen: boolean;
   notesOpen: boolean;
+  referenceOpen: boolean;
   onToggleSidebar: () => void;
   onOpenSearch: () => void;
+  onToggleReference: () => void;
   onToggleBookmark: () => void;
   onToggleNotes: () => void;
   onToggleTypography: () => void;
@@ -34,8 +37,10 @@ export function TopBar({
   isBookmarked,
   typographyOpen,
   notesOpen,
+  referenceOpen,
   onToggleSidebar,
   onOpenSearch,
+  onToggleReference,
   onToggleBookmark,
   onToggleNotes,
   onToggleTypography,
@@ -109,6 +114,19 @@ export function TopBar({
         >
           <Search className="h-4 w-4" />
           <span className="hidden md:inline">Search</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={onToggleReference}
+          aria-pressed={referenceOpen}
+          className="inline-flex items-center gap-1.5 rounded-md px-2 py-1.5 text-xs transition-colors hover:bg-black/5 dark:hover:bg-white/5"
+          style={{ color: referenceOpen ? 'var(--accent)' : 'var(--text-secondary)' }}
+          aria-label="Open Grammar, Verb Tables, and Mini-Dictionary"
+          title="Grammar, Verbs & Dictionary"
+        >
+          <Library className="h-4 w-4" />
+          <span className="hidden lg:inline">Reference</span>
         </button>
 
         <button

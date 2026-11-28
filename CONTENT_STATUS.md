@@ -28,8 +28,13 @@
   - `exercise`: `200` (Appendix D activities)
   - `heading`: `97`
   - `verb_entry`: `21` (Appendix A verb blocks)
-- **Translation provenance (Phase 3 baseline — textbook only):**
-  - Segments with inline textbook translation: `6,424` (`translationProvenance: "textbook"`)
-  - Segments without inline textbook translation: `3,203` (`translationProvenance: "none"`, `needsReview: true` — queued for Phase 4)
+- **Translation provenance (Phase 4 comprehension audit — `local-book-data/translation-audit.json`):**
+  - `appendixAVerbsCount`: `18` full conjugation paradigms (`local-book-data/verbs.json`)
+  - `unifiedLexiconCount`: `2,423` unified entries (`local-book-data/lexicon.json`: Appendix B, Appendix C, and chapter glosses)
+  - `segmentsWithWordBreakdown`: `9,609 / 9,627`
+  - `textbook`: `6,424` (`status: "extracted"`, inline textbook translations preserved verbatim)
+  - `textbook_crossref`: `1,262` (`status: "translated"`, `needsReview: true`, unambiguous match from textbook lexicon)
+  - `generated`: `341` (`status: "translated"`, `needsReview: true`, assembled from token/morphology breakdown)
+  - `none`: `1,600` (`status: "needs_review"`, e.g., Appendix D exercises/blanks and unmatched items)
 - **Rasterized Tables & Chalkboards (`local-book-data/raster-assets.json`):**
   - `202` PNG assets (`-tb*.png` tables, `-un*.png` chalkboards/figures, `IFC_top/bottom.png`) cataloged with pixel dimensions (`transcriptionStatus: "pending"`).

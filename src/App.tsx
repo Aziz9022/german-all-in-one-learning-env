@@ -4,12 +4,16 @@ import type {
   BookmarkRecord,
   BookToc,
   ChapterDocument,
+  ChapterSegmentsDocument,
+  GermanSegment,
+  LexiconEntry,
   NoteRecord,
   ReadingLocation,
   SearchIndexDocument,
   TocChapter,
   TypographyPreferences,
   UiPreferences,
+  VerbEntry,
 } from './types/book';
 import {
   loadBookmarks,
@@ -25,12 +29,15 @@ import {
   saveTypographyPrefs,
   saveUiPrefs,
 } from './utils/storage';
+import { lookupWordLocally } from './utils/lookup';
 import { Sidebar } from './components/Sidebar';
 import { TopBar } from './components/TopBar';
 import { ChapterReader } from './components/ChapterReader';
 import { TypographyPopover } from './components/TypographyPopover';
 import { NotesDrawer } from './components/NotesDrawer';
 import { SearchModal } from './components/SearchModal';
+import { ContextualPanel, type ContextualSelection } from './components/ContextualPanel';
+import { ReferenceDrawer, type ReferenceTab } from './components/ReferenceDrawer';
 
 const FONT_STACKS: Record<TypographyPreferences['fontFamily'], string> = {
   system: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
@@ -54,6 +61,9 @@ export function App() {
   const [toc, setToc] = useState<BookToc | null>(null);
   const [searchIndex, setSearchIndex] = useState<SearchIndexDocument | null>(null);
   const [loadedChapters, setLoadedChapters] = useState<Record<string, ChapterDocument>>({});
+  const [loadedSegments, setLoadedSegments] = useState<Record<string, Record<string, GermanSegment>>>({});
+  const [verbs, setVerbs] = useState<VerbEntry[]>([]);
+  const [lexicon, setLexicon] = useState<LexiconEntry[]>([]);
   const [loadingChapterId, setLoadingChapterId] = useState<string | null>(null);
   const [location, setLocation] = useState<ReadingLocation>(loadLastLocation);
   const [scrollRequest, setScrollRequest] = useState<{ anchor: string; seq: number }>(() => ({
@@ -73,6 +83,12 @@ export function App() {
   const [notesOpen, setNotesOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [contextualSelection, setContextualSelection] = useState<ContextualSelection | null>(null);
+  const [referenceState, setReferenceState] = useState<{
+    open: boolean;
+    tab: ReferenceTab;
+    topicId?: string | null;
+  }>({ open: false, tab: 'grammar', topicId: null });
 
   // Apply global CSS typography variables & Light/Dark/System theme
   useEffect(() => {
@@ -120,21 +136,27 @@ export function App() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  // Load TOC and compact global search index on startup (chapters load on demand)
+  // Load TOC, compact global search index, Appendix A verbs & unified lexicon on startup
   useEffect(() => {
     let cancelled = false;
     async function boot() {
       try {
-        const [tocRes, idxRes] = await Promise.all([
+        const [tocRes, idxRes, verbsRes, lexRes] = await Promise.all([
           fetch('/local-book-data/toc.json'),
           fetch('/local-book-data/search-index.json'),
+          fetch('/local-book-data/verbs.json'),
+          fetch('/local-book-data/lexicon.json'),
         ]);
         if (!tocRes.ok) throw new Error(`Failed to load TOC (${tocRes.status})`);
         const tocData = (await tocRes.json()) as BookToc;
         const idxData = idxRes.ok ? ((await idxRes.json()) as SearchIndexDocument) : { entries: [] };
+        const verbsData = verbsRes.ok ? ((await verbsRes.json()) as { verbs: VerbEntry[] }) : { verbs: [] };
+        const lexData = lexRes.ok ? ((await lexRes.json()) as { entries: LexiconEntry[] }) : { entries: [] };
         if (cancelled) return;
         setToc(tocData);
         setSearchIndex(idxData);
+        setVerbs(verbsData.verbs ?? []);
+        setLexicon(lexData.entries ?? []);
       } catch (err) {
         if (!cancelled) {
           setLoadError(err instanceof Error ? err.message : 'Unable to load local book data.');
@@ -147,20 +169,35 @@ export function App() {
     };
   }, []);
 
-  // Lazy-load active chapter on demand and cache in memory
+  // Lazy-load active chapter + its structured segments on demand and cache in memory
   useEffect(() => {
-    if (!toc || loadedChapters[location.chapterId]) return;
+    if (!toc || (loadedChapters[location.chapterId] && loadedSegments[location.chapterId])) return;
     let cancelled = false;
-    setLoadingChapterId(location.chapterId);
+    if (!loadedChapters[location.chapterId]) {
+      setLoadingChapterId(location.chapterId);
+    }
 
-    fetch(`/local-book-data/chapters/${location.chapterId}.json`)
-      .then((res) => {
-        if (!res.ok) throw new Error(`Failed to load chapter ${location.chapterId} (${res.status})`);
-        return res.json() as Promise<ChapterDocument>;
-      })
-      .then((chData) => {
+    Promise.all([
+      loadedChapters[location.chapterId]
+        ? Promise.resolve(loadedChapters[location.chapterId])
+        : fetch(`/local-book-data/chapters/${location.chapterId}.json`).then((res) => {
+            if (!res.ok) throw new Error(`Failed to load chapter ${location.chapterId} (${res.status})`);
+            return res.json() as Promise<ChapterDocument>;
+          }),
+      loadedSegments[location.chapterId]
+        ? Promise.resolve(null)
+        : fetch(`/local-book-data/segments/${location.chapterId}.json`)
+            .then((res) => (res.ok ? (res.json() as Promise<ChapterSegmentsDocument>) : null))
+            .catch(() => null),
+    ])
+      .then(([chData, segDoc]) => {
         if (cancelled) return;
         setLoadedChapters((prev) => ({ ...prev, [chData.id]: chData }));
+        if (segDoc) {
+          const map: Record<string, GermanSegment> = {};
+          for (const s of segDoc.segments) map[s.id] = s;
+          setLoadedSegments((prev) => ({ ...prev, [chData.id]: map }));
+        }
         setLoadingChapterId((curr) => (curr === location.chapterId ? null : curr));
       })
       .catch((err) => {
@@ -173,7 +210,15 @@ export function App() {
     return () => {
       cancelled = true;
     };
-  }, [toc, location.chapterId, loadedChapters]);
+  }, [toc, location.chapterId, loadedChapters, loadedSegments]);
+
+  const lexiconMap = useMemo(() => {
+    const map = new Map<string, LexiconEntry>();
+    for (const entry of lexicon) {
+      map.set(entry.german.toLowerCase(), entry);
+    }
+    return map;
+  }, [lexicon]);
 
   const currentChapter = loadedChapters[location.chapterId] ?? null;
 
@@ -336,6 +381,37 @@ export function App() {
     saveNotes(next);
   };
 
+  const handleSelectSegment = useCallback(
+    (segId: string) => {
+      const seg = loadedSegments[location.chapterId]?.[segId];
+      if (!seg) return;
+      setNotesOpen(false);
+      setContextualSelection({ kind: 'segment', segment: seg });
+    },
+    [loadedSegments, location.chapterId],
+  );
+
+  const handleSelectWord = useCallback(
+    (word: string, sourceSentence?: string, fromExplicitSelection = true) => {
+      const result = lookupWordLocally(word, lexiconMap, verbs);
+      const isEnglishOverlap = new Set(['in', 'an', 'so', 'war', 'hat', 'was', 'die', 'man', 'mit', 'on', 'or', 'no']).has(
+        result.word.toLowerCase(),
+      );
+      if (!fromExplicitSelection) {
+        const hasGermanChars = /[äöüßÄÖÜ]/.test(result.word);
+        const isKnownNonOverlap =
+          (result.entry !== null || result.verb !== null || result.tokenInfo.provenance === 'grammar_core') &&
+          !isEnglishOverlap;
+        if (!hasGermanChars && !isKnownNonOverlap) {
+          return;
+        }
+      }
+      setNotesOpen(false);
+      setContextualSelection({ kind: 'word', ...result, sourceSentence });
+    },
+    [lexiconMap, verbs],
+  );
+
   if (loadError) {
     return (
       <div className="flex min-h-screen items-center justify-center p-6">
@@ -383,13 +459,14 @@ export function App() {
       <div className="flex min-w-0 flex-1 flex-col">
         <TopBar
           bookTitle={currentMeta.bookTitle}
-          chapterTitle={currentMeta.chapterTitle || currentChapter.title}
+          chapterTitle={currentMeta.chapterTitle || currentChapter?.title || ''}
           sectionProgressText={sectionProgressText}
           sidebarOpen={ui.sidebarOpen}
           distractionFree={ui.distractionFree}
           isBookmarked={isBookmarked}
           typographyOpen={typographyOpen}
           notesOpen={notesOpen}
+          referenceOpen={referenceState.open}
           onToggleSidebar={() => {
             if (window.innerWidth < 1024) {
               setMobileMenuOpen((v) => !v);
@@ -398,8 +475,14 @@ export function App() {
             }
           }}
           onOpenSearch={() => setSearchOpen(true)}
+          onToggleReference={() =>
+            setReferenceState((prev) => ({ ...prev, open: !prev.open }))
+          }
           onToggleBookmark={handleToggleBookmark}
-          onToggleNotes={() => setNotesOpen((v) => !v)}
+          onToggleNotes={() => {
+            setContextualSelection(null);
+            setNotesOpen((v) => !v);
+          }}
           onToggleTypography={() => setTypographyOpen((v) => !v)}
           onToggleDistractionFree={() =>
             setUi((prev) => ({ ...prev, distractionFree: !prev.distractionFree }))
@@ -435,6 +518,9 @@ export function App() {
             <ChapterReader
               chapter={currentChapter}
               scrollRequest={scrollRequest}
+              activeSegmentId={
+                contextualSelection?.kind === 'segment' ? contextualSelection.segment.id : null
+              }
               isSectionRead={isSectionRead}
               prevTarget={prevTarget}
               nextTarget={nextTarget}
@@ -443,6 +529,8 @@ export function App() {
               }
               onToggleSectionRead={handleToggleSectionRead}
               onNavigateInternal={(chId, anchor) => navigateTo(chId, anchor)}
+              onSelectSegment={handleSelectSegment}
+              onSelectWord={handleSelectWord}
             />
           ) : (
             <main className="flex flex-1 items-center justify-center gap-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
@@ -451,7 +539,19 @@ export function App() {
             </main>
           )}
 
-          {notesOpen && (
+          {contextualSelection && (
+            <ContextualPanel
+              selection={contextualSelection}
+              onSelectWord={(w, sent) => handleSelectWord(w, sent, true)}
+              onOpenGrammarTopic={(topicId) =>
+                setReferenceState({ open: true, tab: 'grammar', topicId })
+              }
+              onJumpToLocation={(chId, anchor) => navigateTo(chId, anchor)}
+              onClose={() => setContextualSelection(null)}
+            />
+          )}
+
+          {notesOpen && !contextualSelection && (
             <NotesDrawer
               key={currentSectionKey}
               chapterId={location.chapterId}
@@ -487,6 +587,17 @@ export function App() {
           searchIndex={searchIndex}
           onSelect={(chId, anchor) => navigateTo(chId, anchor)}
           onClose={() => setSearchOpen(false)}
+        />
+      )}
+
+      {referenceState.open && (
+        <ReferenceDrawer
+          initialTab={referenceState.tab}
+          initialTopicId={referenceState.topicId}
+          verbs={verbs}
+          lexicon={lexicon}
+          onJumpToTextbook={(chId, anchor) => navigateTo(chId, anchor)}
+          onClose={() => setReferenceState((prev) => ({ ...prev, open: false }))}
         />
       )}
     </div>

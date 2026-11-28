@@ -76,7 +76,7 @@ export interface ChapterDocument {
 }
 
 export interface BookmarkRecord {
-  id: string; // `${chapterId}#${anchor}`
+  id: string;
   chapterId: string;
   anchor: string;
   chapterTitle: string;
@@ -96,4 +96,121 @@ export interface NoteRecord {
 export interface ReadingLocation {
   chapterId: string;
   anchor: string;
+}
+
+export interface WordBreakdownToken {
+  token: string;
+  baseForm: string | null;
+  article: string | null;
+  gender: string | null;
+  pos: string;
+  grammarRole: string | null;
+  meaning: string | null;
+  provenance: string;
+}
+
+export type TranslationProvenance =
+  | 'textbook'
+  | 'textbook_crossref'
+  | 'generated'
+  | 'none';
+
+export interface GermanSegment {
+  id: string;
+  german: string;
+  speaker?: string;
+  contentType: string;
+  bookId: string;
+  chapterId: string;
+  sectionAnchor: string;
+  sourceFile: string;
+  sourceLocation: string;
+  phoneticGuide: string | null;
+  textbookTranslation: string | null;
+  appTranslation: string | null;
+  translationProvenance: TranslationProvenance;
+  wordBreakdown: WordBreakdownToken[];
+  structurePattern: string | null;
+  grammarRefs: string[];
+  explanationNotes: string[];
+  status: string;
+  needsReview: boolean;
+}
+
+export interface ChapterSegmentsDocument {
+  chapterId: string;
+  file: string;
+  segments: GermanSegment[];
+}
+
+export interface LexiconOccurrence {
+  chapterId: string;
+  sectionAnchor: string;
+  contextualMeaning: string;
+  segmentId: string;
+}
+
+export interface LexiconEntry {
+  german: string;
+  baseForm: string;
+  article: string | null;
+  gender: string | null;
+  plural: string | null;
+  pos: string;
+  phonetic: string | null;
+  english: string;
+  sources: string[];
+  provenance: string;
+  occurrences: LexiconOccurrence[];
+}
+
+export interface VerbEntry {
+  infinitive: string;
+  english: string;
+  category: string;
+  anchor: string;
+  stem: string | null;
+  vowelChange: string | null;
+  present: string | null;
+  simplePast: string | null;
+  pastParticiple: string | null;
+  auxiliary: string | null;
+  presentSubjunctive: string | null;
+  imperative: string | null;
+  source: string;
+}
+
+export interface GrammarExample {
+  german: string;
+  english: string;
+  note: string;
+}
+
+export interface GrammarTopic {
+  id: string;
+  title: string;
+  plainEnglishTerm: string;
+  sourceRef: {
+    label: string;
+    chapterId: string;
+    anchor: string;
+  };
+  prerequisiteIds?: string[];
+  whatIsIt: string;
+  whyDoesItExist: string;
+  howItWorks: string;
+  rulesVsExceptions: {
+    generalRule: string;
+    commonPattern: string;
+    exceptions: string;
+  };
+  examples: GrammarExample[];
+  howToRecognise: string;
+  howToUse: string;
+  mistakesToAvoid: string;
+  quickCheck: {
+    prompt: string;
+    answer: string;
+    explanation: string;
+  };
 }

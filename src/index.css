@@ -547,3 +547,19 @@ body {
 html.dark .reader-content img[data-img-kind="table"] {
   filter: invert(0.91) hue-rotate(180deg);
 }
+
+/* Interactive German segments (Phase 4 contextual lookup) */
+.reader-content [data-seg-id] {
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background-color 0.15s ease;
+}
+
+.reader-content [data-seg-id]:hover {
+  background-color: var(--accent-soft);
+}
+
+.reader-content [data-seg-active="true"] {
+  background-color: var(--accent-soft);
+  outline: 1px solid var(--accent);
+}

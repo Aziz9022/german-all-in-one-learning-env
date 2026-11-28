@@ -6,23 +6,29 @@ import { sanitizeChapterHtml } from '../utils/sanitize';
 interface ChapterReaderProps {
   chapter: ChapterDocument;
   scrollRequest: { anchor: string; seq: number };
+  activeSegmentId?: string | null;
   isSectionRead: boolean;
   prevTarget: { label: string; onClick: () => void } | null;
   nextTarget: { label: string; onClick: () => void } | null;
   onActiveAnchorChange: (anchor: string) => void;
   onToggleSectionRead: () => void;
   onNavigateInternal: (chapterId: string, anchor: string) => void;
+  onSelectSegment: (segId: string) => void;
+  onSelectWord: (word: string, sourceSentence?: string, fromExplicitSelection?: boolean) => void;
 }
 
 export function ChapterReader({
   chapter,
   scrollRequest,
+  activeSegmentId,
   isSectionRead,
   prevTarget,
   nextTarget,
   onActiveAnchorChange,
   onToggleSectionRead,
   onNavigateInternal,
+  onSelectSegment,
+  onSelectWord,
 }: ChapterReaderProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const contentRef = useRef<HTMLDivElement | null>(null);
@@ -94,14 +100,67 @@ export function ChapterReader({
     return () => observer.disconnect();
   }, [chapter.id, chapter.sections]);
 
+  // Highlight active inspected segment in the DOM
+  useEffect(() => {
+    const content = contentRef.current;
+    if (!content) return;
+    content.querySelectorAll('[data-seg-active="true"]').forEach((el) => {
+      el.removeAttribute('data-seg-active');
+    });
+    if (activeSegmentId) {
+      const target = content.querySelector(`[data-seg-id="${CSS.escape(activeSegmentId)}"]`);
+      target?.setAttribute('data-seg-active', 'true');
+    }
+  }, [chapter.id, activeSegmentId]);
+
   const handleContentClick = (e: React.MouseEvent<HTMLDivElement>) => {
-    const link = (e.target as HTMLElement).closest('a');
-    if (!link) return;
-    const targetChapter = link.getAttribute('data-book-chapter');
-    if (targetChapter) {
-      e.preventDefault();
-      const targetAnchor = link.getAttribute('data-book-anchor') || 'a1';
-      onNavigateInternal(targetChapter, targetAnchor);
+    const targetEl = e.target as HTMLElement;
+    const link = targetEl.closest('a');
+    if (link) {
+      const targetChapter = link.getAttribute('data-book-chapter');
+      if (targetChapter) {
+        e.preventDefault();
+        const targetAnchor = link.getAttribute('data-book-anchor') || 'a1';
+        onNavigateInternal(targetChapter, targetAnchor);
+      }
+      return;
+    }
+
+    // 1. Check if user selected a specific word or phrase via text selection
+    const sel = window.getSelection();
+    const selectedText = sel?.toString().trim() ?? '';
+    if (selectedText && selectedText.length >= 2 && selectedText.length <= 60 && !selectedText.includes('\n')) {
+      const parentBlock = targetEl.closest('p, td');
+      onSelectWord(selectedText, parentBlock?.textContent?.trim(), true);
+      return;
+    }
+
+    // 2. Check if user clicked a tagged German segment
+    const segEl = targetEl.closest<HTMLElement>('[data-seg-id]');
+    if (segEl) {
+      const segId = segEl.getAttribute('data-seg-id');
+      if (segId) {
+        onSelectSegment(segId);
+        return;
+      }
+    }
+
+    // 3. Fallback: resolve German word under cursor via caretRangeFromPoint
+    if (typeof document.caretRangeFromPoint === 'function') {
+      const range = document.caretRangeFromPoint(e.clientX, e.clientY);
+      if (range && range.startContainer.nodeType === Node.TEXT_NODE) {
+        const text = range.startContainer.textContent ?? '';
+        let start = range.startOffset;
+        let end = range.startOffset;
+        const isWordChar = (ch: string) => /[A-Za-zÄÖÜäöüß\-]/.test(ch);
+        while (start > 0 && isWordChar(text[start - 1])) start--;
+        while (end < text.length && isWordChar(text[end])) end++;
+        const clickedWord = text.slice(start, end).trim();
+        if (clickedWord.length >= 2) {
+          const parentBlock = targetEl.closest('p, td');
+          onSelectWord(clickedWord, parentBlock?.textContent?.trim(), false);
+        }
+      }
     }
   };
 
