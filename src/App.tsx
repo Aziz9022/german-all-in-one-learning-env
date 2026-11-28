@@ -6,6 +6,7 @@ import type {
   ChapterDocument,
   NoteRecord,
   ReadingLocation,
+  SearchIndexDocument,
   TocChapter,
   TypographyPreferences,
   UiPreferences,
@@ -51,7 +52,9 @@ const CONTENT_WIDTHS: Record<TypographyPreferences['contentWidth'], string> = {
 
 export function App() {
   const [toc, setToc] = useState<BookToc | null>(null);
+  const [searchIndex, setSearchIndex] = useState<SearchIndexDocument | null>(null);
   const [loadedChapters, setLoadedChapters] = useState<Record<string, ChapterDocument>>({});
+  const [loadingChapterId, setLoadingChapterId] = useState<string | null>(null);
   const [location, setLocation] = useState<ReadingLocation>(loadLastLocation);
   const [scrollRequest, setScrollRequest] = useState<{ anchor: string; seq: number }>(() => ({
     anchor: loadLastLocation().anchor,
@@ -117,28 +120,21 @@ export function App() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  // Load TOC and preload sample chapters for fast search/navigation
+  // Load TOC and compact global search index on startup (chapters load on demand)
   useEffect(() => {
     let cancelled = false;
     async function boot() {
       try {
-        const res = await fetch('/local-book-data/toc.json');
-        if (!res.ok) throw new Error(`Failed to load TOC (${res.status})`);
-        const data = (await res.json()) as BookToc;
+        const [tocRes, idxRes] = await Promise.all([
+          fetch('/local-book-data/toc.json'),
+          fetch('/local-book-data/search-index.json'),
+        ]);
+        if (!tocRes.ok) throw new Error(`Failed to load TOC (${tocRes.status})`);
+        const tocData = (await tocRes.json()) as BookToc;
+        const idxData = idxRes.ok ? ((await idxRes.json()) as SearchIndexDocument) : { entries: [] };
         if (cancelled) return;
-        setToc(data);
-
-        // Preload the Phase 2 sample chapters
-        const entries = await Promise.all(
-          data.sampleChapters.map(async (id) => {
-            const chRes = await fetch(`/local-book-data/chapters/${id}.json`);
-            if (!chRes.ok) throw new Error(`Failed to load chapter ${id}`);
-            const chData = (await chRes.json()) as ChapterDocument;
-            return [id, chData] as const;
-          }),
-        );
-        if (cancelled) return;
-        setLoadedChapters(Object.fromEntries(entries));
+        setToc(tocData);
+        setSearchIndex(idxData);
       } catch (err) {
         if (!cancelled) {
           setLoadError(err instanceof Error ? err.message : 'Unable to load local book data.');
@@ -150,6 +146,34 @@ export function App() {
       cancelled = true;
     };
   }, []);
+
+  // Lazy-load active chapter on demand and cache in memory
+  useEffect(() => {
+    if (!toc || loadedChapters[location.chapterId]) return;
+    let cancelled = false;
+    setLoadingChapterId(location.chapterId);
+
+    fetch(`/local-book-data/chapters/${location.chapterId}.json`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`Failed to load chapter ${location.chapterId} (${res.status})`);
+        return res.json() as Promise<ChapterDocument>;
+      })
+      .then((chData) => {
+        if (cancelled) return;
+        setLoadedChapters((prev) => ({ ...prev, [chData.id]: chData }));
+        setLoadingChapterId((curr) => (curr === location.chapterId ? null : curr));
+      })
+      .catch((err) => {
+        if (!cancelled) {
+          setLoadingChapterId(null);
+          setLoadError(err instanceof Error ? err.message : 'Unable to load chapter.');
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [toc, location.chapterId, loadedChapters]);
 
   const currentChapter = loadedChapters[location.chapterId] ?? null;
 
@@ -331,7 +355,7 @@ export function App() {
     );
   }
 
-  if (!toc || !currentChapter) {
+  if (!toc || (!currentChapter && loadingChapterId === null && !loadedChapters[location.chapterId])) {
     return (
       <div className="flex min-h-screen items-center justify-center gap-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
         <BookOpen className="h-4 w-4 animate-pulse" />
@@ -407,18 +431,25 @@ export function App() {
         )}
 
         <div className="flex min-h-0 flex-1">
-          <ChapterReader
-            chapter={currentChapter}
-            scrollRequest={scrollRequest}
-            isSectionRead={isSectionRead}
-            prevTarget={prevTarget}
-            nextTarget={nextTarget}
-            onActiveAnchorChange={(anchor) =>
-              setLocation((prev) => (prev.anchor === anchor ? prev : { ...prev, anchor }))
-            }
-            onToggleSectionRead={handleToggleSectionRead}
-            onNavigateInternal={(chId, anchor) => navigateTo(chId, anchor)}
-          />
+          {currentChapter ? (
+            <ChapterReader
+              chapter={currentChapter}
+              scrollRequest={scrollRequest}
+              isSectionRead={isSectionRead}
+              prevTarget={prevTarget}
+              nextTarget={nextTarget}
+              onActiveAnchorChange={(anchor) =>
+                setLocation((prev) => (prev.anchor === anchor ? prev : { ...prev, anchor }))
+              }
+              onToggleSectionRead={handleToggleSectionRead}
+              onNavigateInternal={(chId, anchor) => navigateTo(chId, anchor)}
+            />
+          ) : (
+            <main className="flex flex-1 items-center justify-center gap-2 text-sm" style={{ color: 'var(--text-secondary)' }}>
+              <BookOpen className="h-4 w-4 animate-pulse" />
+              <span>Loading chapter...</span>
+            </main>
+          )}
 
           {notesOpen && (
             <NotesDrawer
@@ -453,7 +484,7 @@ export function App() {
       {searchOpen && (
         <SearchModal
           toc={toc}
-          loadedChapters={loadedChapters}
+          searchIndex={searchIndex}
           onSelect={(chId, anchor) => navigateTo(chId, anchor)}
           onClose={() => setSearchOpen(false)}
         />

@@ -37,7 +37,7 @@ export function Sidebar({
   const [expandedBooks, setExpandedBooks] = useState<Record<string, boolean>>(() => {
     const initial: Record<string, boolean> = {};
     for (const b of toc.books) {
-      initial[b.id] = b.chapters.some((c) => c.available);
+      initial[b.id] = b.chapters.some((c) => c.id === activeChapterId) || b.id === '04_9781118491409-pp01';
     }
     return initial;
   });

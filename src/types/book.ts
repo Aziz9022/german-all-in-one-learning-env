@@ -43,7 +43,20 @@ export interface TocBook {
 export interface BookToc {
   bookTitle: string;
   books: TocBook[];
+  availableChapters?: string[];
   sampleChapters: string[];
+}
+
+export interface SearchIndexEntry {
+  chapterId: string;
+  chapterTitle: string;
+  anchor: string;
+  sectionTitle: string;
+  text: string;
+}
+
+export interface SearchIndexDocument {
+  entries: SearchIndexEntry[];
 }
 
 export interface SearchableSection {

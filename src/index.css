@@ -353,6 +353,183 @@ body {
   font-style: italic;
 }
 
+.reader-content .zcheltboldunderline {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.reader-content .zcheltitalicunderline,
+.reader-content .zunivitalicunderline {
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.reader-content .code-within-text {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.92em;
+}
+
+/* Book part openers */
+.reader-content .part {
+  color: var(--accent);
+  font-size: 1.15em;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.35rem;
+}
+
+.reader-content .part-title {
+  color: var(--accent);
+  font-size: 1.85em;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.25;
+  margin-bottom: 1.25rem;
+}
+
+.reader-content .part-figure {
+  text-align: center;
+  margin: 1.25rem 0;
+}
+
+.reader-content .part-figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.reader-content .cag-head {
+  color: var(--accent);
+  font-size: 1.2em;
+  font-weight: 700;
+  font-style: italic;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.reader-content .part-toc-chap-title {
+  margin-left: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.reader-content .part-normal-w-icon {
+  display: block;
+  position: relative;
+  padding-left: 2.75rem;
+  margin: 1rem 0;
+  color: var(--text-secondary);
+}
+
+.reader-content .part-normal-w-icon img[data-img-kind="icon"] {
+  position: absolute;
+  left: 0.25rem;
+  top: 0.15rem;
+  max-height: 24px;
+  width: auto;
+}
+
+/* Mini-dictionaries (Appendix B & C) */
+.reader-content .mini-dict-section-head {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1.35em;
+  font-weight: 700;
+  font-style: italic;
+  text-align: center;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.reader-content .mini-dict-normal {
+  padding-left: 0.5rem;
+  margin-bottom: calc(var(--reader-para-spacing) * 0.55);
+}
+
+/* Numbered lists & Fun & Games exercises */
+.reader-content .num-list,
+.reader-content .num-list1,
+.reader-content .num-last,
+.reader-content .num-last1 {
+  padding-left: 1.5rem;
+  margin-bottom: calc(var(--reader-para-spacing) * 0.6);
+}
+
+.reader-content .num-list2,
+.reader-content .num-2-last {
+  padding-left: 2.5rem;
+  margin-bottom: calc(var(--reader-para-spacing) * 0.6);
+}
+
+.reader-content .mini-tb-col-head,
+.reader-content .mini-tb--last {
+  padding: 0.45rem 0.65rem;
+  vertical-align: top;
+}
+
+.reader-content .mini-tb-col-head1 {
+  font-weight: 700;
+  font-style: italic;
+}
+
+.reader-content .mini-tb-body {
+  margin-bottom: 0.25rem;
+}
+
+/* Front matter & captions */
+.reader-content .fm-heading,
+.reader-content .puback-title {
+  color: var(--accent);
+  font-size: 1.35em;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.reader-content .puback-col-head,
+.reader-content .puback-col-head-w--rule {
+  font-weight: 700;
+  font-style: italic;
+  margin-top: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.reader-content .puback-ed-prod-names-indent {
+  padding-left: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.reader-content .copyright-text-title {
+  font-weight: 700;
+  font-size: 1.15em;
+}
+
+.reader-content .copyright-disclaimer-box {
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-muted);
+  border-radius: 0.375rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.9em;
+}
+
+.reader-content .caption,
+.reader-content .photo-credit {
+  font-size: 0.85em;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-top: 0.35rem;
+}
+
+.reader-content .copyright-text img {
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 1.5rem auto;
+  display: block;
+}
+
 /* Figures and rasterized tables */
 .reader-content .figure {
   margin: 1.25rem 0;

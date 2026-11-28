@@ -1,30 +1,35 @@
 # CONTENT_STATUS.md — Textbook Extraction & Translation Audit
 
 ## Source Inventory (Verified Phase 1)
-- **Total OEBPS HTML/XHTML files:** 43 (plus root `5fzmlxy5.html`)
+- **Total OEBPS HTML/XHTML files:** 43 (42 content files + `toc.xhtml`; plus root `5fzmlxy5.html`)
 - **Total story words:** 180,662 (177,834 excluding `toc.xhtml`)
 - **Books & Chapters:**
   - Front Matter: Title/Copyright (`01_...-ffirs.html`), TOC (`toc.xhtml`), Introduction (`03_...-intro.html`)
-  - Book I: Getting Started with German (Chapters 1–7) — 7 chapters
-  - Book II: Speaking German on the Go (Chapters 1–6) — 6 chapters
-  - Book III: Assembling the Grammatical Foundations (Chapters 1–8) — 8 chapters
-  - Book IV: Building Detail and Precision (Chapters 1–7) — 7 chapters
-  - Book V: The Appendixes (Appendix A–E) — 5 appendices + Cheat Sheet (`42_...-cheat.xhtml`) + CD notice (`43_...-add.xhtml`)
+  - Book I: Getting Started with German (part opener + Chapters 1–7)
+  - Book II: Speaking German on the Go (part opener + Chapters 1–6)
+  - Book III: Assembling the Grammatical Foundations (part opener + Chapters 1–8)
+  - Book IV: Building Detail and Precision (part opener + Chapters 1–7)
+  - Book V: The Appendixes (part opener + Appendix A–E + Cheat Sheet `42_...-cheat.xhtml` + CD notice `43_...-add.xhtml`)
 - **Assets:** 218 PNGs in `OEBPS/images/` + `cover.jpeg` (0 missing, 0 unreferenced)
-- **Dialogues (*Talkin' the Talk*):** 48 blocks across Book I (25) and Book II (23)
-- **Tables:** 35 native HTML `<table>` elements + 96 `-tb*.png` table images
-- **Chalkboards / Figures (`-un*.png`):** 105 image references
-- **Mini-Dictionaries:** Appendix B (657 German–English entries), Appendix C (657 English–German entries)
-- **Fun & Games (Appendix D):** 28 chapter activity sets + 1 Answer Key
 
-## Phase 2 Sample Extraction Status
-| File | Title | Extraction Status | Translation Status | Notes |
-| --- | --- | --- | --- | --- |
-| `toc.xhtml` | Table of Contents | Extracted (Phase 2) | N/A | Full authoritative Book → Chapter → Section hierarchy |
-| `03_9781118491409-intro.html` | Introduction | Extracted (Phase 2) | Textbook only | Conventions, icons, overview |
-| `05_9781118491409-bk01ch01.html` | Book I, Ch 1: Warming Up to German Basics | Extracted (Phase 2) | Textbook only | Cognates, false friends, pronunciation, `-tb` table images |
-| `07_9781118491409-bk01ch03.html` | Book I, Ch 3: Meeting and Greeting | Extracted (Phase 2) | Textbook only | 9 dialogues, Words to Know boards, icons |
-| `20_9781118491409-bk03ch01.html` | Book III, Ch 1: Laying Out the Basics | Extracted (Phase 2) | Textbook only | Foundational grammar terminology |
-| `21_9781118491409-bk03ch02.html` | Book III, Ch 2: Word Gender and Case | Extracted (Phase 2) | Textbook only | Native HTML tables (`Table 2-1`, `Table 2-2`, etc.) |
-
-*All remaining 37 content files are pending Phase 3/8 extraction.*
+## Phase 3 Full Extraction Audit (`local-book-data/audit-report.json`)
+- **Source content files extracted:** `42 / 42` (`0` failed)
+- **Resumable checkpoint manifest:** `local-book-data/processing-manifest.json` (SHA-256 verified per file)
+- **Global search index entries:** `538` sections across all 42 files (`local-book-data/search-index.json`)
+- **Broken internal chapter links after normalization:** `0`
+- **Total extracted German segments:** `9,627`
+  - `word`: `3,091`
+  - `sentence`: `2,165`
+  - `phrase`: `1,631`
+  - `dictionary_entry`: `1,314` (657 Appendix B + 657 Appendix C)
+  - `table_cell`: `550`
+  - `dialogue_line`: `319`
+  - `answer`: `239` (Appendix D Answer Key)
+  - `exercise`: `200` (Appendix D activities)
+  - `heading`: `97`
+  - `verb_entry`: `21` (Appendix A verb blocks)
+- **Translation provenance (Phase 3 baseline — textbook only):**
+  - Segments with inline textbook translation: `6,424` (`translationProvenance: "textbook"`)
+  - Segments without inline textbook translation: `3,203` (`translationProvenance: "none"`, `needsReview: true` — queued for Phase 4)
+- **Rasterized Tables & Chalkboards (`local-book-data/raster-assets.json`):**
+  - `202` PNG assets (`-tb*.png` tables, `-un*.png` chalkboards/figures, `IFC_top/bottom.png`) cataloged with pixel dimensions (`transcriptionStatus: "pending"`).

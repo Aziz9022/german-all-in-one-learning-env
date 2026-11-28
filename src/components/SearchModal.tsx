@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Search, X } from 'lucide-react';
-import type { BookToc, ChapterDocument } from '../types/book';
+import type { BookToc, SearchIndexDocument } from '../types/book';
 
 interface SearchModalProps {
   toc: BookToc;
-  loadedChapters: Record<string, ChapterDocument>;
+  searchIndex: SearchIndexDocument | null;
   onSelect: (chapterId: string, anchor: string) => void;
   onClose: () => void;
 }
@@ -17,7 +17,7 @@ interface SearchResult {
   available: boolean;
 }
 
-export function SearchModal({ toc, loadedChapters, onSelect, onClose }: SearchModalProps) {
+export function SearchModal({ toc, searchIndex, onSelect, onClose }: SearchModalProps) {
   const [query, setQuery] = useState('');
   const inputRef = useRef<HTMLInputElement | null>(null);
 
@@ -38,34 +38,33 @@ export function SearchModal({ toc, loadedChapters, onSelect, onClose }: SearchMo
     const bodyMatches: SearchResult[] = [];
     const seen = new Set<string>();
 
-    // 1. Search loaded full-text sections first (prioritize section title matches over body matches)
-    for (const ch of Object.values(loadedChapters)) {
-      for (const sec of ch.searchableSections) {
-        const titleHit = sec.title.toLowerCase().includes(q);
-        const idx = sec.text.toLowerCase().indexOf(q);
-        if (titleHit || idx !== -1) {
-          const matchIdx = idx !== -1 ? idx : 0;
-          const start = Math.max(0, matchIdx - 45);
-          const end = Math.min(sec.text.length, matchIdx + q.length + 85);
-          const snippet =
-            (start > 0 ? '...' : '') +
-            sec.text.slice(start, end) +
-            (end < sec.text.length ? '...' : '');
-          const key = `${ch.id}#${sec.anchor}`;
-          seen.add(key);
-          const secLabel = sec.title === ch.title ? 'Chapter Overview' : sec.title;
-          const item: SearchResult = {
-            chapterId: ch.id,
-            anchor: sec.anchor,
-            title: `${ch.title} — ${secLabel}`,
-            context: snippet,
-            available: true,
-          };
-          if (titleHit) {
-            titleMatches.push(item);
-          } else {
-            bodyMatches.push(item);
-          }
+    // 1. Search precomputed full-book index (prioritize section title matches over body matches)
+    for (const entry of searchIndex?.entries ?? []) {
+      const titleHit = entry.sectionTitle.toLowerCase().includes(q);
+      const idx = entry.text.toLowerCase().indexOf(q);
+      if (titleHit || idx !== -1) {
+        const matchIdx = idx !== -1 ? idx : 0;
+        const start = Math.max(0, matchIdx - 45);
+        const end = Math.min(entry.text.length, matchIdx + q.length + 85);
+        const snippet =
+          (start > 0 ? '...' : '') +
+          entry.text.slice(start, end) +
+          (end < entry.text.length ? '...' : '');
+        const key = `${entry.chapterId}#${entry.anchor}`;
+        seen.add(key);
+        const secLabel =
+          entry.sectionTitle === entry.chapterTitle ? 'Chapter Overview' : entry.sectionTitle;
+        const item: SearchResult = {
+          chapterId: entry.chapterId,
+          anchor: entry.anchor,
+          title: `${entry.chapterTitle} — ${secLabel}`,
+          context: snippet,
+          available: true,
+        };
+        if (titleHit) {
+          titleMatches.push(item);
+        } else {
+          bodyMatches.push(item);
         }
       }
     }
@@ -107,7 +106,7 @@ export function SearchModal({ toc, loadedChapters, onSelect, onClose }: SearchMo
     }
 
     return out.slice(0, 35);
-  }, [query, loadedChapters, toc.books]);
+  }, [query, searchIndex, toc.books]);
 
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center bg-black/50 p-4 pt-16">

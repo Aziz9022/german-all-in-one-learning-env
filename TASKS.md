@@ -13,9 +13,13 @@
   - Built `scripts/extract_sample.py` extracting full `toc.xhtml` hierarchy and 5 representative chapters (`intro`, `bk01ch01`, `bk01ch03`, `bk03ch01`, `bk03ch02`).
   - Implemented collapsible `Book → Chapter → Section` sidebar, global typography controls (`80%–160%`, System/Sans/Serif, line height, paragraph spacing, reading width), Light/Dark/System themes, distraction-free mode, bookmarks, personal notes, and full-text + TOC search.
   - Verified desktop (`1440x900`) and mobile (`390x844`) layouts, persistence across reload, cross-chapter search jumps, and zero console/network errors in headless browser testing.
+- **Phase 3 — Content Extraction Pipeline:**
+  - Built resumable `scripts/extract_book.py` with SHA-256 checkpointing (`local-book-data/processing-manifest.json`), full-book extraction (`42 / 42` content files, `0` failed), `9,627` structured German segments with `data-seg-id` DOM hooks, `538`-entry `search-index.json`, `202`-item `raster-assets.json`, and `audit-report.json`.
+  - Updated `App.tsx` and `SearchModal.tsx` for on-demand chapter-by-chapter loading + caching and full-book search via `search-index.json`.
+  - Added styling in `src/index.css` for book part openers, mini-dictionaries (Appendix B & C), numbered exercises (Appendix D), and front matter.
 
 ## Current Task
-- Awaiting user approval to begin **Phase 3 — Content Extraction Pipeline**.
+- Awaiting user approval to begin **Phase 4 — Translation & Comprehension Engine**.
 
 ## Pending Tasks
 - **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.

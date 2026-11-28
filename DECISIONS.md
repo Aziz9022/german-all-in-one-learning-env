@@ -19,3 +19,11 @@
 ## 5. Honest Handling of Unextracted Chapters in Phase 2
 - **Decision:** Populate the sidebar with the complete authentic `toc.xhtml` hierarchy, clearly distinguish loaded sample chapters from chapters pending Phase 3/8 extraction, and never fabricate placeholder textbook text.
 - **Reason:** Adheres to incremental phase delivery and strict factual accuracy.
+
+## 6. Chapter-by-Chapter Lazy Loading + Precomputed Global Search Index (Phase 3)
+- **Decision:** Extract all 42 OEBPS content files into per-chapter JSON files under `local-book-data/chapters/` alongside a compact `search-index.json` (538 sections) and `segments/<id>.json` (9,627 structured segments). Load only `toc.json` and `search-index.json` at app startup and fetch individual chapter JSONs on demand.
+- **Reason:** Keeps initial startup fast and avoids mounting 880 pages into memory at once while supporting instant search across all 5 books and appendices.
+
+## 7. Honest Provenance Tagging & Pending Raster Transcription
+- **Decision:** Tag inline textbook translations as `translationProvenance: "textbook"`, leave segments without inline glosses as `translationProvenance: "none"` (`status: "extracted"`, `needsReview: true`), and inventory all 202 `-tb`/`-un`/`IFC_` PNG assets in `raster-assets.json` (`transcriptionStatus: "pending"`).
+- **Reason:** Never marks unverified or missing translations as verified and tracks raster tables/chalkboards explicitly for Phase 4/8 processing.
