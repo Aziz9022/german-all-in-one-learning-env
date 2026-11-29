@@ -12,8 +12,8 @@ tsconfig.tsbuildinfo
 
 # Private personal backup repository: source book + extracted data are included
 # ONLY because this GitHub repository is strictly private (never make public).
-local-book-data/_tmp_*
-local-book-data/raster-ocr-sample.json
+public/local-book-data/_tmp_*
+public/local-book-data/raster-ocr-sample.json
 
 # Editor / OS artifacts
 .DS_Store

@@ -55,6 +55,7 @@ import {
   type ImportedBookBundle,
 } from './utils/db';
 import { mergeLearningData } from './utils/backup';
+import { resolvePublicAssetUrl } from './utils/assetUrl';
 import { lookupWordLocally } from './utils/lookup';
 import {
   advanceSrsState,
@@ -229,12 +230,11 @@ export function App() {
     let cancelled = false;
     async function boot() {
       try {
-        const baseUrl = import.meta.env.BASE_URL;
         const [tocRes, idxRes, verbsRes, lexRes] = await Promise.all([
-          fetch(`${baseUrl}local-book-data/toc.json`),
-          fetch(`${baseUrl}local-book-data/search-index.json`),
-          fetch(`${baseUrl}local-book-data/verbs.json`),
-          fetch(`${baseUrl}local-book-data/lexicon.json`),
+          fetch(resolvePublicAssetUrl('local-book-data/toc.json')),
+          fetch(resolvePublicAssetUrl('local-book-data/search-index.json')),
+          fetch(resolvePublicAssetUrl('local-book-data/verbs.json')),
+          fetch(resolvePublicAssetUrl('local-book-data/lexicon.json')),
         ]);
         if (tocRes.ok) {
           const tocData = (await tocRes.json()) as BookToc;
@@ -279,7 +279,7 @@ export function App() {
     const loadChapter = async (): Promise<ChapterDocument> => {
       if (loadedChapters[location.chapterId]) return loadedChapters[location.chapterId];
       try {
-        const res = await fetch(`${import.meta.env.BASE_URL}local-book-data/chapters/${location.chapterId}.json`);
+        const res = await fetch(resolvePublicAssetUrl(`local-book-data/chapters/${location.chapterId}.json`));
         if (res.ok) {
           const doc = (await res.json()) as ChapterDocument;
           void idbCacheChapter(doc);
@@ -296,7 +296,7 @@ export function App() {
     const loadSegs = async (): Promise<ChapterSegmentsDocument | null> => {
       if (loadedSegments[location.chapterId]) return null;
       try {
-        const res = await fetch(`${import.meta.env.BASE_URL}local-book-data/segments/${location.chapterId}.json`);
+        const res = await fetch(resolvePublicAssetUrl(`local-book-data/segments/${location.chapterId}.json`));
         if (res.ok) {
           const doc = (await res.json()) as ChapterSegmentsDocument;
           void idbCacheSegments(doc);
