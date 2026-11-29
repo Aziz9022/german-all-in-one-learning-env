@@ -8,6 +8,7 @@ tsconfig.tsbuildinfo
 # Environment and secrets
 .env
 .env.*
+!.env.example
 
 # Private personal backup repository: source book + extracted data are included
 # ONLY because this GitHub repository is strictly private (never make public).

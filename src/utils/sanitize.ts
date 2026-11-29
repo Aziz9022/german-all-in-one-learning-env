@@ -5,10 +5,15 @@ import DOMPurify from 'dompurify';
  * Strips scripts, inline event handlers, and blocks untrusted image sources.
  */
 export function sanitizeChapterHtml(rawHtml: string): string {
+  const baseUrl = import.meta.env.BASE_URL || '/';
+  const baseImagePrefix = `${baseUrl}book-assets/images/`;
+
   DOMPurify.addHook('uponSanitizeAttribute', (node, data) => {
     if (node.tagName === 'IMG' && data.attrName === 'src') {
       const val = data.attrValue.trim();
-      if (!val.startsWith('/book-assets/images/')) {
+      if (val.startsWith('/book-assets/images/')) {
+        data.attrValue = `${baseUrl}${val.slice(1)}`;
+      } else if (!val.startsWith(baseImagePrefix)) {
         data.keepAttr = false;
       }
     }
