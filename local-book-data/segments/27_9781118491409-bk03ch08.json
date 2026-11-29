@@ -1,0 +1,5955 @@
+{
+  "chapterId": "27_9781118491409-bk03ch08",
+  "file": "27_9781118491409-bk03ch08.html",
+  "segments": [
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0001",
+      "german": "aufstehen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:10",
+      "phoneticGuide": null,
+      "textbookTranslation": "to get up",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "aufstehen",
+          "baseForm": "aufstehen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to get up",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0002",
+      "german": "auf-;",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:10",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "auf-",
+          "baseForm": "auf-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0003",
+      "german": "auf- + stehen",
+      "contentType": "phrase",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:10",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "auf-",
+          "baseForm": "auf-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "stehen",
+          "baseForm": "stehen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0004",
+      "german": "umsteigen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:11",
+      "phoneticGuide": null,
+      "textbookTranslation": "to change [trains, planes, and so on]",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "umsteigen",
+          "baseForm": "umsteigen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to change [trains, planes, and so on]",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0005",
+      "german": "um-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:11",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "um-",
+          "baseForm": "um-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "around",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "around"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0006",
+      "german": "-steig-en.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:11",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-steig-en",
+          "baseForm": "-steig-en",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0007",
+      "german": "Unterbrechen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:11",
+      "phoneticGuide": null,
+      "textbookTranslation": "to interrupt",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Unterbrechen",
+          "baseForm": "Unterbrechen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to interrupt",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0008",
+      "german": "brechen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:11",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "brechen",
+          "baseForm": "brechen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0009",
+      "german": "un-ter-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:11",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "un-ter-",
+          "baseForm": "un-ter-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0010",
+      "german": "-en.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:11",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "-en",
+          "baseForm": "-en",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "I live, you live, he lives",
+          "provenance": "22_9781118491409-bk03ch03.html"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": "I live, you live, he lives"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0011",
+      "german": "an",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:12",
+      "phoneticGuide": null,
+      "textbookTranslation": "at, to, on",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "an",
+          "baseForm": "an",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (motion toward) or dat. (static location 'at/on')",
+          "meaning": "at / on",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0012",
+      "german": "aus",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:12",
+      "phoneticGuide": null,
+      "textbookTranslation": "from, out",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "aus",
+          "baseForm": "aus",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "dative preposition (always triggers dative case)",
+          "meaning": "from / out of",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0013",
+      "german": "machen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:12",
+      "phoneticGuide": null,
+      "textbookTranslation": "to make",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "machen",
+          "baseForm": "machen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to make",
+          "provenance": "25_9781118491409-bk03ch06.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0014",
+      "german": "anmachen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:12",
+      "phoneticGuide": null,
+      "textbookTranslation": "to turn on",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "anmachen",
+          "baseForm": "anmachen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to turn on",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0015",
+      "german": "ausmachen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:12",
+      "phoneticGuide": null,
+      "textbookTranslation": "to turn off",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "ausmachen",
+          "baseForm": "ausmachen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to turn off",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0016",
+      "german": "anmachen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:12",
+      "phoneticGuide": null,
+      "textbookTranslation": "to make a pass at someone, as well as to mix/dress [a salad]",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "anmachen",
+          "baseForm": "anmachen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to turn on",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a2:seg-0017",
+      "german": "ausmachen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a2",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:12",
+      "phoneticGuide": "to arrange, to plan",
+      "textbookTranslation": "sans prefix",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "ausmachen",
+          "baseForm": "ausmachen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to turn off",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a3:seg-0018",
+      "german": "aufstehen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a3",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:14",
+      "phoneticGuide": null,
+      "textbookTranslation": "to get up",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "aufstehen",
+          "baseForm": "aufstehen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to get up",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a3:seg-0019",
+      "german": "auf-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a3",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:14",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "auf-",
+          "baseForm": "auf-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a3:seg-0020",
+      "german": "stehen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a3",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:14",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "stehen",
+          "baseForm": "stehen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a3:seg-0021",
+      "german": "auf-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a3",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:14",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "auf-",
+          "baseForm": "auf-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a3:seg-0022",
+      "german": "Ich",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a3",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:14",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "I"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a3:seg-0023",
+      "german": "stehe meistens um sechs Uhr auf.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a3",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:14",
+      "phoneticGuide": null,
+      "textbookTranslation": "I usually get up at 6 a.m.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "stehe",
+          "baseForm": "stehe",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "meistens",
+          "baseForm": "meistens",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "um",
+          "baseForm": "um",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "accusative preposition (clock time 'at' / 'around')",
+          "meaning": "at / around",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "sechs",
+          "baseForm": "sechs",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Uhr",
+          "baseForm": "Uhr",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "o’clock",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "auf",
+          "baseForm": "auf",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (onto) or dat. (resting on top of)",
+          "meaning": "on / onto / at",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0024",
+      "german": "Using separable-prefix verbs in the present tense",
+      "contentType": "heading",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:25",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Using",
+          "baseForm": "Using",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "separable-prefix",
+          "baseForm": "separable-prefix",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "verbs",
+          "baseForm": "verbs",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "the",
+          "baseForm": "the",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "present",
+          "baseForm": "present",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "tense",
+          "baseForm": "tense",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0025",
+      "german": "fest-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "fest-",
+          "baseForm": "fest-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0026",
+      "german": "festhalten",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": "to hold on",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "festhalten",
+          "baseForm": "festhalten",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to hold on",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0027",
+      "german": "Ich halte mich fest.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:29",
+      "phoneticGuide": null,
+      "textbookTranslation": "I’m holding on tight.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "halte",
+          "baseForm": "halten",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -e) of 'halten'",
+          "meaning": "to hold, to stop; hold, stop",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "mich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "accusative / reflexive object pronoun ('me / myself')",
+          "meaning": "me",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "fest",
+          "baseForm": "Fest",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun",
+          "grammarRole": "neuter noun (das Fest)",
+          "meaning": "celebration, festival",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "accusative",
+        "reflexive-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Accusative case marks the direct object (e.g., masculine 'der/ein' changes to 'den/einen')."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0028",
+      "german": "Halte,",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:29",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Halte",
+          "baseForm": "Halte",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0029",
+      "german": "Statements, both positive and negative:",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:31",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Statements",
+          "baseForm": "Statements",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "both",
+          "baseForm": "both",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "positive",
+          "baseForm": "positive",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "and",
+          "baseForm": "and",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "negative",
+          "baseForm": "negative",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0030",
+      "german": "Wir haben viel vor.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:31",
+      "phoneticGuide": null,
+      "textbookTranslation": "We’re planning to do a lot [of activities].",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wir",
+          "baseForm": "wir",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person plural subject pronoun (nominative)",
+          "meaning": "we",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "viel",
+          "baseForm": "viel",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "much, a lot",
+          "provenance": "24_9781118491409-bk03ch05.html"
+        },
+        {
+          "token": "vor",
+          "baseForm": "vor",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (in front of, motion) or dat. (in front of / ago)",
+          "meaning": "in front of / before / ago",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0031",
+      "german": "vorhaben",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:31",
+      "phoneticGuide": null,
+      "textbookTranslation": "to plan",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "vorhaben",
+          "baseForm": "vorhaben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to plan",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0032",
+      "german": "haben",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:31",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to have"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0033",
+      "german": "vor-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:31",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "vor-",
+          "baseForm": "vor-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0034",
+      "german": "Wir haben nicht viel vor.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:31",
+      "phoneticGuide": null,
+      "textbookTranslation": "We’re not planning to do much.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wir",
+          "baseForm": "wir",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person plural subject pronoun (nominative)",
+          "meaning": "we",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "nicht",
+          "baseForm": "nicht",
+          "article": null,
+          "gender": null,
+          "pos": "adverb / negation",
+          "grammarRole": "negates verbs, adjectives, or whole clauses",
+          "meaning": "not",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "viel",
+          "baseForm": "viel",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "much, a lot",
+          "provenance": "24_9781118491409-bk03ch05.html"
+        },
+        {
+          "token": "vor",
+          "baseForm": "vor",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (in front of, motion) or dat. (in front of / ago)",
+          "meaning": "in front of / before / ago",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "negation"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Negation uses 'kein-' before nouns without 'the', and 'nicht' for verbs, adjectives, or whole statements."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0035",
+      "german": "Yes/no questions and commands:",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:32",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Yes",
+          "baseForm": "Yes",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "no",
+          "baseForm": "no",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "questions",
+          "baseForm": "questions",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "and",
+          "baseForm": "and",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "commands",
+          "baseForm": "commands",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0036",
+      "german": "Kommst du am Sonntag vom Urlaub zurück?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:32",
+      "phoneticGuide": null,
+      "textbookTranslation": "Are you coming back from vacation on Sunday?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Kommst",
+          "baseForm": "Kommst",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "du",
+          "baseForm": "du",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "2nd-person singular informal subject pronoun (nominative)",
+          "meaning": "you (informal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "am",
+          "baseForm": "an + dem",
+          "article": null,
+          "gender": null,
+          "pos": "preposition + article",
+          "grammarRole": "contraction of 'an + dem' (dative)",
+          "meaning": "at the / on",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Sonntag",
+          "baseForm": "Sonntag",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "So",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "vom",
+          "baseForm": "von + dem",
+          "article": null,
+          "gender": null,
+          "pos": "preposition + article",
+          "grammarRole": "contraction of dative 'von + dem'",
+          "meaning": "from the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Urlaub",
+          "baseForm": "Urlaub",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "vacation",
+          "provenance": "15_9781118491409-bk02ch03.html"
+        },
+        {
+          "token": "zurück",
+          "baseForm": "zurück",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "dative",
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Yes/No Question (V1): Conjugated verb in position 1 + subject",
+      "explanationNotes": [
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions.",
+        "German yes/no questions invert word order by placing the conjugated verb first (no 'do/does' helper needed)."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0037",
+      "german": "zurückkommen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:32",
+      "phoneticGuide": null,
+      "textbookTranslation": "to come back",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "zurückkommen",
+          "baseForm": "zurückkommen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to come back",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0038",
+      "german": "Kommst,",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:32",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Kommst",
+          "baseForm": "Kommst",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0039",
+      "german": "zurückkommen,",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:32",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "zurückkommen",
+          "baseForm": "zurückkommen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to come back",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to come back"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0040",
+      "german": "zurück",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:32",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "zurück",
+          "baseForm": "zurück",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0041",
+      "german": "Sentences or questions with a modal verb (such as dürfen or möchten) in addition to the separable-prefix verb:",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:33",
+      "phoneticGuide": null,
+      "textbookTranslation": "usually",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Sentences",
+          "baseForm": "Sentences",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "or",
+          "baseForm": "or",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "questions",
+          "baseForm": "questions",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "with",
+          "baseForm": "with",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "a",
+          "baseForm": "a",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "modal",
+          "baseForm": "modal",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "verb",
+          "baseForm": "verb",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "such",
+          "baseForm": "such",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "as",
+          "baseForm": "as",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "dürfen",
+          "baseForm": "dürfen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'dürfen'",
+          "meaning": "may / are allowed to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "or",
+          "baseForm": "or",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "möchten",
+          "baseForm": "mögen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "plural/formal polite form ('would like')",
+          "meaning": "would like",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "addition",
+          "baseForm": "addition",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "to",
+          "baseForm": "to",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "the",
+          "baseForm": "the",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "separable-prefix",
+          "baseForm": "separable-prefix",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "verb",
+          "baseForm": "verb",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "'dürfen' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0042",
+      "german": "Alle Gäste dürfen mitmachen.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:33",
+      "phoneticGuide": null,
+      "textbookTranslation": "All the guests may join in.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Alle",
+          "baseForm": "alle",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "all",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "Gäste",
+          "baseForm": "Gäste",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "dürfen",
+          "baseForm": "dürfen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'dürfen'",
+          "meaning": "may / are allowed to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "mitmachen",
+          "baseForm": "mitmachen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to join in",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "'dürfen' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0043",
+      "german": "mitmachen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:33",
+      "phoneticGuide": null,
+      "textbookTranslation": "to join in",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "mitmachen",
+          "baseForm": "mitmachen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to join in",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0044",
+      "german": "dürfen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:33",
+      "phoneticGuide": null,
+      "textbookTranslation": "may, to be allowed to",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "dürfen",
+          "baseForm": "dürfen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'dürfen'",
+          "meaning": "may / are allowed to",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0045",
+      "german": "mitmachen,",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:33",
+      "phoneticGuide": null,
+      "textbookTranslation": "See Book III, Chapter 6 for info on modal verbs.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "mitmachen",
+          "baseForm": "mitmachen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to join in",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0046",
+      "german": "Sentences with multiple clauses:",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:34",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Sentences",
+          "baseForm": "Sentences",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "with",
+          "baseForm": "with",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "multiple",
+          "baseForm": "multiple",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "clauses",
+          "baseForm": "clauses",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0047",
+      "german": "Die Regierung soll das Gesetz abschaffen.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:36",
+      "phoneticGuide": null,
+      "textbookTranslation": "The government should do away with [repeal] the law.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Regierung",
+          "baseForm": "Regierung",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "soll",
+          "baseForm": "sollen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "1st/3rd-sg. present of 'sollen' (duty/expectation)",
+          "meaning": "should / am supposed to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "das",
+          "baseForm": "das",
+          "article": null,
+          "gender": null,
+          "pos": "article / pronoun",
+          "grammarRole": "neuter definite article ('the' — nom./acc.) or 'that'",
+          "meaning": "the / that",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Gesetz",
+          "baseForm": "Gesetz",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "abschaffen",
+          "baseForm": "abschaffen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "'soll' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0048",
+      "german": "Die Regierung schafft das Gesetz ab.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:37",
+      "phoneticGuide": null,
+      "textbookTranslation": "The government is doing away with [repealing] the law.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Regierung",
+          "baseForm": "Regierung",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "schafft",
+          "baseForm": "schafft",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "das",
+          "baseForm": "das",
+          "article": null,
+          "gender": null,
+          "pos": "article / pronoun",
+          "grammarRole": "neuter definite article ('the' — nom./acc.) or 'that'",
+          "meaning": "the / that",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Gesetz",
+          "baseForm": "Gesetz",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "ab",
+          "baseForm": "ab",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "starting at, away, off",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0049",
+      "german": "Um wie viel Uhr möchten Sie aufstehen?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:38",
+      "phoneticGuide": null,
+      "textbookTranslation": "What time would you like to get up?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Um",
+          "baseForm": "um",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "accusative preposition (clock time 'at' / 'around')",
+          "meaning": "at / around",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "wie",
+          "baseForm": "wie",
+          "article": null,
+          "gender": null,
+          "pos": "interrogative / adverb",
+          "grammarRole": "question word ('how') or comparison ('as / like')",
+          "meaning": "how / like / as",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "viel",
+          "baseForm": "viel",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "much, a lot",
+          "provenance": "24_9781118491409-bk03ch05.html"
+        },
+        {
+          "token": "Uhr",
+          "baseForm": "Uhr",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "o’clock",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "möchten",
+          "baseForm": "mögen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "plural/formal polite form ('would like')",
+          "meaning": "would like",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "aufstehen",
+          "baseForm": "aufstehen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to get up",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "questions",
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "German yes/no questions invert word order by placing the conjugated verb first (no 'do/does' helper needed).",
+        "'möchten' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0050",
+      "german": "Um wie viel Uhr stehen Sie auf?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:39",
+      "phoneticGuide": null,
+      "textbookTranslation": "What time are you getting up?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Um",
+          "baseForm": "um",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "accusative preposition (clock time 'at' / 'around')",
+          "meaning": "at / around",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "wie",
+          "baseForm": "wie",
+          "article": null,
+          "gender": null,
+          "pos": "interrogative / adverb",
+          "grammarRole": "question word ('how') or comparison ('as / like')",
+          "meaning": "how / like / as",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "viel",
+          "baseForm": "viel",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "much, a lot",
+          "provenance": "24_9781118491409-bk03ch05.html"
+        },
+        {
+          "token": "Uhr",
+          "baseForm": "Uhr",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "o’clock",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "stehen",
+          "baseForm": "stehen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "auf",
+          "baseForm": "auf",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (onto) or dat. (resting on top of)",
+          "meaning": "on / onto / at",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Yes/No Question (V1): Conjugated verb in position 1 + subject",
+      "explanationNotes": [
+        "German yes/no questions invert word order by placing the conjugated verb first (no 'do/does' helper needed)."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0051",
+      "german": "Das Konzert kann nur bei schönem Wetter stattfinden.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:40",
+      "phoneticGuide": null,
+      "textbookTranslation": "The concert can only take place with good weather.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Das",
+          "baseForm": "das",
+          "article": null,
+          "gender": null,
+          "pos": "article / pronoun",
+          "grammarRole": "neuter definite article ('the' — nom./acc.) or 'that'",
+          "meaning": "the / that",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Konzert",
+          "baseForm": "Konzert",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "concert",
+          "provenance": "14_9781118491409-bk02ch02.html"
+        },
+        {
+          "token": "kann",
+          "baseForm": "können",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "1st/3rd-sg. present of 'können' (pushes main verb to end as infinitive)",
+          "meaning": "can / am able to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "nur",
+          "baseForm": "nur",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "only",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "bei",
+          "baseForm": "bei",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "dative preposition ('at / near / with')",
+          "meaning": "at / with / near",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "schönem",
+          "baseForm": "schönem",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Wetter",
+          "baseForm": "Wetter",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun",
+          "grammarRole": "neuter noun (das Wetter)",
+          "meaning": "weather",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "stattfinden",
+          "baseForm": "stattfinden",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "'kann' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0052",
+      "german": "Das Konzert findet nur bei schönem Wetter statt.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:41",
+      "phoneticGuide": null,
+      "textbookTranslation": "The concert only takes place with good weather.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Das",
+          "baseForm": "das",
+          "article": null,
+          "gender": null,
+          "pos": "article / pronoun",
+          "grammarRole": "neuter definite article ('the' — nom./acc.) or 'that'",
+          "meaning": "the / that",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Konzert",
+          "baseForm": "Konzert",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "concert",
+          "provenance": "14_9781118491409-bk02ch02.html"
+        },
+        {
+          "token": "findet",
+          "baseForm": "finden",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -t) of 'finden'",
+          "meaning": "to find",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "nur",
+          "baseForm": "nur",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "only",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "bei",
+          "baseForm": "bei",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "dative preposition ('at / near / with')",
+          "meaning": "at / with / near",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "schönem",
+          "baseForm": "schönem",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Wetter",
+          "baseForm": "Wetter",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun",
+          "grammarRole": "neuter noun (das Wetter)",
+          "meaning": "weather",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "statt",
+          "baseForm": "statt",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "instead of",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0053",
+      "german": "Muss der Präsident zurücktreten?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:42",
+      "phoneticGuide": null,
+      "textbookTranslation": "Does the president have to resign?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Muss",
+          "baseForm": "müssen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "1st/3rd-sg. present of 'müssen'",
+          "meaning": "must / have to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "der",
+          "baseForm": "der",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc. nom., fem. dat./gen., or pl. gen.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Präsident",
+          "baseForm": "Präsident",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Präsident)",
+          "meaning": "the president",
+          "provenance": "21_9781118491409-bk03ch02.html"
+        },
+        {
+          "token": "zurücktreten",
+          "baseForm": "zurücktreten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "questions",
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "German yes/no questions invert word order by placing the conjugated verb first (no 'do/does' helper needed).",
+        "'muss' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0054",
+      "german": "Tritt der Präsident zurück?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:43",
+      "phoneticGuide": null,
+      "textbookTranslation": "Is the president resigning?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Tritt",
+          "baseForm": "Tritt",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "der",
+          "baseForm": "der",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc. nom., fem. dat./gen., or pl. gen.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Präsident",
+          "baseForm": "Präsident",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Präsident)",
+          "meaning": "the president",
+          "provenance": "21_9781118491409-bk03ch02.html"
+        },
+        {
+          "token": "zurück",
+          "baseForm": "zurück",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Yes/No Question (V1): Conjugated verb in position 1 + subject",
+      "explanationNotes": [
+        "German yes/no questions invert word order by placing the conjugated verb first (no 'do/does' helper needed)."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0055",
+      "german": "Ich darf nicht einschlafen.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:44",
+      "phoneticGuide": null,
+      "textbookTranslation": "I must not fall asleep.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "darf",
+          "baseForm": "dürfen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "1st/3rd-sg. present of 'dürfen' (permission)",
+          "meaning": "may / am allowed to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "nicht",
+          "baseForm": "nicht",
+          "article": null,
+          "gender": null,
+          "pos": "adverb / negation",
+          "grammarRole": "negates verbs, adjectives, or whole clauses",
+          "meaning": "not",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "einschlafen",
+          "baseForm": "einschlafen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "modal-verbs",
+        "negation"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "'darf' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form.",
+        "Negation uses 'kein-' before nouns without 'the', and 'nicht' for verbs, adjectives, or whole statements."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0056",
+      "german": "Ich schlafe nicht ein",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:45",
+      "phoneticGuide": null,
+      "textbookTranslation": "I’m not falling asleep.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "schlafe",
+          "baseForm": "schlafen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -e) of 'schlafen'",
+          "meaning": "to sleep",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "nicht",
+          "baseForm": "nicht",
+          "article": null,
+          "gender": null,
+          "pos": "adverb / negation",
+          "grammarRole": "negates verbs, adjectives, or whole clauses",
+          "meaning": "not",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ein",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — masc. nom. or neuter nom./acc.)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "negation"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Negation uses 'kein-' before nouns without 'the', and 'nicht' for verbs, adjectives, or whole statements."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0057",
+      "german": "Können Sie mir bitte die Details mitteilen?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:46",
+      "phoneticGuide": null,
+      "textbookTranslation": "Could you send me the details, please?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Können",
+          "baseForm": "können",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'können'",
+          "meaning": "can / to be able to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "mir",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "dative indirect object pronoun ('to/for me')",
+          "meaning": "to me / me",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "bitte",
+          "baseForm": "bitte",
+          "article": null,
+          "gender": null,
+          "pos": "expression",
+          "grammarRole": "politeness particle ('please / you're welcome')",
+          "meaning": "please / you're welcome",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Details",
+          "baseForm": "Details",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "mitteilen",
+          "baseForm": "mitteilen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "dative",
+        "questions",
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions.",
+        "German yes/no questions invert word order by placing the conjugated verb first (no 'do/does' helper needed).",
+        "'können' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a5:seg-0058",
+      "german": "Teilen Sie mir bitte die Details mit.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a5",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:47",
+      "phoneticGuide": null,
+      "textbookTranslation": "Please send me the details.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Teilen",
+          "baseForm": "Teilen",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "mir",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "dative indirect object pronoun ('to/for me')",
+          "meaning": "to me / me",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "bitte",
+          "baseForm": "bitte",
+          "article": null,
+          "gender": null,
+          "pos": "expression",
+          "grammarRole": "politeness particle ('please / you're welcome')",
+          "meaning": "please / you're welcome",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Details",
+          "baseForm": "Details",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "mit",
+          "baseForm": "mit",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "dative preposition (always triggers dative case)",
+          "meaning": "with",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "dative"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a7:seg-0059",
+      "german": "Erkennen Sie einige Verben?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a7",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:53",
+      "phoneticGuide": null,
+      "textbookTranslation": "Do you recognize some verbs?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Erkennen",
+          "baseForm": "erkennen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to recognize",
+          "provenance": "32_9781118491409-bk04ch04.html"
+        },
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "einige",
+          "baseForm": "einige",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Verben",
+          "baseForm": "Verben",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Yes/No Question (V1): Conjugated verb in position 1 + subject",
+      "explanationNotes": [
+        "German yes/no questions invert word order by placing the conjugated verb first (no 'do/does' helper needed)."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a7:seg-0060",
+      "german": "emp-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a7",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:53",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "emp-",
+          "baseForm": "emp-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a7:seg-0061",
+      "german": "ge-,",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a7",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:53",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "ge-",
+          "baseForm": "ge-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0062",
+      "german": "Ich verspreche dir einen Rosengarten.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:62",
+      "phoneticGuide": null,
+      "textbookTranslation": "I promise you a rose garden.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "verspreche",
+          "baseForm": "versprechen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -e) of 'versprechen'",
+          "meaning": "to promise",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "dir",
+          "baseForm": "du",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "dative pronoun ('to/for you', informal)",
+          "meaning": "to you / you",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "einen",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — masc. accusative direct object)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Rosengarten",
+          "baseForm": "Rosengarten",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "accusative",
+        "dative"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Accusative case marks the direct object (e.g., masculine 'der/ein' changes to 'den/einen').",
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0063",
+      "german": "versprechen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:62",
+      "phoneticGuide": null,
+      "textbookTranslation": "to promise",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "versprechen",
+          "baseForm": "versprechen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to promise",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0064",
+      "german": "Viele Fluggäste vergessen ihre Geräte während der Landung auszuschalten.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:63",
+      "phoneticGuide": null,
+      "textbookTranslation": "Many air passengers forget to turn off their devices while landing.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Viele",
+          "baseForm": "Viele",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Fluggäste",
+          "baseForm": "Fluggäste",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "vergessen",
+          "baseForm": "vergessen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to forget",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "ihre",
+          "baseForm": "ihre",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Geräte",
+          "baseForm": "Geräte",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "während",
+          "baseForm": "während",
+          "article": null,
+          "gender": null,
+          "pos": "preposition / conjunction",
+          "grammarRole": "genitive preposition ('during') or subordinating conjunction ('while')",
+          "meaning": "during / while",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "der",
+          "baseForm": "der",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc. nom., fem. dat./gen., or pl. gen.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Landung",
+          "baseForm": "Landung",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "auszuschalten",
+          "baseForm": "auszuschalten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Subordinate clause ('während'): conjugated verb pushed to the end",
+      "explanationNotes": [
+        "'während' is a subordinating conjunction — it kicks the conjugated verb to the very end of its clause."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0065",
+      "german": "Ich empfehle Ihnen diesen österreichischen Weißwein.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:64",
+      "phoneticGuide": null,
+      "textbookTranslation": "I recommend this Austrian white wine.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "empfehle",
+          "baseForm": "empfehle",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Ihnen",
+          "baseForm": "sie/Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "dative pronoun ('to them'; capitalized 'Ihnen' = formal 'to you')",
+          "meaning": "to them / to you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "diesen",
+          "baseForm": "dieser",
+          "article": null,
+          "gender": null,
+          "pos": "demonstrative",
+          "grammarRole": "demonstrative ('this' — masc. acc.)",
+          "meaning": "this",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "österreichischen",
+          "baseForm": "österreichischen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Weißwein",
+          "baseForm": "Weißwein",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Weißwein)",
+          "meaning": "white wine",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "dative"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0066",
+      "german": "Wie gefällt Ihnen dieses Restaurant?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:65",
+      "phoneticGuide": null,
+      "textbookTranslation": "How do you like this restaurant?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wie",
+          "baseForm": "wie",
+          "article": null,
+          "gender": null,
+          "pos": "interrogative / adverb",
+          "grammarRole": "question word ('how') or comparison ('as / like')",
+          "meaning": "how / like / as",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "gefällt",
+          "baseForm": "gefällt",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Ihnen",
+          "baseForm": "sie/Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "dative pronoun ('to them'; capitalized 'Ihnen' = formal 'to you')",
+          "meaning": "to them / to you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "dieses",
+          "baseForm": "dieser",
+          "article": null,
+          "gender": null,
+          "pos": "demonstrative",
+          "grammarRole": "demonstrative ('this' — neuter nom./acc.)",
+          "meaning": "this",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Restaurant",
+          "baseForm": "Restaurant",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun",
+          "grammarRole": "neuter noun (das Restaurant)",
+          "meaning": "dâs rês-tuh- ron",
+          "provenance": "05_9781118491409-bk01ch01.html"
+        }
+      ],
+      "grammarRefs": [
+        "dative",
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "W-Question: Question word ('wie') + conjugated verb (position 2) + subject",
+      "explanationNotes": [
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions.",
+        "In German information questions, the question word comes first and the conjugated verb stays in position 2."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0067",
+      "german": "gefallen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:65",
+      "phoneticGuide": null,
+      "textbookTranslation": "to like",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "gefallen",
+          "baseForm": "gefallen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "past participle of 'gefallen' (used with 'haben' for present perfect)",
+          "meaning": "to like",
+          "provenance": "Appendix A"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0068",
+      "german": "wie",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:65",
+      "phoneticGuide": null,
+      "textbookTranslation": "how",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "wie",
+          "baseForm": "wie",
+          "article": null,
+          "gender": null,
+          "pos": "interrogative / adverb",
+          "grammarRole": "question word ('how') or comparison ('as / like')",
+          "meaning": "how / like / as",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0069",
+      "german": "Erklären Sie das bitte noch einmal.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": "Please explain that again .",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Erklären",
+          "baseForm": "Erklären",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "imperative",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        },
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "das",
+          "baseForm": "das",
+          "article": null,
+          "gender": null,
+          "pos": "article / pronoun",
+          "grammarRole": "neuter definite article ('the' — nom./acc.) or 'that'",
+          "meaning": "the / that",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "bitte",
+          "baseForm": "bitte",
+          "article": null,
+          "gender": null,
+          "pos": "expression",
+          "grammarRole": "politeness particle ('please / you're welcome')",
+          "meaning": "please / you're welcome",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "noch",
+          "baseForm": "noch",
+          "article": null,
+          "gender": null,
+          "pos": "adverb",
+          "grammarRole": "temporal/additive adverb ('still / yet / else')",
+          "meaning": "still / yet",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "einmal",
+          "baseForm": "einmal",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0070",
+      "german": "Erklären",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": "to explain",
+      "textbookTranslation": "imperative",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Erklären",
+          "baseForm": "Erklären",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "imperative",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0071",
+      "german": "Sie will ihren Mann verlassen.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:68",
+      "phoneticGuide": null,
+      "textbookTranslation": "She wants to leave her husband .",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "will",
+          "baseForm": "wollen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "1st/3rd-sg. present of 'wollen' (intention)",
+          "meaning": "want to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ihren",
+          "baseForm": "ihren",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Mann",
+          "baseForm": "Mann",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Mann)",
+          "meaning": "man, husband",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "verlassen",
+          "baseForm": "verlassen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to leave",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "'will' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0072",
+      "german": "wollen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:68",
+      "phoneticGuide": null,
+      "textbookTranslation": "to want to",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "wollen",
+          "baseForm": "wollen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'wollen'",
+          "meaning": "want to",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0073",
+      "german": "verlassen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:68",
+      "phoneticGuide": null,
+      "textbookTranslation": "to leave",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "verlassen",
+          "baseForm": "verlassen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to leave",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0074",
+      "german": "Verfahren viele Touristen sich in der Stadt?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:69",
+      "phoneticGuide": null,
+      "textbookTranslation": "Do many tourists get lost in the city?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Verfahren",
+          "baseForm": "Verfahren",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "viele",
+          "baseForm": "viele",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Touristen",
+          "baseForm": "Touristen",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "sich",
+          "baseForm": "sich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person reflexive pronoun ('himself / herself / itself / themselves / yourself')",
+          "meaning": "oneself",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "der",
+          "baseForm": "der",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc. nom., fem. dat./gen., or pl. gen.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Stadt",
+          "baseForm": "Stadt",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "questions",
+        "reflexive-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Yes/No Question (V1): Conjugated verb in position 1 + subject",
+      "explanationNotes": [
+        "German yes/no questions invert word order by placing the conjugated verb first (no 'do/does' helper needed)."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a8:seg-0075",
+      "german": "verfahren",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a8",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:69",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "verfahren",
+          "baseForm": "verfahren",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a9:seg-0076",
+      "german": "unter-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a9",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:71",
+      "phoneticGuide": null,
+      "textbookTranslation": "down",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "unter-",
+          "baseForm": "unter-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "down",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a9:seg-0077",
+      "german": "unterzeichnen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a9",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:71",
+      "phoneticGuide": null,
+      "textbookTranslation": "to sign [a document]",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "unterzeichnen",
+          "baseForm": "unterzeichnen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to sign [a document]",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a9:seg-0078",
+      "german": "unter-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a9",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:71",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "unter-",
+          "baseForm": "unter-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "down",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "down"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a9:seg-0079",
+      "german": "bringen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a9",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:71",
+      "phoneticGuide": null,
+      "textbookTranslation": "to bring",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "bringen",
+          "baseForm": "bringen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to bring",
+          "provenance": "22_9781118491409-bk03ch03.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a9:seg-0080",
+      "german": "unterbringen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a9",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:71",
+      "phoneticGuide": null,
+      "textbookTranslation": "to accommodate",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "unterbringen",
+          "baseForm": "unterbringen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to accommodate",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0081",
+      "german": "Memorize whether the prefix is usually separable or inseparable.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:74",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Memorize",
+          "baseForm": "Memorize",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "whether",
+          "baseForm": "whether",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "the",
+          "baseForm": "the",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "prefix",
+          "baseForm": "prefix",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "is",
+          "baseForm": "is",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "usually",
+          "baseForm": "usually",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "separable",
+          "baseForm": "separable",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "or",
+          "baseForm": "or",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "inseparable",
+          "baseForm": "inseparable",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0082",
+      "german": "Um-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:75",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "Um-",
+          "baseForm": "um-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "around",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "around"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0083",
+      "german": "Umziehen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:75",
+      "phoneticGuide": null,
+      "textbookTranslation": "to move",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Umziehen",
+          "baseForm": "Umziehen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to move",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0084",
+      "german": "um-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:75",
+      "phoneticGuide": null,
+      "textbookTranslation": "around",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "um-",
+          "baseForm": "um-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "around",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0085",
+      "german": "Wann ziehst du um?",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:75",
+      "phoneticGuide": null,
+      "textbookTranslation": "When are you moving?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wann",
+          "baseForm": "wann",
+          "article": null,
+          "gender": null,
+          "pos": "interrogative",
+          "grammarRole": "question word ('when')",
+          "meaning": "when",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ziehst",
+          "baseForm": "ziehst",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "du",
+          "baseForm": "du",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "2nd-person singular informal subject pronoun (nominative)",
+          "meaning": "you (informal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "um",
+          "baseForm": "um",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "accusative preposition (clock time 'at' / 'around')",
+          "meaning": "at / around",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "W-Question: Question word ('wann') + conjugated verb (position 2) + subject",
+      "explanationNotes": [
+        "In German information questions, the question word comes first and the conjugated verb stays in position 2."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0086",
+      "german": "Über-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:76",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "Über-",
+          "baseForm": "über-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "over, across",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "over, across"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0087",
+      "german": "Übernachten",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:76",
+      "phoneticGuide": null,
+      "textbookTranslation": "to sleep",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Übernachten",
+          "baseForm": "Übernachten",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to sleep",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0088",
+      "german": "über-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:76",
+      "phoneticGuide": null,
+      "textbookTranslation": "over, across",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "über-",
+          "baseForm": "über-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "over, across",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0089",
+      "german": "Im Sommer übernachten wir oft im Zelt.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:76",
+      "phoneticGuide": null,
+      "textbookTranslation": "We often sleep in a tent in the summer.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Im",
+          "baseForm": "in + dem",
+          "article": null,
+          "gender": null,
+          "pos": "preposition + article",
+          "grammarRole": "contraction of 'in + dem' (dative)",
+          "meaning": "in the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Sommer",
+          "baseForm": "Sommer",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Sommer)",
+          "meaning": "the summer",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "übernachten",
+          "baseForm": "Übernachten",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to sleep",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        },
+        {
+          "token": "wir",
+          "baseForm": "wir",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person plural subject pronoun (nominative)",
+          "meaning": "we",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "oft",
+          "baseForm": "oft",
+          "article": null,
+          "gender": null,
+          "pos": "adverb",
+          "grammarRole": "frequency adverb",
+          "meaning": "often",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "im",
+          "baseForm": "in + dem",
+          "article": null,
+          "gender": null,
+          "pos": "preposition + article",
+          "grammarRole": "contraction of 'in + dem' (dative)",
+          "meaning": "in the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Zelt",
+          "baseForm": "Zelt",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0090",
+      "german": "Think about whether the meaning is literal or figurative.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:77",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Think",
+          "baseForm": "Think",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "about",
+          "baseForm": "about",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "whether",
+          "baseForm": "whether",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "the",
+          "baseForm": "the",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "meaning",
+          "baseForm": "meaning",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "is",
+          "baseForm": "is",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "literal",
+          "baseForm": "literal",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "or",
+          "baseForm": "or",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "figurative",
+          "baseForm": "figurative",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0091",
+      "german": "Die Fähre setzt uns ans andere Ufer über.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:77",
+      "phoneticGuide": null,
+      "textbookTranslation": "The ferry is taking us across to the other bank [side].",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Fähre",
+          "baseForm": "Fähre",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "setzt",
+          "baseForm": "setzen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -t) of 'setzen'",
+          "meaning": "to sit, to set; sit, set",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "uns",
+          "baseForm": "wir",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "accusative/dative/reflexive pronoun ('us / to us / ourselves')",
+          "meaning": "us / to us",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ans",
+          "baseForm": "ans",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "andere",
+          "baseForm": "andere",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Ufer",
+          "baseForm": "Ufer",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "über",
+          "baseForm": "über",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (over/about) or dat. (above)",
+          "meaning": "over / about",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "reflexive-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0092",
+      "german": "Übersetzen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:77",
+      "phoneticGuide": null,
+      "textbookTranslation": "to ferry across",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Übersetzen",
+          "baseForm": "übersetzen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to translate",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0093",
+      "german": "über-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:77",
+      "phoneticGuide": null,
+      "textbookTranslation": "over, across",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "über-",
+          "baseForm": "über-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "over, across",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0094",
+      "german": "Sie übersetzt sehr schnell.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:78",
+      "phoneticGuide": null,
+      "textbookTranslation": "She translates very quickly.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "übersetzt",
+          "baseForm": "übersetzen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -t) of 'übersetzen'",
+          "meaning": "to translate",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "sehr",
+          "baseForm": "sehr",
+          "article": null,
+          "gender": null,
+          "pos": "adverb",
+          "grammarRole": "degree adverb modifying adjectives/adverbs",
+          "meaning": "very",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "schnell",
+          "baseForm": "schnell",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "quickly",
+          "provenance": "20_9781118491409-bk03ch01.html"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0095",
+      "german": "Übersetzen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:78",
+      "phoneticGuide": null,
+      "textbookTranslation": "to translate",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Übersetzen",
+          "baseForm": "übersetzen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to translate",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0096",
+      "german": "über-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:78",
+      "phoneticGuide": null,
+      "textbookTranslation": "over, across",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "über-",
+          "baseForm": "über-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "over, across",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0097",
+      "german": "wider-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:79",
+      "phoneticGuide": null,
+      "textbookTranslation": "against",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "wider-",
+          "baseForm": "wider-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "against",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a10:seg-0098",
+      "german": "wieder-",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:79",
+      "phoneticGuide": null,
+      "textbookTranslation": "again",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "wieder-",
+          "baseForm": "wieder-",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "again",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0099",
+      "german": "Looking at dual-prefix verbs in the present tense",
+      "contentType": "heading",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:82",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Looking",
+          "baseForm": "Looking",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "at",
+          "baseForm": "at",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "dual-prefix",
+          "baseForm": "dual-prefix",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "verbs",
+          "baseForm": "verbs",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "the",
+          "baseForm": "the",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "present",
+          "baseForm": "present",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "tense",
+          "baseForm": "tense",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0100",
+      "german": "Ich steige im nächsten Bahnhof um.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:85",
+      "phoneticGuide": null,
+      "textbookTranslation": "I’m changing [trains] at the next station.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "steige",
+          "baseForm": "steige",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "im",
+          "baseForm": "in + dem",
+          "article": null,
+          "gender": null,
+          "pos": "preposition + article",
+          "grammarRole": "contraction of 'in + dem' (dative)",
+          "meaning": "in the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "nächsten",
+          "baseForm": "nächsten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Bahnhof",
+          "baseForm": "Bahnhof",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Bahnhof)",
+          "meaning": "train station",
+          "provenance": "13_9781118491409-bk02ch01.html"
+        },
+        {
+          "token": "um",
+          "baseForm": "um",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "accusative preposition (clock time 'at' / 'around')",
+          "meaning": "at / around",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0101",
+      "german": "umsteigen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:85",
+      "phoneticGuide": null,
+      "textbookTranslation": "to change [train, plane]",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "umsteigen",
+          "baseForm": "umsteigen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to change [trains, planes, and so on]",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0102",
+      "german": "Wiederholen Sie bitte ihre Telefonnummer.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:86",
+      "phoneticGuide": null,
+      "textbookTranslation": "Please repeat your phone number.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wiederholen",
+          "baseForm": "wiederholen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to repeat",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        },
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "bitte",
+          "baseForm": "bitte",
+          "article": null,
+          "gender": null,
+          "pos": "expression",
+          "grammarRole": "politeness particle ('please / you're welcome')",
+          "meaning": "please / you're welcome",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ihre",
+          "baseForm": "ihre",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Telefonnummer",
+          "baseForm": "Telefonnummer",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0103",
+      "german": "wiederholen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:86",
+      "phoneticGuide": null,
+      "textbookTranslation": "to repeat",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "wiederholen",
+          "baseForm": "wiederholen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to repeat",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0104",
+      "german": "Hilfe! Das Schiff geht unter!",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:87",
+      "phoneticGuide": null,
+      "textbookTranslation": "Help! The ship is sinking!",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Hilfe",
+          "baseForm": "Hilfe",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "help",
+          "provenance": "15_9781118491409-bk02ch03.html"
+        },
+        {
+          "token": "Das",
+          "baseForm": "das",
+          "article": null,
+          "gender": null,
+          "pos": "article / pronoun",
+          "grammarRole": "neuter definite article ('the' — nom./acc.) or 'that'",
+          "meaning": "the / that",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Schiff",
+          "baseForm": "Schiff",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "geht",
+          "baseForm": "gehen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -t) of 'gehen'",
+          "meaning": "to go",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "unter",
+          "baseForm": "unter",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (underward) or dat. (underneath)",
+          "meaning": "under / among",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0105",
+      "german": "untergehen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:87",
+      "phoneticGuide": null,
+      "textbookTranslation": "to sink",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "untergehen",
+          "baseForm": "untergehen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to sink",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0106",
+      "german": "Die Firma widerruft alle defekten Produkte.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:88",
+      "phoneticGuide": null,
+      "textbookTranslation": "The company is recalling all of the defective products .",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Firma",
+          "baseForm": "Firma",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "widerruft",
+          "baseForm": "Widerrufen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -t) of 'Widerrufen'",
+          "meaning": "to recall",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "alle",
+          "baseForm": "alle",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "all",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "defekten",
+          "baseForm": "defekten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Produkte",
+          "baseForm": "Produkte",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0107",
+      "german": "Widerrufen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:88",
+      "phoneticGuide": null,
+      "textbookTranslation": "to recall",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Widerrufen",
+          "baseForm": "Widerrufen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to recall",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0108",
+      "german": "Mein Freund baut sein altes Haus um.",
+      "contentType": "sentence",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:89",
+      "phoneticGuide": null,
+      "textbookTranslation": "My friend is renovating his old house.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Mein",
+          "baseForm": "mein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive",
+          "grammarRole": "possessive determiner ('my' — masc. nom. / neuter nom./acc.)",
+          "meaning": "my",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Freund",
+          "baseForm": "Freund",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "baut",
+          "baseForm": "baut",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "altes",
+          "baseForm": "altes",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Haus",
+          "baseForm": "Haus",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun",
+          "grammarRole": "neuter noun (das Haus)",
+          "meaning": "the house",
+          "provenance": "20_9781118491409-bk03ch01.html"
+        },
+        {
+          "token": "um",
+          "baseForm": "um",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "accusative preposition (clock time 'at' / 'around')",
+          "meaning": "at / around",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0109",
+      "german": "umbauen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:89",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "umbauen",
+          "baseForm": "umbauen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to renovate",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to renovate"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08#a11:seg-0110",
+      "german": "umbauen",
+      "contentType": "word",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a11",
+      "sourceFile": "27_9781118491409-bk03ch08.html",
+      "sourceLocation": "block:89",
+      "phoneticGuide": null,
+      "textbookTranslation": "to renovate",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "umbauen",
+          "baseForm": "umbauen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to renovate",
+          "provenance": "27_9781118491409-bk03ch08.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    }
+  ],
+  "rasterAssets": [
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030801a.png",
+      "fileName": "9781118491409-tb030801a.png",
+      "src": "/book-assets/images/9781118491409-tb030801a.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a4",
+      "width": 504,
+      "height": 403,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030801b.png",
+      "fileName": "9781118491409-tb030801b.png",
+      "src": "/book-assets/images/9781118491409-tb030801b.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a4",
+      "width": 504,
+      "height": 718,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030801c.png",
+      "fileName": "9781118491409-tb030801c.png",
+      "src": "/book-assets/images/9781118491409-tb030801c.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a4",
+      "width": 503,
+      "height": 750,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030801d.png",
+      "fileName": "9781118491409-tb030801d.png",
+      "src": "/book-assets/images/9781118491409-tb030801d.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a4",
+      "width": 504,
+      "height": 730,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030801e.png",
+      "fileName": "9781118491409-tb030801e.png",
+      "src": "/book-assets/images/9781118491409-tb030801e.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a4",
+      "width": 504,
+      "height": 595,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030802a.png",
+      "fileName": "9781118491409-tb030802a.png",
+      "src": "/book-assets/images/9781118491409-tb030802a.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a7",
+      "width": 504,
+      "height": 296,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030802b.png",
+      "fileName": "9781118491409-tb030802b.png",
+      "src": "/book-assets/images/9781118491409-tb030802b.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a7",
+      "width": 504,
+      "height": 615,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030802c.png",
+      "fileName": "9781118491409-tb030802c.png",
+      "src": "/book-assets/images/9781118491409-tb030802c.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a7",
+      "width": 504,
+      "height": 614,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030803a.png",
+      "fileName": "9781118491409-tb030803a.png",
+      "src": "/book-assets/images/9781118491409-tb030803a.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "width": 504,
+      "height": 652,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "27_9781118491409-bk03ch08:9781118491409-tb030803b.png",
+      "fileName": "9781118491409-tb030803b.png",
+      "src": "/book-assets/images/9781118491409-tb030803b.png",
+      "kind": "table",
+      "bookId": "19_9781118491409-pp03",
+      "chapterId": "27_9781118491409-bk03ch08",
+      "sectionAnchor": "a10",
+      "width": 504,
+      "height": 271,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    }
+  ]
+}

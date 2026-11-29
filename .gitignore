@@ -9,11 +9,10 @@ tsconfig.tsbuildinfo
 .env
 .env.*
 
-# Copyrighted source textbook & extracted full-text data (MUST NOT be committed)
-5fzmlxy5.html
-5fzmlxy5_files/
-folder-structure.txt
-local-book-data/
+# Private personal backup repository: source book + extracted data are included
+# ONLY because this GitHub repository is strictly private (never make public).
+local-book-data/_tmp_*
+local-book-data/raster-ocr-sample.json
 
 # Editor / OS artifacts
 .DS_Store

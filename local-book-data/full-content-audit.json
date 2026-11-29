@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-11-29T10:29:35.414071+00:00",
+  "structuralIntegrity": {
+    "tocBooksCount": 7,
+    "tocChaptersCount": 42,
+    "unavailableTocChapters": [],
+    "extractedChapterFiles": 42,
+    "segmentFiles": 42,
+    "searchIndexEntries": 538,
+    "totalInternalLinksChecked": 492,
+    "brokenInternalLinks": 0,
+    "crossBookLinkMismatches": 0,
+    "totalImagesChecked": 2209,
+    "missingImageAssets": 0,
+    "orphanDomSegmentIds": 0,
+    "softHyphenChapters": 0,
+    "emptyGermanSegments": 0
+  },
+  "comprehensionCoverage": {
+    "appendixAVerbs": 18,
+    "unifiedLexiconEntries": 2423,
+    "totalGermanSegments": 9603,
+    "segmentsWithWordBreakdown": 9586,
+    "byTranslationProvenance": {
+      "generated": 341,
+      "none": 1577,
+      "textbook": 6423,
+      "textbook_crossref": 1262
+    },
+    "byStatus": {
+      "extracted": 6423,
+      "needs_review": 1577,
+      "translated": 1603
+    },
+    "byContentType": {
+      "answer": 239,
+      "dialogue_line": 318,
+      "dictionary_entry": 1314,
+      "exercise": 200,
+      "heading": 97,
+      "phrase": 1631,
+      "sentence": 2143,
+      "table_cell": 550,
+      "verb_entry": 21,
+      "word": 3090
+    }
+  },
+  "rasterAssets": {
+    "total": 202,
+    "byTranscriptionStatus": {
+      "no_text": 4,
+      "ocr_draft": 198
+    }
+  },
+  "issues": {
+    "brokenLinks": [],
+    "crossBookSuspects": [],
+    "missingImages": [],
+    "orphanDomSegs": [],
+    "emptySegments": []
+  }
+}

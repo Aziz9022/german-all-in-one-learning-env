@@ -1,0 +1,33 @@
+{
+  "chapterId": "42_9781118491409-cheat",
+  "file": "42_9781118491409-cheat.xhtml",
+  "segments": [],
+  "rasterAssets": [
+    {
+      "id": "42_9781118491409-cheat:IFC_top.png",
+      "fileName": "IFC_top.png",
+      "src": "/book-assets/images/IFC_top.png",
+      "kind": "chalkboard_or_figure",
+      "bookId": "back-matter",
+      "chapterId": "42_9781118491409-cheat",
+      "sectionAnchor": "a1",
+      "width": 580,
+      "height": 235,
+      "alt": "IFC_top",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "42_9781118491409-cheat:IFC_bottom.png",
+      "fileName": "IFC_bottom.png",
+      "src": "/book-assets/images/IFC_bottom.png",
+      "kind": "chalkboard_or_figure",
+      "bookId": "back-matter",
+      "chapterId": "42_9781118491409-cheat",
+      "sectionAnchor": "a1",
+      "width": 580,
+      "height": 494,
+      "alt": "IFC_bottom",
+      "transcriptionStatus": "pending"
+    }
+  ]
+}

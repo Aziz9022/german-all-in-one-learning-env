@@ -1,0 +1,50 @@
+{
+  "chapterId": "41_9781118491409-bapp05",
+  "file": "41_9781118491409-bapp05.html",
+  "segments": [
+    {
+      "id": "41_9781118491409-bapp05#a1:seg-0001",
+      "german": "Viel Spaß!",
+      "contentType": "sentence",
+      "bookId": "36_9781118491409-pp05",
+      "chapterId": "41_9781118491409-bapp05",
+      "sectionAnchor": "a1",
+      "sourceFile": "41_9781118491409-bapp05.html",
+      "sourceLocation": "block:13",
+      "phoneticGuide": "feel shpahs!",
+      "textbookTranslation": "Have fun!",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Viel",
+          "baseForm": "viel",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "much, a lot",
+          "provenance": "24_9781118491409-bk03ch05.html"
+        },
+        {
+          "token": "Spaß",
+          "baseForm": "Spaß",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    }
+  ],
+  "rasterAssets": []
+}

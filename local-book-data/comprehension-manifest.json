@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-11-28T18:56:25.214837+00:00",
+  "files": {
+    "01_9781118491409-ffirs.json": {
+      "sha256": "00fbe0eb774f7635448695128be5033ea2daf3e7a203c55d6962f36bbc0733b9",
+      "status": "completed",
+      "segmentsCount": 0,
+      "processedAt": "2026-11-28T18:56:24.554078+00:00"
+    },
+    "03_9781118491409-intro.json": {
+      "sha256": "a6d94c7cb48b06d80b6f2c4f8e3037924f466ae4b710a83a70a862d20736402a",
+      "status": "completed",
+      "segmentsCount": 11,
+      "processedAt": "2026-11-28T18:56:24.563417+00:00"
+    },
+    "04_9781118491409-pp01.json": {
+      "sha256": "485ad735d6102e81c7b1f51f122c9cbb12c994bc598458af9994fa2a863f63d1",
+      "status": "completed",
+      "segmentsCount": 0,
+      "processedAt": "2026-11-28T18:56:24.566041+00:00"
+    },
+    "05_9781118491409-bk01ch01.json": {
+      "sha256": "fad6a87ad3b05631c0b06eee241b9863d7edb006db2492ed2334ce937d25ec8d",
+      "status": "completed",
+      "segmentsCount": 290,
+      "processedAt": "2026-11-28T18:56:24.581511+00:00"
+    },
+    "06_9781118491409-bk01ch02.json": {
+      "sha256": "fda8cc9bdd2f7aa9ce8c9b65dae58670ac5959e4d5973bab1a5f9bef90acbf21",
+      "status": "completed",
+      "segmentsCount": 355,
+      "processedAt": "2026-11-28T18:56:24.599415+00:00"
+    },
+    "07_9781118491409-bk01ch03.json": {
+      "sha256": "ac767e36d1139b9b963f6a5fbf3834a8d87f00a8a33dad75a6d49b46f108f697",
+      "status": "completed",
+      "segmentsCount": 248,
+      "processedAt": "2026-11-28T18:56:24.619047+00:00"
+    },
+    "08_9781118491409-bk01ch04.json": {
+      "sha256": "67111e8b0a6199e924bbaf810a57c43c871a30036013dad5331385778da0865c",
+      "status": "completed",
+      "segmentsCount": 286,
+      "processedAt": "2026-11-28T18:56:24.637448+00:00"
+    },
+    "09_9781118491409-bk01ch05.json": {
+      "sha256": "7f7f1b4fd423a94f3b9a7dc04f62f57876b2f74b61718b509a976df367834dbd",
+      "status": "completed",
+      "segmentsCount": 233,
+      "processedAt": "2026-11-28T18:56:24.658737+00:00"
+    },
+    "10_9781118491409-bk01ch06.json": {
+      "sha256": "3612fdc1a0ccfdd699c3bca11b625b95969bd539b997d6fff4c6f4e23b3f6578",
+      "status": "completed",
+      "segmentsCount": 207,
+      "processedAt": "2026-11-28T18:56:24.680494+00:00"
+    },
+    "11_9781118491409-bk01ch07.json": {
+      "sha256": "f10f44886e3ea1e55e6962b750b56a53211d0c06244b254283a9935742e0d308",
+      "status": "completed",
+      "segmentsCount": 436,
+      "processedAt": "2026-11-28T18:56:24.708284+00:00"
+    },
+    "12_9781118491409-pp02.json": {
+      "sha256": "91a9336e38122b5de561da6ecd0842f584d5a7250abed499a6404c3419ddfb41",
+      "status": "completed",
+      "segmentsCount": 0,
+      "processedAt": "2026-11-28T18:56:24.712115+00:00"
+    },
+    "13_9781118491409-bk02ch01.json": {
+      "sha256": "05fd7d7114c9140225d7cbc6d74d12f1b734ba06f269260f6b5fb4c21b6248de",
+      "status": "completed",
+      "segmentsCount": 221,
+      "processedAt": "2026-11-28T18:56:24.729973+00:00"
+    },
+    "14_9781118491409-bk02ch02.json": {
+      "sha256": "7a272ac988cb699a395a172ef0361295b8c9255c469dfa2685a1f7a6bc697e49",
+      "status": "completed",
+      "segmentsCount": 191,
+      "processedAt": "2026-11-28T18:56:24.748258+00:00"
+    },
+    "15_9781118491409-bk02ch03.json": {
+      "sha256": "1b3fc5baee9cc28d622766c933902c397e1eacb120aaaae75e9c0ad5af8520f0",
+      "status": "completed",
+      "segmentsCount": 235,
+      "processedAt": "2026-11-28T18:56:24.766958+00:00"
+    },
+    "16_9781118491409-bk02ch04.json": {
+      "sha256": "669335ab82abae78181c33eafe5d922963719cdf97ec5f001ad3f33297cf0cfd",
+      "status": "completed",
+      "segmentsCount": 148,
+      "processedAt": "2026-11-28T18:56:24.782674+00:00"
+    },
+    "17_9781118491409-bk02ch05.json": {
+      "sha256": "5d44b14ffeb8766467b25bf11b5ae3923c0ff37746936ae35610d92ef0dece98",
+      "status": "completed",
+      "segmentsCount": 218,
+      "processedAt": "2026-11-28T18:56:24.799681+00:00"
+    },
+    "18_9781118491409-bk02ch06.json": {
+      "sha256": "74f7923d0fbc78c274f0e442e4719de037562391c5737ebb97440aeb56a28162",
+      "status": "completed",
+      "segmentsCount": 219,
+      "processedAt": "2026-11-28T18:56:24.818637+00:00"
+    },
+    "19_9781118491409-pp03.json": {
+      "sha256": "87852fbc183a850c9034e779384cf7fa6f05ba697eabba72d96c6132aea07deb",
+      "status": "completed",
+      "segmentsCount": 0,
+      "processedAt": "2026-11-28T18:56:24.822171+00:00"
+    },
+    "20_9781118491409-bk03ch01.json": {
+      "sha256": "58998689c92c1f58f6ae9c913eff0efbbe7494ee884b70e6312e3988a89fd888",
+      "status": "completed",
+      "segmentsCount": 338,
+      "processedAt": "2026-11-28T18:56:24.842376+00:00"
+    },
+    "21_9781118491409-bk03ch02.json": {
+      "sha256": "d7d47afd1b5ce867515ed813a553a1d50f97df223f841a07f46424b95332427a",
+      "status": "completed",
+      "segmentsCount": 349,
+      "processedAt": "2026-11-28T18:56:24.862193+00:00"
+    },
+    "22_9781118491409-bk03ch03.json": {
+      "sha256": "b1bbf3da5d7f88666e2dadc802e3dd70932d9560b87f10dc40043a7a3c01c241",
+      "status": "completed",
+      "segmentsCount": 349,
+      "processedAt": "2026-11-28T18:56:24.882324+00:00"
+    },
+    "23_9781118491409-bk03ch04.json": {
+      "sha256": "dcb8a536f2c59ee0d48c4bc93936f630ecac436032338e9b9b2198ea650e7d1f",
+      "status": "completed",
+      "segmentsCount": 537,
+      "processedAt": "2026-11-28T18:56:24.907579+00:00"
+    },
+    "24_9781118491409-bk03ch05.json": {
+      "sha256": "2ca1bdff630c420b89f6915712fc5dee68e118c0047b6b2f1daee1402c8597db",
+      "status": "completed",
+      "segmentsCount": 572,
+      "processedAt": "2026-11-28T18:56:24.935384+00:00"
+    },
+    "25_9781118491409-bk03ch06.json": {
+      "sha256": "f4b5be01cefd70f894cab1ea8842742ab834d2519b7098c671b8d6357c27bb52",
+      "status": "completed",
+      "segmentsCount": 278,
+      "processedAt": "2026-11-28T18:56:24.954485+00:00"
+    },
+    "26_9781118491409-bk03ch07.json": {
+      "sha256": "a2af70e2750b6bbacff420d7db74f485e6b9f1b4ab1b5dbfb740b33b36d146b1",
+      "status": "completed",
+      "segmentsCount": 234,
+      "processedAt": "2026-11-28T18:56:24.974381+00:00"
+    },
+    "27_9781118491409-bk03ch08.json": {
+      "sha256": "b1451c77d3286c70201a6b7b1fa4b16e016de0df2d000d132fccd56e02219133",
+      "status": "completed",
+      "segmentsCount": 110,
+      "processedAt": "2026-11-28T18:56:24.987493+00:00"
+    },
+    "28_9781118491409-pp04.json": {
+      "sha256": "8d1d4c3e940a2d97747481c04e468e720ff06c522c32a8e7be2f6bcf7bd3a92e",
+      "status": "completed",
+      "segmentsCount": 0,
+      "processedAt": "2026-11-28T18:56:24.990294+00:00"
+    },
+    "29_9781118491409-bk04ch01.json": {
+      "sha256": "9da06b030e672c342711359a2089c0d4a0c4a06b72c6d8291d2f00324335e5ca",
+      "status": "completed",
+      "segmentsCount": 189,
+      "processedAt": "2026-11-28T18:56:25.008078+00:00"
+    },
+    "30_9781118491409-bk04ch02.json": {
+      "sha256": "e07298a9fed9c6f1867c1bf5b8eaf9cbedde6c89708ab0824afc88a406c02eef",
+      "status": "completed",
+      "segmentsCount": 203,
+      "processedAt": "2026-11-28T18:56:25.024622+00:00"
+    },
+    "31_9781118491409-bk04ch03.json": {
+      "sha256": "149a1f87683ba15d5d4e54c75a02a48296964ddac5b0787abb7cbe0f6967bae4",
+      "status": "completed",
+      "segmentsCount": 187,
+      "processedAt": "2026-11-28T18:56:25.038982+00:00"
+    },
+    "32_9781118491409-bk04ch04.json": {
+      "sha256": "a9897b9aa5bfdc1e7972cf1c1f5870b801d20ee9f394382841600477e626c222",
+      "status": "completed",
+      "segmentsCount": 231,
+      "processedAt": "2026-11-28T18:56:25.055742+00:00"
+    },
+    "33_9781118491409-bk04ch05.json": {
+      "sha256": "386a68889977c08b580ae6d30dad7350311003aeafe1d98861b78b21c03155ec",
+      "status": "completed",
+      "segmentsCount": 102,
+      "processedAt": "2026-11-28T18:56:25.073570+00:00"
+    },
+    "34_9781118491409-bk04ch06.json": {
+      "sha256": "fb1e926756c080b98bcc1d387eef8eb7245589875522354fc482fb911cc0cca1",
+      "status": "completed",
+      "segmentsCount": 150,
+      "processedAt": "2026-11-28T18:56:25.087894+00:00"
+    },
+    "35_9781118491409-bk04ch07.json": {
+      "sha256": "a094ca9994d3c7412c72d06e45d2607bc96d374812c692a41740ec317cfe6c59",
+      "status": "completed",
+      "segmentsCount": 201,
+      "processedAt": "2026-11-28T18:56:25.103405+00:00"
+    },
+    "36_9781118491409-pp05.json": {
+      "sha256": "311fb74905272767fcf7da0b60a9f09941c3964f224aa64cd706a498c0b45aee",
+      "status": "completed",
+      "segmentsCount": 0,
+      "processedAt": "2026-11-28T18:56:25.108092+00:00"
+    },
+    "37_9781118491409-bapp01.json": {
+      "sha256": "3e8e560a5b3df42012cd69d43509587be875624c7aa17f0b1afaabcde19f4182",
+      "status": "completed",
+      "segmentsCount": 487,
+      "processedAt": "2026-11-28T18:56:25.127357+00:00"
+    },
+    "38_9781118491409-bapp02.json": {
+      "sha256": "99d5128cab37fe84407651ebfe2eb6475d56a1b195fd0f727431622544fee218",
+      "status": "completed",
+      "segmentsCount": 657,
+      "processedAt": "2026-11-28T18:56:25.147941+00:00"
+    },
+    "39_9781118491409-bapp03.json": {
+      "sha256": "7a844b63881d921d093ee0e486aaac94d1c59d2827f839a6edf53827db1ca7eb",
+      "status": "completed",
+      "segmentsCount": 657,
+      "processedAt": "2026-11-28T18:56:25.168268+00:00"
+    },
+    "40_9781118491409-bapp04.json": {
+      "sha256": "199d735e4a4b13971815ff6cc56425ec9a842e3f3a12d49a56c814e12b924676",
+      "status": "completed",
+      "segmentsCount": 473,
+      "processedAt": "2026-11-28T18:56:25.200872+00:00"
+    },
+    "41_9781118491409-bapp05.json": {
+      "sha256": "a4facfa9259e69334d94328e84dc8a64f31709fe4fe290f928b878e1300b91b8",
+      "status": "completed",
+      "segmentsCount": 1,
+      "processedAt": "2026-11-28T18:56:25.209994+00:00"
+    },
+    "42_9781118491409-cheat.json": {
+      "sha256": "6add20b14f279c72fb3b9d68f255c950e3047d32dc3a3145796afec8628aa1a9",
+      "status": "completed",
+      "segmentsCount": 0,
+      "processedAt": "2026-11-28T18:56:25.212458+00:00"
+    },
+    "43_9781118491409-add.json": {
+      "sha256": "5e0922bcb50159235d7fc9e0b2fe26857e3a4b4c930ea9dc6261f2af60fa4972",
+      "status": "completed",
+      "segmentsCount": 0,
+      "processedAt": "2026-11-28T18:56:25.214829+00:00"
+    }
+  }
+}

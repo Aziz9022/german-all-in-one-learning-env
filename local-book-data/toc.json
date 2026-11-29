@@ -1,0 +1,3779 @@
+{
+  "bookTitle": "German All-in-One For Dummies",
+  "books": [
+    {
+      "id": "front-matter",
+      "title": "Front Matter & Introduction",
+      "file": "01_9781118491409-ffirs.html",
+      "chapters": [
+        {
+          "id": "01_9781118491409-ffirs",
+          "file": "01_9781118491409-ffirs.html",
+          "title": "Title Page & Front Matter",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "03_9781118491409-intro",
+          "file": "03_9781118491409-intro.html",
+          "title": "Introduction",
+          "available": true,
+          "sections": [
+            {
+              "id": "03_9781118491409-intro#a1",
+              "anchor": "a1",
+              "title": "Introduction",
+              "level": 1
+            },
+            {
+              "id": "03_9781118491409-intro#a2",
+              "anchor": "a2",
+              "title": "About This Book",
+              "level": 1
+            },
+            {
+              "id": "03_9781118491409-intro#a3",
+              "anchor": "a3",
+              "title": "Conventions Used in This Book",
+              "level": 1
+            },
+            {
+              "id": "03_9781118491409-intro#a4",
+              "anchor": "a4",
+              "title": "Foolish Assumptions",
+              "level": 1
+            },
+            {
+              "id": "03_9781118491409-intro#a5",
+              "anchor": "a5",
+              "title": "How This Book Is Organized",
+              "level": 1
+            },
+            {
+              "id": "03_9781118491409-intro#a6",
+              "anchor": "a6",
+              "title": "Book I: Getting Started with German",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "03_9781118491409-intro#a7",
+              "anchor": "a7",
+              "title": "Book II: Speaking German on the Go",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "03_9781118491409-intro#a8",
+              "anchor": "a8",
+              "title": "Book III: Assembling the Grammatical Foundations for Communication",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "03_9781118491409-intro#a9",
+              "anchor": "a9",
+              "title": "Book IV: Building Detail and Precision in Your Communication",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "03_9781118491409-intro#a10",
+              "anchor": "a10",
+              "title": "Book V: The Appendixes",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "03_9781118491409-intro#a11",
+              "anchor": "a11",
+              "title": "Icons Used in This Book",
+              "level": 1
+            },
+            {
+              "id": "03_9781118491409-intro#a12",
+              "anchor": "a12",
+              "title": "Where to Go from Here",
+              "level": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_9781118491409-pp01",
+      "title": "Book I: Getting Started with German",
+      "file": "04_9781118491409-pp01.html",
+      "chapters": [
+        {
+          "id": "04_9781118491409-pp01",
+          "file": "04_9781118491409-pp01.html",
+          "title": "Book I: Getting Started with German — Overview",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "05_9781118491409-bk01ch01",
+          "file": "05_9781118491409-bk01ch01.html",
+          "title": "Chapter 1: Warming Up to German Basics",
+          "available": true,
+          "sections": [
+            {
+              "id": "05_9781118491409-bk01ch01#a2",
+              "anchor": "a2",
+              "title": "Starting with What You Already Know",
+              "level": 1
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a3",
+              "anchor": "a3",
+              "title": "Friendly allies: Kindergarten and more (perfect cognates)",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a4",
+              "anchor": "a4",
+              "title": "Kissing cousins (near cognates)",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a5",
+              "anchor": "a5",
+              "title": "False friends",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a6",
+              "anchor": "a6",
+              "title": "Lenders and borrowers",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a7",
+              "anchor": "a7",
+              "title": "Using Popular Expressions",
+              "level": 1
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a8",
+              "anchor": "a8",
+              "title": "Handling Basic Pronunciation",
+              "level": 1
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a9",
+              "anchor": "a9",
+              "title": "Understanding stress in German",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a10",
+              "anchor": "a10",
+              "title": "Constructing the alphabet blocks",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a11",
+              "anchor": "a11",
+              "title": "Pronouncing vowels",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a12",
+              "anchor": "a12",
+              "title": "Pronouncing ä, ö, and ü",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a13",
+              "anchor": "a13",
+              "title": "Pronouncing diphthongs",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a14",
+              "anchor": "a14",
+              "title": "Pronouncing consonants",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "05_9781118491409-bk01ch01#a15",
+              "anchor": "a15",
+              "title": "Pronouncing consonant combinations",
+              "level": 2,
+              "parentAnchor": "a8"
+            }
+          ]
+        },
+        {
+          "id": "06_9781118491409-bk01ch02",
+          "file": "06_9781118491409-bk01ch02.html",
+          "title": "Chapter 2: Handling Numbers, Times, Dates, and Measurements",
+          "available": true,
+          "sections": [
+            {
+              "id": "06_9781118491409-bk01ch02#a2",
+              "anchor": "a2",
+              "title": "Doing the Numbers",
+              "level": 1
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a3",
+              "anchor": "a3",
+              "title": "Counting off with cardinal numbers",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a4",
+              "anchor": "a4",
+              "title": "Getting in line with ordinal numbers",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a5",
+              "anchor": "a5",
+              "title": "Telling Time",
+              "level": 1
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a6",
+              "anchor": "a6",
+              "title": "Using the 12-hour clock",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a7",
+              "anchor": "a7",
+              "title": "Using the 24-hour system",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a8",
+              "anchor": "a8",
+              "title": "Describing times of the day",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a9",
+              "anchor": "a9",
+              "title": "Expressing Dates",
+              "level": 1
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a10",
+              "anchor": "a10",
+              "title": "Recounting the days",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a11",
+              "anchor": "a11",
+              "title": "Knowing the names of the months and seasons",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a12",
+              "anchor": "a12",
+              "title": "Writing dates the European way",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a13",
+              "anchor": "a13",
+              "title": "Referring to specific dates",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a14",
+              "anchor": "a14",
+              "title": "Naming specific times in the months",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a15",
+              "anchor": "a15",
+              "title": "Celebrating holidays",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "06_9781118491409-bk01ch02#a16",
+              "anchor": "a16",
+              "title": "Measurements, Quantities, and Weights",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "id": "07_9781118491409-bk01ch03",
+          "file": "07_9781118491409-bk01ch03.html",
+          "title": "Chapter 3: Meeting and Greeting: Guten Tag!",
+          "available": true,
+          "sections": [
+            {
+              "id": "07_9781118491409-bk01ch03#a2",
+              "anchor": "a2",
+              "title": "Getting Formal or Informal",
+              "level": 1
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a3",
+              "anchor": "a3",
+              "title": "Saying “Hello,” “Goodbye,” and “How Are You?”",
+              "level": 1
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a4",
+              "anchor": "a4",
+              "title": "Saying “Guten Tag” and “Auf Wiedersehen”",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a5",
+              "anchor": "a5",
+              "title": "Asking “Wie geht es Ihnen?”",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a6",
+              "anchor": "a6",
+              "title": "Giving a response to “Wie geht es Ihnen?”",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a7",
+              "anchor": "a7",
+              "title": "Introducing Yourself and Your Friends",
+              "level": 1
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a8",
+              "anchor": "a8",
+              "title": "Introducing your friends",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a9",
+              "anchor": "a9",
+              "title": "Making introductions for special occasions",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a10",
+              "anchor": "a10",
+              "title": "Introducing yourself",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a11",
+              "anchor": "a11",
+              "title": "Talking about Yourself",
+              "level": 1
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a12",
+              "anchor": "a12",
+              "title": "Describing your work",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a13",
+              "anchor": "a13",
+              "title": "Providing names and numbers",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a14",
+              "anchor": "a14",
+              "title": "Discussing Cities, Countries, and Nationalities",
+              "level": 1
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a15",
+              "anchor": "a15",
+              "title": "Saying where you come from",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a16",
+              "anchor": "a16",
+              "title": "Asking people where they come from",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a17",
+              "anchor": "a17",
+              "title": "Discovering nationalities",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a18",
+              "anchor": "a18",
+              "title": "Chatting about languages you speak",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a19",
+              "anchor": "a19",
+              "title": "Making Small Talk about the Weather",
+              "level": 1
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a20",
+              "anchor": "a20",
+              "title": "Noting what it’s like out there",
+              "level": 2,
+              "parentAnchor": "a19"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a21",
+              "anchor": "a21",
+              "title": "Discussing the temperature",
+              "level": 2,
+              "parentAnchor": "a19"
+            },
+            {
+              "id": "07_9781118491409-bk01ch03#a22",
+              "anchor": "a22",
+              "title": "Describing the day’s weather",
+              "level": 2,
+              "parentAnchor": "a19"
+            }
+          ]
+        },
+        {
+          "id": "08_9781118491409-bk01ch04",
+          "file": "08_9781118491409-bk01ch04.html",
+          "title": "Chapter 4: Talking about Home, Family, Friends, and Daily Life",
+          "available": true,
+          "sections": [
+            {
+              "id": "08_9781118491409-bk01ch04#a2",
+              "anchor": "a2",
+              "title": "Describing Where You Live",
+              "level": 1
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a3",
+              "anchor": "a3",
+              "title": "Looking at your living quarters: Mein Haus",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a4",
+              "anchor": "a4",
+              "title": "Naming furnishings and appliances",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a5",
+              "anchor": "a5",
+              "title": "Talking about Family",
+              "level": 1
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a6",
+              "anchor": "a6",
+              "title": "Naming your relatives",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a7",
+              "anchor": "a7",
+              "title": "Family pets",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a8",
+              "anchor": "a8",
+              "title": "Discussing Friends, Acquaintances, and Neighbors",
+              "level": 1
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a9",
+              "anchor": "a9",
+              "title": "Spending Time at Your Home or Someone Else’s",
+              "level": 1
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a10",
+              "anchor": "a10",
+              "title": "Daily routine",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a11",
+              "anchor": "a11",
+              "title": "Das Wochenende: The weekend",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a12",
+              "anchor": "a12",
+              "title": "Doing and saying the right thing",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a13",
+              "anchor": "a13",
+              "title": "Playing Sports",
+              "level": 1
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a14",
+              "anchor": "a14",
+              "title": "Playing around with the verb “spielen”",
+              "level": 2,
+              "parentAnchor": "a13"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a15",
+              "anchor": "a15",
+              "title": "Verbalizing sports you enjoy",
+              "level": 2,
+              "parentAnchor": "a13"
+            },
+            {
+              "id": "08_9781118491409-bk01ch04#a16",
+              "anchor": "a16",
+              "title": "Inviting someone to play",
+              "level": 2,
+              "parentAnchor": "a13"
+            }
+          ]
+        },
+        {
+          "id": "09_9781118491409-bk01ch05",
+          "file": "09_9781118491409-bk01ch05.html",
+          "title": "Chapter 5: Talking Telecommunications, Business, and Current Events",
+          "available": true,
+          "sections": [
+            {
+              "id": "09_9781118491409-bk01ch05#a2",
+              "anchor": "a2",
+              "title": "Making a Phone Call",
+              "level": 1
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a3",
+              "anchor": "a3",
+              "title": "Asking for your party",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a4",
+              "anchor": "a4",
+              "title": "Making the connection",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a5",
+              "anchor": "a5",
+              "title": "Making appointments",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a6",
+              "anchor": "a6",
+              "title": "Leaving messages",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a7",
+              "anchor": "a7",
+              "title": "Writing Your Message",
+              "level": 1
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a8",
+              "anchor": "a8",
+              "title": "Beginning and ending a letter",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a9",
+              "anchor": "a9",
+              "title": "Sending mail the old-fashioned way",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a10",
+              "anchor": "a10",
+              "title": "E-mailing and faxing",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a11",
+              "anchor": "a11",
+              "title": "Settling In at the Office",
+              "level": 1
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a12",
+              "anchor": "a12",
+              "title": "Organizing your desk and supplies",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a13",
+              "anchor": "a13",
+              "title": "Interacting with coworkers",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a14",
+              "anchor": "a14",
+              "title": "Doing business in German",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a15",
+              "anchor": "a15",
+              "title": "Tuning In to Current Events",
+              "level": 1
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a16",
+              "anchor": "a16",
+              "title": "Newspapers and magazines",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "09_9781118491409-bk01ch05#a17",
+              "anchor": "a17",
+              "title": "Television, radio, and the web",
+              "level": 2,
+              "parentAnchor": "a15"
+            }
+          ]
+        },
+        {
+          "id": "10_9781118491409-bk01ch06",
+          "file": "10_9781118491409-bk01ch06.html",
+          "title": "Chapter 6: Shopping Simplified",
+          "available": true,
+          "sections": [
+            {
+              "id": "10_9781118491409-bk01ch06#a2",
+              "anchor": "a2",
+              "title": "Getting Familiar with the German Shopping Experience",
+              "level": 1
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a3",
+              "anchor": "a3",
+              "title": "Identifying types of shops",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a4",
+              "anchor": "a4",
+              "title": "Determining a store’s hours",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a5",
+              "anchor": "a5",
+              "title": "Finding your way around a department store",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a6",
+              "anchor": "a6",
+              "title": "Browsing and responding to “Kann ich Ihnen helfen?”",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a7",
+              "anchor": "a7",
+              "title": "Getting assistance",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a8",
+              "anchor": "a8",
+              "title": "Shopping for Clothes",
+              "level": 1
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a9",
+              "anchor": "a9",
+              "title": "Characterizing various clothing items",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a10",
+              "anchor": "a10",
+              "title": "Knowing your size",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a11",
+              "anchor": "a11",
+              "title": "Trying on clothes",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a12",
+              "anchor": "a12",
+              "title": "Making Your Purchase",
+              "level": 1
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a13",
+              "anchor": "a13",
+              "title": "Preparing to pay for your items",
+              "level": 2,
+              "parentAnchor": "a12"
+            },
+            {
+              "id": "10_9781118491409-bk01ch06#a14",
+              "anchor": "a14",
+              "title": "Getting a tax refund on your purchases",
+              "level": 2,
+              "parentAnchor": "a12"
+            }
+          ]
+        },
+        {
+          "id": "11_9781118491409-bk01ch07",
+          "file": "11_9781118491409-bk01ch07.html",
+          "title": "Chapter 7: Dining Out and Buying Food: Guten Appetit!",
+          "available": true,
+          "sections": [
+            {
+              "id": "11_9781118491409-bk01ch07#a2",
+              "anchor": "a2",
+              "title": "Talking about Eating and Drinking",
+              "level": 1
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a3",
+              "anchor": "a3",
+              "title": "Saying you’re hungry and thirsty: Hast du Hunger? Hast du Durst?",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a4",
+              "anchor": "a4",
+              "title": "Talking about meals: Guten Appetit!",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a5",
+              "anchor": "a5",
+              "title": "Setting the table",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a6",
+              "anchor": "a6",
+              "title": "Going to a Restaurant: Das Restaurant",
+              "level": 1
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a7",
+              "anchor": "a7",
+              "title": "Deciding where to eat",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a8",
+              "anchor": "a8",
+              "title": "Making reservations",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a9",
+              "anchor": "a9",
+              "title": "Arriving and being seated",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a10",
+              "anchor": "a10",
+              "title": "Checking Out the Menu: Die Speisekarte",
+              "level": 1
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a11",
+              "anchor": "a11",
+              "title": "Looking at breakfast, lunch, and dinner items",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a12",
+              "anchor": "a12",
+              "title": "Understanding cooking terms",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a13",
+              "anchor": "a13",
+              "title": "Quenching your thirst",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a14",
+              "anchor": "a14",
+              "title": "Placing Your Order",
+              "level": 1
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a15",
+              "anchor": "a15",
+              "title": "Ordering politely",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a16",
+              "anchor": "a16",
+              "title": "Asking for assistance",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a17",
+              "anchor": "a17",
+              "title": "Ordering something special",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a18",
+              "anchor": "a18",
+              "title": "Finishing Your Meal and Getting the Check",
+              "level": 1
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a19",
+              "anchor": "a19",
+              "title": "Replying to “How did you like the food?” “Hat es Ihnen geschmeckt?”",
+              "level": 2,
+              "parentAnchor": "a18"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a20",
+              "anchor": "a20",
+              "title": "Asking for the check",
+              "level": 2,
+              "parentAnchor": "a18"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a21",
+              "anchor": "a21",
+              "title": "Shopping for Food",
+              "level": 1
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a22",
+              "anchor": "a22",
+              "title": "Knowing where to shop",
+              "level": 2,
+              "parentAnchor": "a21"
+            },
+            {
+              "id": "11_9781118491409-bk01ch07#a23",
+              "anchor": "a23",
+              "title": "Finding what you need",
+              "level": 2,
+              "parentAnchor": "a21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12_9781118491409-pp02",
+      "title": "Book II: Speaking German on the Go",
+      "file": "12_9781118491409-pp02.html",
+      "chapters": [
+        {
+          "id": "12_9781118491409-pp02",
+          "file": "12_9781118491409-pp02.html",
+          "title": "Book II: Speaking German on the Go — Overview",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "13_9781118491409-bk02ch01",
+          "file": "13_9781118491409-bk02ch01.html",
+          "title": "Chapter 1: Locating Places",
+          "available": true,
+          "sections": [
+            {
+              "id": "13_9781118491409-bk02ch01#a2",
+              "anchor": "a2",
+              "title": "Getting Yourself Oriented",
+              "level": 1
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a3",
+              "anchor": "a3",
+              "title": "Finding out where something is",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a4",
+              "anchor": "a4",
+              "title": "Asking how far something is: Ist es weit von hier?",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a5",
+              "anchor": "a5",
+              "title": "Getting more specific directions",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a6",
+              "anchor": "a6",
+              "title": "Asking How to Get from One Place to Another",
+              "level": 1
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a7",
+              "anchor": "a7",
+              "title": "Asking how to get to a location",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a8",
+              "anchor": "a8",
+              "title": "Asking how to get to a city or country",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a9",
+              "anchor": "a9",
+              "title": "Asking how to get to a specific building",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a10",
+              "anchor": "a10",
+              "title": "Describing Where Something Is Located",
+              "level": 1
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a11",
+              "anchor": "a11",
+              "title": "Locating one place in relation to another",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a12",
+              "anchor": "a12",
+              "title": "Going left, right, straight ahead: Links, rechts, geradeaus",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a13",
+              "anchor": "a13",
+              "title": "Using compass points",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a14",
+              "anchor": "a14",
+              "title": "Understanding Where to Go",
+              "level": 1
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a15",
+              "anchor": "a15",
+              "title": "Pointing out the first, second, or third street",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a16",
+              "anchor": "a16",
+              "title": "Following directions: Take this street",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "13_9781118491409-bk02ch01#a17",
+              "anchor": "a17",
+              "title": "Traveling by Car — das Auto — or Other Vehicle",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "id": "14_9781118491409-bk02ch02",
+          "file": "14_9781118491409-bk02ch02.html",
+          "title": "Chapter 2: Going Out on the Town",
+          "available": true,
+          "sections": [
+            {
+              "id": "14_9781118491409-bk02ch02#a2",
+              "anchor": "a2",
+              "title": "Taking in the Sights",
+              "level": 1
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a3",
+              "anchor": "a3",
+              "title": "Deciding what to see",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a4",
+              "anchor": "a4",
+              "title": "Taking a sightseeing tour",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a5",
+              "anchor": "a5",
+              "title": "Making plans",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a6",
+              "anchor": "a6",
+              "title": "Heading to the Movies",
+              "level": 1
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a7",
+              "anchor": "a7",
+              "title": "Going to the show",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a8",
+              "anchor": "a8",
+              "title": "Buying tickets",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a9",
+              "anchor": "a9",
+              "title": "Going to the Museum",
+              "level": 1
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a10",
+              "anchor": "a10",
+              "title": "Discovering different types of museums",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a11",
+              "anchor": "a11",
+              "title": "Talking about museums",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a12",
+              "anchor": "a12",
+              "title": "Attending Cultural Performances",
+              "level": 1
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a13",
+              "anchor": "a13",
+              "title": "Deciding where to go",
+              "level": 2,
+              "parentAnchor": "a12"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a14",
+              "anchor": "a14",
+              "title": "Going to a concert",
+              "level": 2,
+              "parentAnchor": "a12"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a15",
+              "anchor": "a15",
+              "title": "How Was It? Talking about Entertainment",
+              "level": 1
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a16",
+              "anchor": "a16",
+              "title": "Asking about the entertainment",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a17",
+              "anchor": "a17",
+              "title": "Telling people what you think",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a18",
+              "anchor": "a18",
+              "title": "Going to a Party",
+              "level": 1
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a19",
+              "anchor": "a19",
+              "title": "Getting an invitation",
+              "level": 2,
+              "parentAnchor": "a18"
+            },
+            {
+              "id": "14_9781118491409-bk02ch02#a20",
+              "anchor": "a20",
+              "title": "Talking about the party",
+              "level": 2,
+              "parentAnchor": "a18"
+            }
+          ]
+        },
+        {
+          "id": "15_9781118491409-bk02ch03",
+          "file": "15_9781118491409-bk02ch03.html",
+          "title": "Chapter 3: Planning a Pleasure Trip: Gute Reise!",
+          "available": true,
+          "sections": [
+            {
+              "id": "15_9781118491409-bk02ch03#a2",
+              "anchor": "a2",
+              "title": "Getting Ready for Your Trip",
+              "level": 1
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a3",
+              "anchor": "a3",
+              "title": "Finding travel information online",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a4",
+              "anchor": "a4",
+              "title": "Getting help from a travel agent",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a5",
+              "anchor": "a5",
+              "title": "Packing your bags",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a6",
+              "anchor": "a6",
+              "title": "Exploring the Outdoors",
+              "level": 1
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a7",
+              "anchor": "a7",
+              "title": "Getting out and going",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a8",
+              "anchor": "a8",
+              "title": "Things to see along the way",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a9",
+              "anchor": "a9",
+              "title": "Going to the mountains",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a10",
+              "anchor": "a10",
+              "title": "Going to the country",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a11",
+              "anchor": "a11",
+              "title": "Going to the sea",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a12",
+              "anchor": "a12",
+              "title": "Dealing with Passports and Visas",
+              "level": 1
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a13",
+              "anchor": "a13",
+              "title": "Keeping tabs on your passport",
+              "level": 2,
+              "parentAnchor": "a12"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a14",
+              "anchor": "a14",
+              "title": "Inquiring about visas",
+              "level": 2,
+              "parentAnchor": "a12"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a15",
+              "anchor": "a15",
+              "title": "Handling Money",
+              "level": 1
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a16",
+              "anchor": "a16",
+              "title": "Changing currency: Geldwechsel",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a17",
+              "anchor": "a17",
+              "title": "Understanding the euro and other currencies",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "15_9781118491409-bk02ch03#a18",
+              "anchor": "a18",
+              "title": "Heading to the ATM",
+              "level": 2,
+              "parentAnchor": "a15"
+            }
+          ]
+        },
+        {
+          "id": "16_9781118491409-bk02ch04",
+          "file": "16_9781118491409-bk02ch04.html",
+          "title": "Chapter 4: Finding a Place to Stay: Gute Nacht!",
+          "available": true,
+          "sections": [
+            {
+              "id": "16_9781118491409-bk02ch04#a2",
+              "anchor": "a2",
+              "title": "Finding Accommodations",
+              "level": 1
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a3",
+              "anchor": "a3",
+              "title": "Making a Reservation",
+              "level": 1
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a4",
+              "anchor": "a4",
+              "title": "Saying when and how long you want to stay",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a5",
+              "anchor": "a5",
+              "title": "Specifying the kind of room you want",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a6",
+              "anchor": "a6",
+              "title": "Asking about the price",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a7",
+              "anchor": "a7",
+              "title": "Finalizing the reservation",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a8",
+              "anchor": "a8",
+              "title": "Checking In",
+              "level": 1
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a9",
+              "anchor": "a9",
+              "title": "Stating how long you’re staying",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a10",
+              "anchor": "a10",
+              "title": "Filling out the registration form",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a11",
+              "anchor": "a11",
+              "title": "Getting keyed in",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a12",
+              "anchor": "a12",
+              "title": "Asking about amenities and essentials",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a13",
+              "anchor": "a13",
+              "title": "Making the Most of Your Stay",
+              "level": 1
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a14",
+              "anchor": "a14",
+              "title": "Making special requests",
+              "level": 2,
+              "parentAnchor": "a13"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a15",
+              "anchor": "a15",
+              "title": "Pointing out problems",
+              "level": 2,
+              "parentAnchor": "a13"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a16",
+              "anchor": "a16",
+              "title": "Checking Out and Paying the Bill",
+              "level": 1
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a17",
+              "anchor": "a17",
+              "title": "Asking for the bill",
+              "level": 2,
+              "parentAnchor": "a16"
+            },
+            {
+              "id": "16_9781118491409-bk02ch04#a18",
+              "anchor": "a18",
+              "title": "Asking small favors",
+              "level": 2,
+              "parentAnchor": "a16"
+            }
+          ]
+        },
+        {
+          "id": "17_9781118491409-bk02ch05",
+          "file": "17_9781118491409-bk02ch05.html",
+          "title": "Chapter 5: Getting Around",
+          "available": true,
+          "sections": [
+            {
+              "id": "17_9781118491409-bk02ch05#a2",
+              "anchor": "a2",
+              "title": "Going through the Airport",
+              "level": 1
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a3",
+              "anchor": "a3",
+              "title": "Getting your ticket and checking in",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a4",
+              "anchor": "a4",
+              "title": "Going through passport control",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a5",
+              "anchor": "a5",
+              "title": "Going through customs",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a6",
+              "anchor": "a6",
+              "title": "Traveling by Car",
+              "level": 1
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a7",
+              "anchor": "a7",
+              "title": "Renting a car",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a8",
+              "anchor": "a8",
+              "title": "Making sense of road maps",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a9",
+              "anchor": "a9",
+              "title": "Understanding and observing road signs",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a10",
+              "anchor": "a10",
+              "title": "Identifying parts of a car",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a11",
+              "anchor": "a11",
+              "title": "Taking the Train",
+              "level": 1
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a12",
+              "anchor": "a12",
+              "title": "Interpreting train schedules",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a13",
+              "anchor": "a13",
+              "title": "Getting more information",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a14",
+              "anchor": "a14",
+              "title": "Buying train tickets",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a15",
+              "anchor": "a15",
+              "title": "Navigating Buses, Subways, Streetcars, and Taxis",
+              "level": 1
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a16",
+              "anchor": "a16",
+              "title": "Purchasing a ticket",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a17",
+              "anchor": "a17",
+              "title": "Boarding the bus, subway, or streetcar",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "17_9781118491409-bk02ch05#a18",
+              "anchor": "a18",
+              "title": "Getting a taxi",
+              "level": 2,
+              "parentAnchor": "a15"
+            }
+          ]
+        },
+        {
+          "id": "18_9781118491409-bk02ch06",
+          "file": "18_9781118491409-bk02ch06.html",
+          "title": "Chapter 6: Handling Emergencies: Hilfe!",
+          "available": true,
+          "sections": [
+            {
+              "id": "18_9781118491409-bk02ch06#a2",
+              "anchor": "a2",
+              "title": "Requesting Help",
+              "level": 1
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a3",
+              "anchor": "a3",
+              "title": "Shouting for help",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a4",
+              "anchor": "a4",
+              "title": "Reporting a problem",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a5",
+              "anchor": "a5",
+              "title": "Asking for English-speaking help",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a6",
+              "anchor": "a6",
+              "title": "Handling Health Issues",
+              "level": 1
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a7",
+              "anchor": "a7",
+              "title": "Describing what ails you",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a8",
+              "anchor": "a8",
+              "title": "Talking about any special conditions",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a9",
+              "anchor": "a9",
+              "title": "Getting an examination",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a10",
+              "anchor": "a10",
+              "title": "Specifying parts of the body",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a11",
+              "anchor": "a11",
+              "title": "Understanding the diagnosis",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a12",
+              "anchor": "a12",
+              "title": "Getting treatment",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a13",
+              "anchor": "a13",
+              "title": "Going to a pharmacy",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a14",
+              "anchor": "a14",
+              "title": "Handling Police Matters",
+              "level": 1
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a15",
+              "anchor": "a15",
+              "title": "Describing what was stolen",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a16",
+              "anchor": "a16",
+              "title": "Giving a description of the thief",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "18_9781118491409-bk02ch06#a17",
+              "anchor": "a17",
+              "title": "Getting legal help",
+              "level": 2,
+              "parentAnchor": "a14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19_9781118491409-pp03",
+      "title": "Book III: Assembling the Grammatical Foundations for Communication",
+      "file": "19_9781118491409-pp03.html",
+      "chapters": [
+        {
+          "id": "19_9781118491409-pp03",
+          "file": "19_9781118491409-pp03.html",
+          "title": "Book III: Assembling the Grammatical Foundations for Communication — Overview",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "20_9781118491409-bk03ch01",
+          "file": "20_9781118491409-bk03ch01.html",
+          "title": "Chapter 1: Laying Out the Basics to Build Sentences",
+          "available": true,
+          "sections": [
+            {
+              "id": "20_9781118491409-bk03ch01#a2",
+              "anchor": "a2",
+              "title": "Identifying the Parts of Speech",
+              "level": 1
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a3",
+              "anchor": "a3",
+              "title": "Nouns",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a4",
+              "anchor": "a4",
+              "title": "Pronouns",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a5",
+              "anchor": "a5",
+              "title": "Articles",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a6",
+              "anchor": "a6",
+              "title": "Adjectives",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a7",
+              "anchor": "a7",
+              "title": "Verbs",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a8",
+              "anchor": "a8",
+              "title": "Adverbs",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a9",
+              "anchor": "a9",
+              "title": "Conjunctions",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a10",
+              "anchor": "a10",
+              "title": "Prepositions",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a11",
+              "anchor": "a11",
+              "title": "Understanding Grammar Terms",
+              "level": 1
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a12",
+              "anchor": "a12",
+              "title": "Conjugating verbs and understanding tenses",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a13",
+              "anchor": "a13",
+              "title": "Familiarizing yourself with gender, number, and case",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a14",
+              "anchor": "a14",
+              "title": "Grammar terms that describe words, parts of words, and word groupings",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a15",
+              "anchor": "a15",
+              "title": "Understanding Word Order",
+              "level": 1
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a16",
+              "anchor": "a16",
+              "title": "Arranging words in the right order",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a17",
+              "anchor": "a17",
+              "title": "Putting the verb in second place",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a18",
+              "anchor": "a18",
+              "title": "Pushing the verb to the end",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a19",
+              "anchor": "a19",
+              "title": "Forming questions",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a20",
+              "anchor": "a20",
+              "title": "Checking Out the Tenses: Present, Past, and Future",
+              "level": 1
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a21",
+              "anchor": "a21",
+              "title": "Looking at the present",
+              "level": 2,
+              "parentAnchor": "a20"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a22",
+              "anchor": "a22",
+              "title": "Talking about the past",
+              "level": 2,
+              "parentAnchor": "a20"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a23",
+              "anchor": "a23",
+              "title": "Writing about the past",
+              "level": 2,
+              "parentAnchor": "a20"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a24",
+              "anchor": "a24",
+              "title": "Talking about the future",
+              "level": 2,
+              "parentAnchor": "a20"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a25",
+              "anchor": "a25",
+              "title": "Finding Meaning through Context",
+              "level": 1
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a26",
+              "anchor": "a26",
+              "title": "Using a Bilingual Dictionary",
+              "level": 1
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a27",
+              "anchor": "a27",
+              "title": "Making the right choice",
+              "level": 2,
+              "parentAnchor": "a26"
+            },
+            {
+              "id": "20_9781118491409-bk03ch01#a28",
+              "anchor": "a28",
+              "title": "Performing a word search",
+              "level": 2,
+              "parentAnchor": "a26"
+            }
+          ]
+        },
+        {
+          "id": "21_9781118491409-bk03ch02",
+          "file": "21_9781118491409-bk03ch02.html",
+          "title": "Chapter 2: Sorting Out Word Gender and Case",
+          "available": true,
+          "sections": [
+            {
+              "id": "21_9781118491409-bk03ch02#a2",
+              "anchor": "a2",
+              "title": "Classifying Nouns and Pronouns with Gender",
+              "level": 1
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a3",
+              "anchor": "a3",
+              "title": "Identifying German genders and figuring out which one to use",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a4",
+              "anchor": "a4",
+              "title": "Eyeing nouns with more than one gender and meaning",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a5",
+              "anchor": "a5",
+              "title": "Pinning Down Plurals",
+              "level": 1
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a6",
+              "anchor": "a6",
+              "title": "Knowing the five plural forms",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a7",
+              "anchor": "a7",
+              "title": "Taking note of nouns that are only singular or plural",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a8",
+              "anchor": "a8",
+              "title": "Mastering the Art of Articles",
+              "level": 1
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a9",
+              "anchor": "a9",
+              "title": "Identifying singular nouns with indefinite articles",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a10",
+              "anchor": "a10",
+              "title": "Knowing when not to use articles",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a11",
+              "anchor": "a11",
+              "title": "Calling All Cases: The Roles Nouns and Pronouns Play",
+              "level": 1
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a12",
+              "anchor": "a12",
+              "title": "Identifying the four cases",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a13",
+              "anchor": "a13",
+              "title": "Eyeing the similarities and differences",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a14",
+              "anchor": "a14",
+              "title": "Understanding nouns with case endings",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a15",
+              "anchor": "a15",
+              "title": "Putting Pronouns in Place",
+              "level": 1
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a16",
+              "anchor": "a16",
+              "title": "Getting personal with personal pronouns",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a17",
+              "anchor": "a17",
+              "title": "Relating to relative pronouns",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a18",
+              "anchor": "a18",
+              "title": "Demonstrating demonstrative pronouns",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a19",
+              "anchor": "a19",
+              "title": "Discovering Dative Verbs",
+              "level": 1
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a20",
+              "anchor": "a20",
+              "title": "Considering How Case Affects Adjectives",
+              "level": 1
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a21",
+              "anchor": "a21",
+              "title": "How possessives change",
+              "level": 2,
+              "parentAnchor": "a20"
+            },
+            {
+              "id": "21_9781118491409-bk03ch02#a22",
+              "anchor": "a22",
+              "title": "How adjective endings change",
+              "level": 2,
+              "parentAnchor": "a20"
+            }
+          ]
+        },
+        {
+          "id": "22_9781118491409-bk03ch03",
+          "file": "22_9781118491409-bk03ch03.html",
+          "title": "Chapter 3: Dealing with the Here and Now: The Present Tense",
+          "available": true,
+          "sections": [
+            {
+              "id": "22_9781118491409-bk03ch03#a2",
+              "anchor": "a2",
+              "title": "Grasping the Specifics of Subject Pronouns",
+              "level": 1
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a3",
+              "anchor": "a3",
+              "title": "Assigning person and number to subject pronouns",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a4",
+              "anchor": "a4",
+              "title": "Distinguishing among the three forms of “you”",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a5",
+              "anchor": "a5",
+              "title": "Distinguishing among “she,” “they,” and the formal “you”",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a6",
+              "anchor": "a6",
+              "title": "Getting Your Verbs in Shape",
+              "level": 1
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a7",
+              "anchor": "a7",
+              "title": "Agreeing with the regulars",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a8",
+              "anchor": "a8",
+              "title": "Conjugating verbs with spelling changes",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a9",
+              "anchor": "a9",
+              "title": "Conjugating the irregulars haben and sein: To have and to be",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a10",
+              "anchor": "a10",
+              "title": "Using the Very Versatile Present Tense",
+              "level": 1
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a11",
+              "anchor": "a11",
+              "title": "Stating Information with the Passive",
+              "level": 1
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a12",
+              "anchor": "a12",
+              "title": "Forming the passive",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a13",
+              "anchor": "a13",
+              "title": "Using the passive",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "22_9781118491409-bk03ch03#a14",
+              "anchor": "a14",
+              "title": "Recognizing the impersonal passive",
+              "level": 2,
+              "parentAnchor": "a11"
+            }
+          ]
+        },
+        {
+          "id": "23_9781118491409-bk03ch04",
+          "file": "23_9781118491409-bk03ch04.html",
+          "title": "Chapter 4: Asking and Answering Questions",
+          "available": true,
+          "sections": [
+            {
+              "id": "23_9781118491409-bk03ch04#a2",
+              "anchor": "a2",
+              "title": "Knowing How to Formulate Questions",
+              "level": 1
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a3",
+              "anchor": "a3",
+              "title": "Inverting word order for yes/no questions",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a4",
+              "anchor": "a4",
+              "title": "Gathering information with question words: Who, what, why, and more",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a5",
+              "anchor": "a5",
+              "title": "Forming indirect questions",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a6",
+              "anchor": "a6",
+              "title": "Checking information: Tag! You’re it, aren’t you?",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a7",
+              "anchor": "a7",
+              "title": "Making choices: Asking what kind of. . . ?",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a8",
+              "anchor": "a8",
+              "title": "Answering with Yes",
+              "level": 1
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a9",
+              "anchor": "a9",
+              "title": "Variations on yes",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a10",
+              "anchor": "a10",
+              "title": "Emphasizing yes",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a11",
+              "anchor": "a11",
+              "title": "Responding with No: The Difference between Kein and Nicht",
+              "level": 1
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a12",
+              "anchor": "a12",
+              "title": "Negating with nicht",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a13",
+              "anchor": "a13",
+              "title": "Negating with kein",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a14",
+              "anchor": "a14",
+              "title": "Avoiding blunt negative replies",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a15",
+              "anchor": "a15",
+              "title": "Asking and Answering Questions with Wo- and Da- Compound Words",
+              "level": 1
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a16",
+              "anchor": "a16",
+              "title": "Combining question words: Compounds with wo-",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a17",
+              "anchor": "a17",
+              "title": "Explaining yes and no answers by using da- compounds",
+              "level": 2,
+              "parentAnchor": "a15"
+            },
+            {
+              "id": "23_9781118491409-bk03ch04#a18",
+              "anchor": "a18",
+              "title": "Sounding Diplomatic: Using Maybe, Suggesting, and Refusing Politely",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "id": "24_9781118491409-bk03ch05",
+          "file": "24_9781118491409-bk03ch05.html",
+          "title": "Chapter 5: Describing and Comparing with Adjectives and Adverbs",
+          "available": true,
+          "sections": [
+            {
+              "id": "24_9781118491409-bk03ch05#a2",
+              "anchor": "a2",
+              "title": "Organizing Adjectives: Opposites, Cognates, and Collocations",
+              "level": 1
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a3",
+              "anchor": "a3",
+              "title": "Letting opposites attract",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a4",
+              "anchor": "a4",
+              "title": "A family resemblance: Describing with cognates",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a5",
+              "anchor": "a5",
+              "title": "Putting collocations and word partnerships into action",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a6",
+              "anchor": "a6",
+              "title": "Helping Adjectives Meet a Satisfying End",
+              "level": 1
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a7",
+              "anchor": "a7",
+              "title": "Forming endings on adjectives not preceded by der- or ein- words",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a8",
+              "anchor": "a8",
+              "title": "Adding endings for preceded adjectives",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a9",
+              "anchor": "a9",
+              "title": "Using the right endings with possessive adjectives",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a10",
+              "anchor": "a10",
+              "title": "Understanding Types of Adverbs",
+              "level": 1
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a11",
+              "anchor": "a11",
+              "title": "Describing time with adverbs",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a12",
+              "anchor": "a12",
+              "title": "Using adverbs to indicate place",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a13",
+              "anchor": "a13",
+              "title": "Looking at adverbs of manner and degree",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a14",
+              "anchor": "a14",
+              "title": "Eyeing adverbs that describe cause",
+              "level": 2,
+              "parentAnchor": "a10"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a15",
+              "anchor": "a15",
+              "title": "Putting Adverbs and Adverbial Expressions in Their Proper Place",
+              "level": 1
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a16",
+              "anchor": "a16",
+              "title": "Comparing with Regular Adjectives and Adverbs: Fast, Faster, Fastest",
+              "level": 1
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a17",
+              "anchor": "a17",
+              "title": "Comparing two things",
+              "level": 2,
+              "parentAnchor": "a16"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a18",
+              "anchor": "a18",
+              "title": "Absolutely the most! Discussing superlatives",
+              "level": 2,
+              "parentAnchor": "a16"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a19",
+              "anchor": "a19",
+              "title": "Considering common comparisons",
+              "level": 2,
+              "parentAnchor": "a16"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a20",
+              "anchor": "a20",
+              "title": "Adding the umlaut in regular comparisons",
+              "level": 2,
+              "parentAnchor": "a16"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a21",
+              "anchor": "a21",
+              "title": "Using Irregular Comparison Forms",
+              "level": 1
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a22",
+              "anchor": "a22",
+              "title": "Comparing Equals and Nonequals",
+              "level": 1
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a23",
+              "anchor": "a23",
+              "title": "Identifying Unique Adjective and Adverb Groups",
+              "level": 1
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a24",
+              "anchor": "a24",
+              "title": "Adjectives that act as nouns",
+              "level": 2,
+              "parentAnchor": "a23"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a25",
+              "anchor": "a25",
+              "title": "Participles that function as adjectives or adverbs",
+              "level": 2,
+              "parentAnchor": "a23"
+            },
+            {
+              "id": "24_9781118491409-bk03ch05#a26",
+              "anchor": "a26",
+              "title": "Adverbs that modify adjectives",
+              "level": 2,
+              "parentAnchor": "a23"
+            }
+          ]
+        },
+        {
+          "id": "25_9781118491409-bk03ch06",
+          "file": "25_9781118491409-bk03ch06.html",
+          "title": "Chapter 6: Modifying Verbs with Helpers: The Modal Auxiliaries",
+          "available": true,
+          "sections": [
+            {
+              "id": "25_9781118491409-bk03ch06#a2",
+              "anchor": "a2",
+              "title": "Grasping the Basics of Modal Verbs",
+              "level": 1
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a3",
+              "anchor": "a3",
+              "title": "Identifying modals: Assistants with attitude",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a4",
+              "anchor": "a4",
+              "title": "Understanding word order and modals",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a5",
+              "anchor": "a5",
+              "title": "May I? Dürfen, the Permission Verb",
+              "level": 1
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a6",
+              "anchor": "a6",
+              "title": "Forming dürfen",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a7",
+              "anchor": "a7",
+              "title": "Using dürfen",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a8",
+              "anchor": "a8",
+              "title": "You Can Do It! Können, the Ability Verb",
+              "level": 1
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a9",
+              "anchor": "a9",
+              "title": "Forming können",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a10",
+              "anchor": "a10",
+              "title": "Using können",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a11",
+              "anchor": "a11",
+              "title": "I Like That: Mögen, the Likeable Verb",
+              "level": 1
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a12",
+              "anchor": "a12",
+              "title": "Forming mögen",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a13",
+              "anchor": "a13",
+              "title": "Using mögen",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a14",
+              "anchor": "a14",
+              "title": "What Would You Like? Möchten, the Preference Verb",
+              "level": 1
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a15",
+              "anchor": "a15",
+              "title": "Forming möchten",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a16",
+              "anchor": "a16",
+              "title": "Using möchten",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a17",
+              "anchor": "a17",
+              "title": "Do I Have To? Müssen, the Verb of Necessity",
+              "level": 1
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a18",
+              "anchor": "a18",
+              "title": "Forming müssen",
+              "level": 2,
+              "parentAnchor": "a17"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a19",
+              "anchor": "a19",
+              "title": "Using müssen",
+              "level": 2,
+              "parentAnchor": "a17"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a20",
+              "anchor": "a20",
+              "title": "Should I or Shouldn’t I? Sollen, the Duty Verb",
+              "level": 1
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a21",
+              "anchor": "a21",
+              "title": "Forming sollen",
+              "level": 2,
+              "parentAnchor": "a20"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a22",
+              "anchor": "a22",
+              "title": "Using sollen",
+              "level": 2,
+              "parentAnchor": "a20"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a23",
+              "anchor": "a23",
+              "title": "I Want to Be Famous: Wollen, the Intention Verb",
+              "level": 1
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a24",
+              "anchor": "a24",
+              "title": "Forming wollen",
+              "level": 2,
+              "parentAnchor": "a23"
+            },
+            {
+              "id": "25_9781118491409-bk03ch06#a25",
+              "anchor": "a25",
+              "title": "Using wollen",
+              "level": 2,
+              "parentAnchor": "a23"
+            }
+          ]
+        },
+        {
+          "id": "26_9781118491409-bk03ch07",
+          "file": "26_9781118491409-bk03ch07.html",
+          "title": "Chapter 7: Instructing and Commanding: The Imperative Mood",
+          "available": true,
+          "sections": [
+            {
+              "id": "26_9781118491409-bk03ch07#a2",
+              "anchor": "a2",
+              "title": "Getting into the Imperative Mood",
+              "level": 1
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a3",
+              "anchor": "a3",
+              "title": "Grasping the three imperative forms",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a4",
+              "anchor": "a4",
+              "title": "Punctuating commands",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a5",
+              "anchor": "a5",
+              "title": "Commanding with regular verbs",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a6",
+              "anchor": "a6",
+              "title": "Commanding with irregular verbs",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a7",
+              "anchor": "a7",
+              "title": "Grasping Formal Commands",
+              "level": 1
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a8",
+              "anchor": "a8",
+              "title": "Using the formal “you” form: Sie",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a9",
+              "anchor": "a9",
+              "title": "Obeying orders",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a10",
+              "anchor": "a10",
+              "title": "Understanding signs",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a11",
+              "anchor": "a11",
+              "title": "Reading instructions",
+              "level": 2,
+              "parentAnchor": "a7"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a12",
+              "anchor": "a12",
+              "title": "Giving Informal Directives",
+              "level": 1
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a13",
+              "anchor": "a13",
+              "title": "Using the singular “you” form: du",
+              "level": 2,
+              "parentAnchor": "a12"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a14",
+              "anchor": "a14",
+              "title": "Using the plural informal “you” form: ihr",
+              "level": 2,
+              "parentAnchor": "a12"
+            },
+            {
+              "id": "26_9781118491409-bk03ch07#a15",
+              "anchor": "a15",
+              "title": "Giving Directives Politely and Making Suggestions",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "id": "27_9781118491409-bk03ch08",
+          "file": "27_9781118491409-bk03ch08.html",
+          "title": "Chapter 8: Sorting Out Separable- and Inseparable-Prefix Verbs",
+          "available": true,
+          "sections": [
+            {
+              "id": "27_9781118491409-bk03ch08#a2",
+              "anchor": "a2",
+              "title": "Looking at the Prefix",
+              "level": 1
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a3",
+              "anchor": "a3",
+              "title": "Parting Ways: Simplifying Separable-Prefix Verbs",
+              "level": 1
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a4",
+              "anchor": "a4",
+              "title": "Getting the hang of separable prefixes",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a5",
+              "anchor": "a5",
+              "title": "Using separable-prefix verbs in the present tense",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a6",
+              "anchor": "a6",
+              "title": "Together Forever: Investigating Inseparable-Prefix Verbs",
+              "level": 1
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a7",
+              "anchor": "a7",
+              "title": "Understanding inseparable-prefix combinations",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a8",
+              "anchor": "a8",
+              "title": "Putting inseparable-prefix verbs into the present tense",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a9",
+              "anchor": "a9",
+              "title": "Double-Crossers: Dealing with Dual-Prefix Verbs",
+              "level": 1
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a10",
+              "anchor": "a10",
+              "title": "Grasping dual-prefix verb distinctions",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "27_9781118491409-bk03ch08#a11",
+              "anchor": "a11",
+              "title": "Looking at dual-prefix verbs in the present tense",
+              "level": 2,
+              "parentAnchor": "a9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28_9781118491409-pp04",
+      "title": "Book IV: Building Detail and Precision in Your Communication",
+      "file": "28_9781118491409-pp04.html",
+      "chapters": [
+        {
+          "id": "28_9781118491409-pp04",
+          "file": "28_9781118491409-pp04.html",
+          "title": "Book IV: Building Detail and Precision in Your Communication — Overview",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "29_9781118491409-bk04ch01",
+          "file": "29_9781118491409-bk04ch01.html",
+          "title": "Chapter 1: Tying Ideas Together with Conjunctions and Relative Pronouns",
+          "available": true,
+          "sections": [
+            {
+              "id": "29_9781118491409-bk04ch01#a2",
+              "anchor": "a2",
+              "title": "Conjunctions and Clauses: Reviewing the Terminology",
+              "level": 1
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a3",
+              "anchor": "a3",
+              "title": "Connecting with Coordinating Conjunctions",
+              "level": 1
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a4",
+              "anchor": "a4",
+              "title": "Using coordinating conjunctions",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a5",
+              "anchor": "a5",
+              "title": "Working on word order",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a6",
+              "anchor": "a6",
+              "title": "Getting Support from Subordinating Conjunctions",
+              "level": 1
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a7",
+              "anchor": "a7",
+              "title": "Using subordinating conjunctions",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a8",
+              "anchor": "a8",
+              "title": "Putting words in the proper order",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a9",
+              "anchor": "a9",
+              "title": "Joining with Relative Pronouns",
+              "level": 1
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a10",
+              "anchor": "a10",
+              "title": "Knowing how to make the connection with relative pronouns",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "29_9781118491409-bk04ch01#a11",
+              "anchor": "a11",
+              "title": "Forming sentences with relative clauses",
+              "level": 2,
+              "parentAnchor": "a9"
+            }
+          ]
+        },
+        {
+          "id": "30_9781118491409-bk04ch02",
+          "file": "30_9781118491409-bk04ch02.html",
+          "title": "Chapter 2: Specifying Relationships with Prepositions",
+          "available": true,
+          "sections": [
+            {
+              "id": "30_9781118491409-bk04ch02#a2",
+              "anchor": "a2",
+              "title": "Prepping for Prepositions with a Few Basic Guidelines",
+              "level": 1
+            },
+            {
+              "id": "30_9781118491409-bk04ch02#a3",
+              "anchor": "a3",
+              "title": "Grasping the importance of case",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "30_9781118491409-bk04ch02#a4",
+              "anchor": "a4",
+              "title": "Understanding where meaning fits in",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "30_9781118491409-bk04ch02#a5",
+              "anchor": "a5",
+              "title": "Accusative, Dative, and Genitive Cases: How the Rest of the Phrase Shapes Up",
+              "level": 1
+            },
+            {
+              "id": "30_9781118491409-bk04ch02#a6",
+              "anchor": "a6",
+              "title": "No finger pointing: Accusative prepositions",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "30_9781118491409-bk04ch02#a7",
+              "anchor": "a7",
+              "title": "Dative prepositions",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "30_9781118491409-bk04ch02#a8",
+              "anchor": "a8",
+              "title": "Genitive prepositions",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "30_9781118491409-bk04ch02#a9",
+              "anchor": "a9",
+              "title": "Tackling Two-Way Prepositions: Accusative/Dative",
+              "level": 1
+            },
+            {
+              "id": "30_9781118491409-bk04ch02#a10",
+              "anchor": "a10",
+              "title": "Understanding Quirky Combinations",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "id": "31_9781118491409-bk04ch03",
+          "file": "31_9781118491409-bk04ch03.html",
+          "title": "Chapter 3: Using Reflexives and Other Verb Combinations",
+          "available": true,
+          "sections": [
+            {
+              "id": "31_9781118491409-bk04ch03#a2",
+              "anchor": "a2",
+              "title": "Identifying Types of Idiomatic Verb Expressions",
+              "level": 1
+            },
+            {
+              "id": "31_9781118491409-bk04ch03#a3",
+              "anchor": "a3",
+              "title": "In the Looking Glass: Reflecting on Reflexive Verbs",
+              "level": 1
+            },
+            {
+              "id": "31_9781118491409-bk04ch03#a4",
+              "anchor": "a4",
+              "title": "Self-ish concerns: Meeting the reflexive pronouns",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "31_9781118491409-bk04ch03#a5",
+              "anchor": "a5",
+              "title": "Identifying which verbs need to be reflexive",
+              "level": 2,
+              "parentAnchor": "a3"
+            },
+            {
+              "id": "31_9781118491409-bk04ch03#a6",
+              "anchor": "a6",
+              "title": "Combining Verbs with Prepositions",
+              "level": 1
+            },
+            {
+              "id": "31_9781118491409-bk04ch03#a7",
+              "anchor": "a7",
+              "title": "Seeing how prepositions transform verbs",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "31_9781118491409-bk04ch03#a8",
+              "anchor": "a8",
+              "title": "Knowing common combos in the accusative case",
+              "level": 2,
+              "parentAnchor": "a6"
+            },
+            {
+              "id": "31_9781118491409-bk04ch03#a9",
+              "anchor": "a9",
+              "title": "Eyeing common combos in the dative case",
+              "level": 2,
+              "parentAnchor": "a6"
+            }
+          ]
+        },
+        {
+          "id": "32_9781118491409-bk04ch04",
+          "file": "32_9781118491409-bk04ch04.html",
+          "title": "Chapter 4: Conversing about the Past: The Present Perfect and Past Perfect",
+          "available": true,
+          "sections": [
+            {
+              "id": "32_9781118491409-bk04ch04#a2",
+              "anchor": "a2",
+              "title": "Forming the Present Perfect with Haben",
+              "level": 1
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a3",
+              "anchor": "a3",
+              "title": "Forming the present perfect with regular weak verbs",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a4",
+              "anchor": "a4",
+              "title": "Forming the present perfect with irregular weak verbs",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a5",
+              "anchor": "a5",
+              "title": "Forming the present perfect with strong verbs",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a6",
+              "anchor": "a6",
+              "title": "Forming the present perfect with verbs ending in -ieren",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a7",
+              "anchor": "a7",
+              "title": "Forming the Present Perfect with Sein",
+              "level": 1
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a8",
+              "anchor": "a8",
+              "title": "Eyeing the Present Perfect: German versus English",
+              "level": 1
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a9",
+              "anchor": "a9",
+              "title": "One for all: Representing three English tenses",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a10",
+              "anchor": "a10",
+              "title": "Opting for the German present",
+              "level": 2,
+              "parentAnchor": "a8"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a11",
+              "anchor": "a11",
+              "title": "Using Modal Auxiliary Verbs in Present Perfect",
+              "level": 1
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a12",
+              "anchor": "a12",
+              "title": "Forming modal verbs in present perfect",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a13",
+              "anchor": "a13",
+              "title": "Understanding word order with modal verbs",
+              "level": 2,
+              "parentAnchor": "a11"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a14",
+              "anchor": "a14",
+              "title": "Using Separable- and Inseparable-Prefix Verbs in Present Perfect",
+              "level": 1
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a15",
+              "anchor": "a15",
+              "title": "Separable-prefix verbs",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a16",
+              "anchor": "a16",
+              "title": "Inseparable-prefix verbs",
+              "level": 2,
+              "parentAnchor": "a14"
+            },
+            {
+              "id": "32_9781118491409-bk04ch04#a17",
+              "anchor": "a17",
+              "title": "Describing with Past Perfect",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "id": "33_9781118491409-bk04ch05",
+          "file": "33_9781118491409-bk04ch05.html",
+          "title": "Chapter 5: Narrating the (Simple) Past: Fact and Fiction",
+          "available": true,
+          "sections": [
+            {
+              "id": "33_9781118491409-bk04ch05#a2",
+              "anchor": "a2",
+              "title": "Conjugating the Simple Past",
+              "level": 1
+            },
+            {
+              "id": "33_9781118491409-bk04ch05#a3",
+              "anchor": "a3",
+              "title": "Forming regular (weak) verbs in simple past",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "33_9781118491409-bk04ch05#a4",
+              "anchor": "a4",
+              "title": "Forming irregular (strong) verbs in simple past",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "33_9781118491409-bk04ch05#a5",
+              "anchor": "a5",
+              "title": "Forming haben and sein in simple past",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "33_9781118491409-bk04ch05#a6",
+              "anchor": "a6",
+              "title": "Forming modals in simple past",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "33_9781118491409-bk04ch05#a7",
+              "anchor": "a7",
+              "title": "Contrasting Tenses",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "id": "34_9781118491409-bk04ch06",
+          "file": "34_9781118491409-bk04ch06.html",
+          "title": "Chapter 6: Looking to the Future (And Avoiding It)",
+          "available": true,
+          "sections": [
+            {
+              "id": "34_9781118491409-bk04ch06#a2",
+              "anchor": "a2",
+              "title": "The Future Is Now: Using the Present Tense Instead",
+              "level": 1
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a3",
+              "anchor": "a3",
+              "title": "Seeing when German present works perfectly",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a4",
+              "anchor": "a4",
+              "title": "Saying when: Using future time expressions with the present tense",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a5",
+              "anchor": "a5",
+              "title": "Peering into the Future with Werden",
+              "level": 1
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a6",
+              "anchor": "a6",
+              "title": "Forming the future: Werden + infinitive verb",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a7",
+              "anchor": "a7",
+              "title": "Using the future: Assuming, hoping, and emphasizing intentions",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a8",
+              "anchor": "a8",
+              "title": "Using the future to express probability",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a9",
+              "anchor": "a9",
+              "title": "Talking about What Will Have Happened: The Future Perfect",
+              "level": 1
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a10",
+              "anchor": "a10",
+              "title": "Forming the future perfect",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "34_9781118491409-bk04ch06#a11",
+              "anchor": "a11",
+              "title": "Using the future perfect",
+              "level": 2,
+              "parentAnchor": "a9"
+            }
+          ]
+        },
+        {
+          "id": "35_9781118491409-bk04ch07",
+          "file": "35_9781118491409-bk04ch07.html",
+          "title": "Chapter 7: Describing Your Mood: Summing Up the Subjunctive",
+          "available": true,
+          "sections": [
+            {
+              "id": "35_9781118491409-bk04ch07#a2",
+              "anchor": "a2",
+              "title": "Terms and Conditions: Unraveling Subjunctive Terminology",
+              "level": 1
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a3",
+              "anchor": "a3",
+              "title": "Getting in the mood",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a4",
+              "anchor": "a4",
+              "title": "Comparing subjunctive types and the conditional",
+              "level": 2,
+              "parentAnchor": "a2"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a5",
+              "anchor": "a5",
+              "title": "The Present Subjunctive II: Knowing How and When to Use It",
+              "level": 1
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a6",
+              "anchor": "a6",
+              "title": "Creating the present Subjunctive II with würde",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a7",
+              "anchor": "a7",
+              "title": "Forming the Subjunctive II of haben, sein, and modal verbs",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a8",
+              "anchor": "a8",
+              "title": "Using the present Subjunctive II",
+              "level": 2,
+              "parentAnchor": "a5"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a9",
+              "anchor": "a9",
+              "title": "Forming and Using the Past Subjunctive II",
+              "level": 1
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a10",
+              "anchor": "a10",
+              "title": "Forming the past Subjunctive II",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a11",
+              "anchor": "a11",
+              "title": "Using the past Subjunctive II",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a12",
+              "anchor": "a12",
+              "title": "Two-timing the past subjunctive: Using double infinitives",
+              "level": 2,
+              "parentAnchor": "a9"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a13",
+              "anchor": "a13",
+              "title": "Subjunctive I: Using It in Indirect Discourse",
+              "level": 1
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a14",
+              "anchor": "a14",
+              "title": "Recognizing the present Subjunctive I",
+              "level": 2,
+              "parentAnchor": "a13"
+            },
+            {
+              "id": "35_9781118491409-bk04ch07#a15",
+              "anchor": "a15",
+              "title": "Recognizing the past Subjunctive I",
+              "level": 2,
+              "parentAnchor": "a13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36_9781118491409-pp05",
+      "title": "Book V: The Appendixes",
+      "file": "36_9781118491409-pp05.html",
+      "chapters": [
+        {
+          "id": "36_9781118491409-pp05",
+          "file": "36_9781118491409-pp05.html",
+          "title": "Book V: The Appendixes — Overview",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "37_9781118491409-bapp01",
+          "file": "37_9781118491409-bapp01.html",
+          "title": "Appendix A: Verb Tables and Case Charts",
+          "available": true,
+          "sections": [
+            {
+              "id": "37_9781118491409-bapp01#a3",
+              "anchor": "a3",
+              "title": "Present and simple past tenses",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a4",
+              "anchor": "a4",
+              "title": "Present perfect tense",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a5",
+              "anchor": "a5",
+              "title": "Future tense",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a6",
+              "anchor": "a6",
+              "title": "Subjunctive mood",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a8",
+              "anchor": "a8",
+              "title": "Regular verbs (no stem change in the simple past)",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a9",
+              "anchor": "a9",
+              "title": "Regular verbs (with stem ending in -d, -t, -fn, or -gn)",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a10",
+              "anchor": "a10",
+              "title": "Irregular weak verbs (stem change in the simple past)",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a12",
+              "anchor": "a12",
+              "title": "Verbs with auxiliary haben",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a13",
+              "anchor": "a13",
+              "title": "Verbs with auxiliary sein",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a14",
+              "anchor": "a14",
+              "title": "Verbs with present-tense vowel change in second- and third-person singular",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a17",
+              "anchor": "a17",
+              "title": "Verbs with a past participle ending in -t",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a18",
+              "anchor": "a18",
+              "title": "Verbs with a past participle ending in -en",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a23",
+              "anchor": "a23",
+              "title": "Articles",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a24",
+              "anchor": "a24",
+              "title": "Pronouns",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a25",
+              "anchor": "a25",
+              "title": "Adjectives",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "37_9781118491409-bapp01#a26",
+              "anchor": "a26",
+              "title": "Prepositions",
+              "level": 2,
+              "parentAnchor": null
+            }
+          ]
+        },
+        {
+          "id": "38_9781118491409-bapp02",
+          "file": "38_9781118491409-bapp02.html",
+          "title": "Appendix B: German-English Mini-Dictionary",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "39_9781118491409-bapp03",
+          "file": "39_9781118491409-bapp03.html",
+          "title": "Appendix C: English-German Mini-Dictionary",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "40_9781118491409-bapp04",
+          "file": "40_9781118491409-bapp04.html",
+          "title": "Appendix D: Fun & Games",
+          "available": true,
+          "sections": [
+            {
+              "id": "40_9781118491409-bapp04#a31",
+              "anchor": "a31",
+              "title": "Book I, Chapter 1: Warming Up to German Basics",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a32",
+              "anchor": "a32",
+              "title": "Book I, Chapter 2: Handling Numbers, Times, Dates, and Measurements",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a33",
+              "anchor": "a33",
+              "title": "Book I, Chapter 3: Meeting and Greeting: Guten Tag!",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a34",
+              "anchor": "a34",
+              "title": "Book I, Chapter 4: Talking about Home, Family, Friends, and Daily Life",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a35",
+              "anchor": "a35",
+              "title": "Book I, Chapter 5: Talking Telecommunications, Business, and Current Events",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a36",
+              "anchor": "a36",
+              "title": "Book I, Chapter 6: Shopping Simplified",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a37",
+              "anchor": "a37",
+              "title": "Book I, Chapter 7: Dining Out and Buying Food: Guten Appetit!",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a38",
+              "anchor": "a38",
+              "title": "Book II, Chapter 1: Locating Places",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a39",
+              "anchor": "a39",
+              "title": "Book II, Chapter 2: Going Out on the Town",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a40",
+              "anchor": "a40",
+              "title": "Book II, Chapter 3: Planning a Pleasure Trip: Gute Reise!",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a41",
+              "anchor": "a41",
+              "title": "Book II, Chapter 4: Finding a Place to Stay: Gute Nacht!",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a42",
+              "anchor": "a42",
+              "title": "Book II, Chapter 5: Getting Around",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a43",
+              "anchor": "a43",
+              "title": "Book II, Chapter 6: Handling Emergencies: Hilfe!",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a44",
+              "anchor": "a44",
+              "title": "Book III, Chapter 1: Laying Out the Basics to Build Sentences",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a45",
+              "anchor": "a45",
+              "title": "Book III, Chapter 2: Sorting Out Word Gender and Case",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a46",
+              "anchor": "a46",
+              "title": "Book III, Chapter 3: Dealing with the Here and Now: The Present Tense",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a47",
+              "anchor": "a47",
+              "title": "Book III, Chapter 4: Asking and Answering Questions",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a48",
+              "anchor": "a48",
+              "title": "Book III, Chapter 5: Describing and Comparing with Adjectives and Adverbs",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a49",
+              "anchor": "a49",
+              "title": "Book III, Chapter 6: Modifying Verbs with Helpers: The Modal Auxiliaries",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a50",
+              "anchor": "a50",
+              "title": "Book III, Chapter 7: Instructing and Commanding: The Imperative Mood",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a51",
+              "anchor": "a51",
+              "title": "Book III, Chapter 8: Sorting Out Separable- and Inseparable-Prefix Verbs",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a52",
+              "anchor": "a52",
+              "title": "Book IV, Chapter 1: Tying Ideas Together with Conjunctions and Relative Pronouns",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a53",
+              "anchor": "a53",
+              "title": "Book IV, Chapter 2: Specifying Relationships with Prepositions",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a54",
+              "anchor": "a54",
+              "title": "Book IV, Chapter 3: Using Reflexives and Other Verb Combinations",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a55",
+              "anchor": "a55",
+              "title": "Book IV, Chapter 4: Conversing about the Past: The Present Perfect and Past Perfect",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a56",
+              "anchor": "a56",
+              "title": "Book IV, Chapter 5: Narrating the (Simple) Past: Fact and Fiction",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a57",
+              "anchor": "a57",
+              "title": "Book IV, Chapter 6: Looking to the Future (And Avoiding It)",
+              "level": 2,
+              "parentAnchor": null
+            },
+            {
+              "id": "40_9781118491409-bapp04#a58",
+              "anchor": "a58",
+              "title": "Book IV, Chapter 7: Describing Your Mood: Summing Up the Subjunctive",
+              "level": 2,
+              "parentAnchor": null
+            }
+          ]
+        },
+        {
+          "id": "41_9781118491409-bapp05",
+          "file": "41_9781118491409-bapp05.html",
+          "title": "Appendix E: About the CD",
+          "available": true,
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "back-matter",
+      "title": "Additional Resources",
+      "file": "42_9781118491409-cheat.xhtml",
+      "chapters": [
+        {
+          "id": "42_9781118491409-cheat",
+          "file": "42_9781118491409-cheat.xhtml",
+          "title": "Cheat Sheet",
+          "available": true,
+          "sections": []
+        },
+        {
+          "id": "43_9781118491409-add",
+          "file": "43_9781118491409-add.xhtml",
+          "title": "Download CD Content",
+          "available": true,
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "availableChapters": [
+    "01_9781118491409-ffirs",
+    "03_9781118491409-intro",
+    "04_9781118491409-pp01",
+    "05_9781118491409-bk01ch01",
+    "06_9781118491409-bk01ch02",
+    "07_9781118491409-bk01ch03",
+    "08_9781118491409-bk01ch04",
+    "09_9781118491409-bk01ch05",
+    "10_9781118491409-bk01ch06",
+    "11_9781118491409-bk01ch07",
+    "12_9781118491409-pp02",
+    "13_9781118491409-bk02ch01",
+    "14_9781118491409-bk02ch02",
+    "15_9781118491409-bk02ch03",
+    "16_9781118491409-bk02ch04",
+    "17_9781118491409-bk02ch05",
+    "18_9781118491409-bk02ch06",
+    "19_9781118491409-pp03",
+    "20_9781118491409-bk03ch01",
+    "21_9781118491409-bk03ch02",
+    "22_9781118491409-bk03ch03",
+    "23_9781118491409-bk03ch04",
+    "24_9781118491409-bk03ch05",
+    "25_9781118491409-bk03ch06",
+    "26_9781118491409-bk03ch07",
+    "27_9781118491409-bk03ch08",
+    "28_9781118491409-pp04",
+    "29_9781118491409-bk04ch01",
+    "30_9781118491409-bk04ch02",
+    "31_9781118491409-bk04ch03",
+    "32_9781118491409-bk04ch04",
+    "33_9781118491409-bk04ch05",
+    "34_9781118491409-bk04ch06",
+    "35_9781118491409-bk04ch07",
+    "36_9781118491409-pp05",
+    "37_9781118491409-bapp01",
+    "38_9781118491409-bapp02",
+    "39_9781118491409-bapp03",
+    "40_9781118491409-bapp04",
+    "41_9781118491409-bapp05",
+    "42_9781118491409-cheat",
+    "43_9781118491409-add"
+  ],
+  "sampleChapters": [
+    "03_9781118491409-intro",
+    "05_9781118491409-bk01ch01",
+    "07_9781118491409-bk01ch03",
+    "20_9781118491409-bk03ch01",
+    "21_9781118491409-bk03ch02"
+  ]
+}

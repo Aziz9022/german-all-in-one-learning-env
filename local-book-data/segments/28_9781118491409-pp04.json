@@ -1,0 +1,20 @@
+{
+  "chapterId": "28_9781118491409-pp04",
+  "file": "28_9781118491409-pp04.html",
+  "segments": [],
+  "rasterAssets": [
+    {
+      "id": "28_9781118491409-pp04:9781118491409-tbpp04.png",
+      "fileName": "9781118491409-tbpp04.png",
+      "src": "/book-assets/images/9781118491409-tbpp04.png",
+      "kind": "table",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "28_9781118491409-pp04",
+      "sectionAnchor": "a1",
+      "width": 580,
+      "height": 403,
+      "alt": "9781118491409-tbpp04.png",
+      "transcriptionStatus": "pending"
+    }
+  ]
+}

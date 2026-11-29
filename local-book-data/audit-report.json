@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-11-28T18:56:23.719719+00:00",
+  "totalSourceContentFiles": 42,
+  "extractedFilesCount": 42,
+  "failedFilesCount": 0,
+  "searchIndexEntries": 538,
+  "totalSegments": 9603,
+  "segmentsByType": {
+    "answer": 239,
+    "dialogue_line": 318,
+    "dictionary_entry": 1314,
+    "exercise": 200,
+    "heading": 97,
+    "phrase": 1631,
+    "sentence": 2143,
+    "table_cell": 550,
+    "verb_entry": 21,
+    "word": 3090
+  },
+  "textbookTranslatedSegments": 6423,
+  "segmentsWithoutTextbookTranslation": 3180,
+  "segmentsNeedingReview": 3180,
+  "rasterAssetsCount": 202
+}

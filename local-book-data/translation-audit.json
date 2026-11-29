@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-11-28T18:56:25.373632+00:00",
+  "appendixAVerbsCount": 18,
+  "unifiedLexiconCount": 2423,
+  "totalSegments": 9603,
+  "segmentsWithWordBreakdown": 9586,
+  "byTranslationProvenance": {
+    "generated": 341,
+    "none": 1577,
+    "textbook": 6423,
+    "textbook_crossref": 1262
+  },
+  "byStatus": {
+    "extracted": 6423,
+    "needs_review": 1577,
+    "translated": 1603
+  }
+}

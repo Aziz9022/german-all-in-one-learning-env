@@ -1,0 +1,586 @@
+{
+  "chapterId": "03_9781118491409-intro",
+  "file": "03_9781118491409-intro.html",
+  "segments": [
+    {
+      "id": "03_9781118491409-intro#a2:seg-0001",
+      "german": "Viel Spaß!",
+      "contentType": "sentence",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a2",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:6",
+      "phoneticGuide": "feel shpahs!",
+      "textbookTranslation": "Have a lot of fun!",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Viel",
+          "baseForm": "viel",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "much, a lot",
+          "provenance": "24_9781118491409-bk03ch05.html"
+        },
+        {
+          "token": "Spaß",
+          "baseForm": "Spaß",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a3:seg-0002",
+      "german": "Conventions Used in This Book",
+      "contentType": "heading",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a3",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:7",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Conventions",
+          "baseForm": "Conventions",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Used",
+          "baseForm": "Used",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "This",
+          "baseForm": "This",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Book",
+          "baseForm": "Book",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a3:seg-0003",
+      "german": "sein",
+      "contentType": "word",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a3",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:21",
+      "phoneticGuide": null,
+      "textbookTranslation": "to be",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a3:seg-0004",
+      "german": "Es geht",
+      "contentType": "phrase",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a3",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:27",
+      "phoneticGuide": null,
+      "textbookTranslation": "ês geyt",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Es",
+          "baseForm": "es",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular neuter subject/object pronoun",
+          "meaning": "it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "geht",
+          "baseForm": "gehen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -t) of 'gehen'",
+          "meaning": "to go",
+          "provenance": "morphology+lexicon"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a4:seg-0005",
+      "german": "Willkommen!",
+      "contentType": "sentence",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a4",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:34",
+      "phoneticGuide": "vil- kom -en!",
+      "textbookTranslation": "Welcome!",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Willkommen",
+          "baseForm": "Willkommen",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a9:seg-0006",
+      "german": "Book IV: Building Detail and Precision in Your Communication",
+      "contentType": "heading",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a9",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:43",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Book",
+          "baseForm": "Book",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "IV",
+          "baseForm": "IV",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Building",
+          "baseForm": "Building",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Detail",
+          "baseForm": "Detail",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "and",
+          "baseForm": "and",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Precision",
+          "baseForm": "Precision",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Your",
+          "baseForm": "Your",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Communication",
+          "baseForm": "Communication",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a11:seg-0007",
+      "german": "Icons Used in This Book",
+      "contentType": "heading",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a11",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:47",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Icons",
+          "baseForm": "Icons",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Used",
+          "baseForm": "Used",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "This",
+          "baseForm": "This",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Book",
+          "baseForm": "Book",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a12:seg-0008",
+      "german": "mach eine Pause",
+      "contentType": "phrase",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a12",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": "mâH ayn -e pou -ze",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "mach",
+          "baseForm": "mach",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "eine",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — fem. nom./acc.)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Pause",
+          "baseForm": "Pause",
+          "article": "die",
+          "gender": "feminine",
+          "pos": "noun",
+          "grammarRole": "feminine noun (die Pause)",
+          "meaning": "intermission, break",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a12:seg-0009",
+      "german": "die",
+      "contentType": "word",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a12",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "the"
+    },
+    {
+      "id": "03_9781118491409-intro#a12:seg-0010",
+      "german": "Romantische Straße",
+      "contentType": "phrase",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a12",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": "dee ro- mân -tish-e shtrah -se",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Romantische",
+          "baseForm": "Romantische",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Straße",
+          "baseForm": "Straße",
+          "article": "die",
+          "gender": "feminine",
+          "pos": "noun",
+          "grammarRole": "feminine noun (die Straße)",
+          "meaning": "street",
+          "provenance": "07_9781118491409-bk01ch03.html"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "03_9781118491409-intro#a12:seg-0011",
+      "german": "auf Deutsch",
+      "contentType": "phrase",
+      "bookId": "front-matter",
+      "chapterId": "03_9781118491409-intro",
+      "sectionAnchor": "a12",
+      "sourceFile": "03_9781118491409-intro.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": "ouf doych",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "auf",
+          "baseForm": "auf",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (onto) or dat. (resting on top of)",
+          "meaning": "on / onto / at",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Deutsch",
+          "baseForm": "Deutsch",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "in German",
+          "provenance": "08_9781118491409-bk01ch04.html"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    }
+  ],
+  "rasterAssets": []
+}

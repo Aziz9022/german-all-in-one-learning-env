@@ -1,0 +1,5148 @@
+{
+  "chapterId": "33_9781118491409-bk04ch05",
+  "file": "33_9781118491409-bk04ch05.html",
+  "segments": [
+    {
+      "id": "33_9781118491409-bk04ch05#a1:seg-0001",
+      "german": "er ging",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a1",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:7",
+      "phoneticGuide": null,
+      "textbookTranslation": "he went",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "er",
+          "baseForm": "er",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular masculine subject pronoun (nominative)",
+          "meaning": "he / it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ging",
+          "baseForm": "ging",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a1:seg-0002",
+      "german": "wir mussten",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a1",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:7",
+      "phoneticGuide": null,
+      "textbookTranslation": "we had to",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "wir",
+          "baseForm": "wir",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person plural subject pronoun (nominative)",
+          "meaning": "we",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "mussten",
+          "baseForm": "mussten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a1:seg-0003",
+      "german": "ich sprach",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a1",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:7",
+      "phoneticGuide": null,
+      "textbookTranslation": "I spoke",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "sprach",
+          "baseForm": "sprach",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a2:seg-0004",
+      "german": "sein, haben,",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a2",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:16",
+      "phoneticGuide": null,
+      "textbookTranslation": "also called auxiliary or helping verbs",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a2:seg-0005",
+      "german": "ab-",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a2",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:17",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "ab-",
+          "baseForm": "ab-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a2:seg-0006",
+      "german": "mit-",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a2",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:17",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "mit-",
+          "baseForm": "mit-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a2:seg-0007",
+      "german": "abfahren",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a2",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:17",
+      "phoneticGuide": null,
+      "textbookTranslation": "to leave",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "abfahren",
+          "baseForm": "abfahren",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to depart (train)",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a2:seg-0008",
+      "german": "mitkommen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a2",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:17",
+      "phoneticGuide": null,
+      "textbookTranslation": "to come along",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "mitkommen",
+          "baseForm": "mitkommen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to come along",
+          "provenance": "33_9781118491409-bk04ch05.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a2:seg-0009",
+      "german": "haben",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a2",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:19",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to have"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a2:seg-0010",
+      "german": "sein,",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a2",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:19",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "his, its"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0011",
+      "german": "Forming regular (weak) verbs in simple past",
+      "contentType": "heading",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:20",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Forming",
+          "baseForm": "Forming",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "regular",
+          "baseForm": "regular",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "weak",
+          "baseForm": "weak",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "verbs",
+          "baseForm": "verbs",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "simple",
+          "baseForm": "simple",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "past",
+          "baseForm": "past",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0012",
+      "german": "wohnen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:21",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "wohnen",
+          "baseForm": "wohnen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb infinitive (to live, to reside) [aux: haben]",
+          "meaning": "to live, to reside",
+          "provenance": "Appendix A"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to live"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0013",
+      "german": "wohn-,",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:21",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "wohn-",
+          "baseForm": "wohn-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0014",
+      "german": "wohn-.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:21",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "wohn-",
+          "baseForm": "wohn-",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0015",
+      "german": "-en",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:23",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "-en",
+          "baseForm": "-en",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "I live, you live, he lives",
+          "provenance": "22_9781118491409-bk03ch03.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "I live, you live, he lives"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0016",
+      "german": "-te,",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:24",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-te",
+          "baseForm": "-te",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0017",
+      "german": "ich",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:25",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "I"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0018",
+      "german": "er/sie/es",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:25",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "er",
+          "baseForm": "er",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular masculine subject pronoun (nominative)",
+          "meaning": "he / it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "sie",
+          "baseForm": "sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person 'she' or 'they' (or capitalized 'Sie' = formal 'you')",
+          "meaning": "she / they / you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "es",
+          "baseForm": "es",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular neuter subject/object pronoun",
+          "meaning": "it",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "second-person singular familiar and third-person singular"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0019",
+      "german": "-te",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:25",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-te",
+          "baseForm": "-te",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0020",
+      "german": "st,",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:25",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "st",
+          "baseForm": "st",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0021",
+      "german": "-n, -t, -n,",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:25",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-n",
+          "baseForm": "-n",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "-t",
+          "baseForm": "-t",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "-n",
+          "baseForm": "-n",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0022",
+      "german": "-n.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:25",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-n",
+          "baseForm": "-n",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0023",
+      "german": "wohnen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:26",
+      "phoneticGuide": null,
+      "textbookTranslation": "to live",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "wohnen",
+          "baseForm": "wohnen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb infinitive (to live, to reside) [aux: haben]",
+          "meaning": "to live, to reside",
+          "provenance": "Appendix A"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0024",
+      "german": "-d",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-d",
+          "baseForm": "-d",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0025",
+      "german": "-t.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-t",
+          "baseForm": "-t",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0026",
+      "german": "-fn",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-fn",
+          "baseForm": "-fn",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0027",
+      "german": "-gn",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-gn",
+          "baseForm": "-gn",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0028",
+      "german": "-te",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-te",
+          "baseForm": "-te",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0029",
+      "german": "arbeiten",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": "to work",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "arbeiten",
+          "baseForm": "arbeiten",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb infinitive (to work) [aux: haben]",
+          "meaning": "to work",
+          "provenance": "Appendix A"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0030",
+      "german": "ich arbeit + e + te = ich arbeitete.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:28",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "arbeit",
+          "baseForm": "arbeit",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "e",
+          "baseForm": "e",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "te",
+          "baseForm": "te",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "would like to",
+          "provenance": "37_9781118491409-bapp01.html"
+        },
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "arbeitete",
+          "baseForm": "arbeiten",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -te) of 'arbeiten'",
+          "meaning": "to work",
+          "provenance": "morphology+lexicon"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0031",
+      "german": "Wir bezahlten die Rechnung.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:31",
+      "phoneticGuide": null,
+      "textbookTranslation": "We paid the bill.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wir",
+          "baseForm": "wir",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person plural subject pronoun (nominative)",
+          "meaning": "we",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "bezahlten",
+          "baseForm": "bezahlen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -ten) of 'bezahlen'",
+          "meaning": "to pay",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Rechnung",
+          "baseForm": "Rechnung",
+          "article": "die",
+          "gender": "feminine",
+          "pos": "noun",
+          "grammarRole": "feminine noun (die Rechnung)",
+          "meaning": "bill",
+          "provenance": "11_9781118491409-bk01ch07.html"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0032",
+      "german": "Wie lange dauerte die Reise?",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:32",
+      "phoneticGuide": null,
+      "textbookTranslation": "How long did the trip take?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wie",
+          "baseForm": "wie",
+          "article": null,
+          "gender": null,
+          "pos": "interrogative / adverb",
+          "grammarRole": "question word ('how') or comparison ('as / like')",
+          "meaning": "how / like / as",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "lange",
+          "baseForm": "lange",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "dauerte",
+          "baseForm": "dauern",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -te) of 'dauern'",
+          "meaning": "to last",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Reise",
+          "baseForm": "Reis",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun (inflected/plural)",
+          "grammarRole": "inflected/plural form of der Reis",
+          "meaning": "rice",
+          "provenance": "morphology+lexicon"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "W-Question: Question word ('wie') + conjugated verb (position 2) + subject",
+      "explanationNotes": [
+        "In German information questions, the question word comes first and the conjugated verb stays in position 2."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0033",
+      "german": "Gestern kaufte ich neue Winterstiefel.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:33",
+      "phoneticGuide": null,
+      "textbookTranslation": "Yesterday I bought new winter boots.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Gestern",
+          "baseForm": "gestern",
+          "article": null,
+          "gender": null,
+          "pos": "adverb",
+          "grammarRole": "time adverb",
+          "meaning": "yesterday",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "kaufte",
+          "baseForm": "kaufte",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "would buy",
+          "provenance": "35_9781118491409-bk04ch07.html"
+        },
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "neue",
+          "baseForm": "neue",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Winterstiefel",
+          "baseForm": "Winterstiefel",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a3:seg-0034",
+      "german": "Es regnete zwei Tage ohne Unterbrechung.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:34",
+      "phoneticGuide": null,
+      "textbookTranslation": "It rained for two days without stopping.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Es",
+          "baseForm": "es",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular neuter subject/object pronoun",
+          "meaning": "it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "regnete",
+          "baseForm": "regnen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -te) of 'regnen'",
+          "meaning": "to rain",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "zwei",
+          "baseForm": "zwei",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "two",
+          "provenance": "16_9781118491409-bk02ch04.html"
+        },
+        {
+          "token": "Tage",
+          "baseForm": "Tage",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "ohne",
+          "baseForm": "ohne",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "accusative preposition",
+          "meaning": "without",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Unterbrechung",
+          "baseForm": "Unterbrechung",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0035",
+      "german": "Forming irregular (strong) verbs in simple past",
+      "contentType": "heading",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:35",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Forming",
+          "baseForm": "Forming",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "irregular",
+          "baseForm": "irregular",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "strong",
+          "baseForm": "strong",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "verbs",
+          "baseForm": "verbs",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "simple",
+          "baseForm": "simple",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "past",
+          "baseForm": "past",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0036",
+      "german": "a;",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:36",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "a",
+          "baseForm": "a",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0037",
+      "german": "beginnen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:36",
+      "phoneticGuide": null,
+      "textbookTranslation": "to begin",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "beginnen",
+          "baseForm": "beginnen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to begin",
+          "provenance": "33_9781118491409-bk04ch05.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0038",
+      "german": "begann",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:36",
+      "phoneticGuide": null,
+      "textbookTranslation": "began",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "begann",
+          "baseForm": "begann",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "began",
+          "provenance": "33_9781118491409-bk04ch05.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0039",
+      "german": "ich",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:38",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "I"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0040",
+      "german": "er/sie/es",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:38",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "er",
+          "baseForm": "er",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular masculine subject pronoun (nominative)",
+          "meaning": "he / it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "sie",
+          "baseForm": "sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person 'she' or 'they' (or capitalized 'Sie' = formal 'you')",
+          "meaning": "she / they / you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "es",
+          "baseForm": "es",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular neuter subject/object pronoun",
+          "meaning": "it",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "second-person singular familiar and third-person singular"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0041",
+      "german": "du, wir, ihr, sie,",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:39",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "generated",
+      "wordBreakdown": [
+        {
+          "token": "du",
+          "baseForm": "du",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "2nd-person singular informal subject pronoun (nominative)",
+          "meaning": "you (informal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "wir",
+          "baseForm": "wir",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person plural subject pronoun (nominative)",
+          "meaning": "we",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ihr",
+          "baseForm": "ihr",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun / possessive",
+          "grammarRole": "2nd-person plural informal ('you all') OR 'her / their'",
+          "meaning": "you all / her / their",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "sie",
+          "baseForm": "sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person 'she' or 'they' (or capitalized 'Sie' = formal 'you')",
+          "meaning": "she / they / you (formal)",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": "you (informal) we you all she"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0042",
+      "german": "Sie,",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:39",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "she, her, they, them; you (form, sing/pl)"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0043",
+      "german": "-st,",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:39",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "-st",
+          "baseForm": "-st",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "see the previous section in this chapter on adjective endings",
+          "provenance": "24_9781118491409-bk03ch05.html"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "see the previous section in this chapter on adjective endings"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0044",
+      "german": "-en, -t, -en,",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:39",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-en",
+          "baseForm": "-en",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "I live, you live, he lives",
+          "provenance": "22_9781118491409-bk03ch03.html"
+        },
+        {
+          "token": "-t",
+          "baseForm": "-t",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "-en",
+          "baseForm": "-en",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "I live, you live, he lives",
+          "provenance": "22_9781118491409-bk03ch03.html"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0045",
+      "german": "-en.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:39",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "-en",
+          "baseForm": "-en",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "I live, you live, he lives",
+          "provenance": "22_9781118491409-bk03ch03.html"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": "I live, you live, he lives"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0046",
+      "german": "kommen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:42",
+      "phoneticGuide": null,
+      "textbookTranslation": "to come",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "kommen",
+          "baseForm": "kommen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb infinitive (to come) [aux: sein]",
+          "meaning": "to come",
+          "provenance": "Appendix A"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0047",
+      "german": "trinken",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:42",
+      "phoneticGuide": null,
+      "textbookTranslation": "to drink",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "trinken",
+          "baseForm": "trinken",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb infinitive (to drink) [aux: haben]",
+          "meaning": "to drink",
+          "provenance": "Appendix A"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0048",
+      "german": "er/sie/es",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:42",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "er",
+          "baseForm": "er",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular masculine subject pronoun (nominative)",
+          "meaning": "he / it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "sie",
+          "baseForm": "sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person 'she' or 'they' (or capitalized 'Sie' = formal 'you')",
+          "meaning": "she / they / you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "es",
+          "baseForm": "es",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular neuter subject/object pronoun",
+          "meaning": "it",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "second-person singular familiar and third-person singular"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0049",
+      "german": "Der Wolf lag tot in Großmutters Bett.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:46",
+      "phoneticGuide": null,
+      "textbookTranslation": "The wolf lay dead in grandmother’s bed.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Der",
+          "baseForm": "der",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc. nom., fem. dat./gen., or pl. gen.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Wolf",
+          "baseForm": "Wolf",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "lag",
+          "baseForm": "lag",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "tot",
+          "baseForm": "tot",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Großmutters",
+          "baseForm": "Großmutter",
+          "article": "die",
+          "gender": "feminine",
+          "pos": "noun (inflected/plural)",
+          "grammarRole": "inflected/plural form of die Großmutter",
+          "meaning": "grandmother",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "Bett",
+          "baseForm": "Bett",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun",
+          "grammarRole": "neuter noun (das Bett)",
+          "meaning": "bed",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0050",
+      "german": "Rotkäppchen und ihre Großmutter saßen im Wohnzimmer.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:47",
+      "phoneticGuide": null,
+      "textbookTranslation": "Little Red Riding Hood and her grandmother sat in the living room.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Rotkäppchen",
+          "baseForm": "Rotkäppchen",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "und",
+          "baseForm": "und",
+          "article": null,
+          "gender": null,
+          "pos": "conjunction",
+          "grammarRole": "coordinating conjunction (does not change V2 word order)",
+          "meaning": "and",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ihre",
+          "baseForm": "ihre",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Großmutter",
+          "baseForm": "Großmutter",
+          "article": "die",
+          "gender": "feminine",
+          "pos": "noun",
+          "grammarRole": "feminine noun (die Großmutter)",
+          "meaning": "grandmother",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "saßen",
+          "baseForm": "saßen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "im",
+          "baseForm": "in + dem",
+          "article": null,
+          "gender": null,
+          "pos": "preposition + article",
+          "grammarRole": "contraction of 'in + dem' (dative)",
+          "meaning": "in the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Wohnzimmer",
+          "baseForm": "Wohnzimmer",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun",
+          "grammarRole": "neuter noun (das Wohnzimmer)",
+          "meaning": "living room",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a4:seg-0051",
+      "german": "Sie aßen Kuchen und tranken Champagner.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:48",
+      "phoneticGuide": null,
+      "textbookTranslation": "They were eating cake and drinking champagne.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "aßen",
+          "baseForm": "aßen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Kuchen",
+          "baseForm": "Kuchen",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Kuchen)",
+          "meaning": "cake",
+          "provenance": "11_9781118491409-bk01ch07.html"
+        },
+        {
+          "token": "und",
+          "baseForm": "und",
+          "article": null,
+          "gender": null,
+          "pos": "conjunction",
+          "grammarRole": "coordinating conjunction (does not change V2 word order)",
+          "meaning": "and",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "tranken",
+          "baseForm": "tranken",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Champagner",
+          "baseForm": "Champagner",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "champagne",
+          "provenance": "05_9781118491409-bk01ch01.html"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0052",
+      "german": "Forming haben and sein in simple past",
+      "contentType": "heading",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:51",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Forming",
+          "baseForm": "Forming",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "and",
+          "baseForm": "and",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "simple",
+          "baseForm": "simple",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "past",
+          "baseForm": "past",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0053",
+      "german": "haben",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:52",
+      "phoneticGuide": null,
+      "textbookTranslation": "to have",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0054",
+      "german": "sein",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:52",
+      "phoneticGuide": null,
+      "textbookTranslation": "to be",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0055",
+      "german": "Haben",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:53",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "Haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to have"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0056",
+      "german": "sein",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:53",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "his, its"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0057",
+      "german": "haben",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:53",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to have"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0058",
+      "german": "sein.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:53",
+      "phoneticGuide": null,
+      "textbookTranslation": "See Book IV, Chapter 4 for more on the present perfect.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0059",
+      "german": "haben",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:54",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to have"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0060",
+      "german": "sein",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:54",
+      "phoneticGuide": null,
+      "textbookTranslation": "They also use the simple past of the modal verbs in conversation; check out the next section.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0061",
+      "german": "haben",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to have"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0062",
+      "german": "sein",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "his, its"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0063",
+      "german": "hatte",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "hatte",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "1st/3rd-sg. simple past of 'haben'",
+          "meaning": "had",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "the simple past tense"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0064",
+      "german": "war.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": "strong",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "war",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "1st/3rd-sg. simple past of 'sein' (to be)",
+          "meaning": "was",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0065",
+      "german": "ich",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "I"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0066",
+      "german": "er/sie/es",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:55",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "er",
+          "baseForm": "er",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular masculine subject pronoun (nominative)",
+          "meaning": "he / it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "sie",
+          "baseForm": "sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person 'she' or 'they' (or capitalized 'Sie' = formal 'you')",
+          "meaning": "she / they / you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "es",
+          "baseForm": "es",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular neuter subject/object pronoun",
+          "meaning": "it",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "second-person singular familiar and third-person singular"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0067",
+      "german": "sein",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:58",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "sein",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive / verb",
+          "grammarRole": "possessive ('his/its') OR infinitive verb 'to be'",
+          "meaning": "his / its / to be",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "his, its"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0068",
+      "german": "haben",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:58",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to have"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0069",
+      "german": "Wie war der Film?",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:59",
+      "phoneticGuide": null,
+      "textbookTranslation": "How was the film?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wie",
+          "baseForm": "wie",
+          "article": null,
+          "gender": null,
+          "pos": "interrogative / adverb",
+          "grammarRole": "question word ('how') or comparison ('as / like')",
+          "meaning": "how / like / as",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "war",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "1st/3rd-sg. simple past of 'sein' (to be)",
+          "meaning": "was",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "der",
+          "baseForm": "der",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc. nom., fem. dat./gen., or pl. gen.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Film",
+          "baseForm": "Film",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Film)",
+          "meaning": "movie",
+          "provenance": "14_9781118491409-bk02ch02.html"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "W-Question: Question word ('wie') + conjugated verb (position 2) + subject",
+      "explanationNotes": [
+        "In German information questions, the question word comes first and the conjugated verb stays in position 2."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0070",
+      "german": "Er war nichts Besonderes.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:60",
+      "phoneticGuide": null,
+      "textbookTranslation": "It was nothing special.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Er",
+          "baseForm": "er",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular masculine subject pronoun (nominative)",
+          "meaning": "he / it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "war",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "1st/3rd-sg. simple past of 'sein' (to be)",
+          "meaning": "was",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "nichts",
+          "baseForm": "nichts",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Besonderes",
+          "baseForm": "Besonderes",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0071",
+      "german": "Wo warst du heute Vormittag?",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:61",
+      "phoneticGuide": null,
+      "textbookTranslation": "Where were you this morning?",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Wo",
+          "baseForm": "wo",
+          "article": null,
+          "gender": null,
+          "pos": "interrogative",
+          "grammarRole": "question word ('where' — static location)",
+          "meaning": "where",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "warst",
+          "baseForm": "Waren",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -st) of 'Waren'",
+          "meaning": "goods",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "du",
+          "baseForm": "du",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "2nd-person singular informal subject pronoun (nominative)",
+          "meaning": "you (informal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "heute",
+          "baseForm": "heute",
+          "article": null,
+          "gender": null,
+          "pos": "adverb",
+          "grammarRole": "time adverb",
+          "meaning": "today",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Vormittag",
+          "baseForm": "Vormittag",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Vormittag)",
+          "meaning": "morning; 9:00 a.m. to noon",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        }
+      ],
+      "grammarRefs": [
+        "questions"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "W-Question: Question word ('wo') + conjugated verb (position 2) + subject",
+      "explanationNotes": [
+        "In German information questions, the question word comes first and the conjugated verb stays in position 2."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0072",
+      "german": "Ich hatte einen Termin beim Zahnarzt.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:62",
+      "phoneticGuide": null,
+      "textbookTranslation": "I had an appointment at the dentist.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "hatte",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "1st/3rd-sg. simple past of 'haben'",
+          "meaning": "had",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "einen",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — masc. accusative direct object)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Termin",
+          "baseForm": "Termin",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Termin)",
+          "meaning": "appointment",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "beim",
+          "baseForm": "bei + dem",
+          "article": null,
+          "gender": null,
+          "pos": "preposition + article",
+          "grammarRole": "contraction of dative 'bei + dem'",
+          "meaning": "at the / while",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Zahnarzt",
+          "baseForm": "Zahnarzt",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Zahnarzt)",
+          "meaning": "dentist",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "accusative",
+        "dative"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Accusative case marks the direct object (e.g., masculine 'der/ein' changes to 'den/einen').",
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0073",
+      "german": "Letzte Woche hatten meine Frau und ich eine schwere Erkältung.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:63",
+      "phoneticGuide": null,
+      "textbookTranslation": "Last week, my wife and I had a bad cold.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Letzte",
+          "baseForm": "letzte",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "last",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "Woche",
+          "baseForm": "Woche",
+          "article": "die",
+          "gender": "feminine",
+          "pos": "noun",
+          "grammarRole": "feminine noun (die Woche)",
+          "meaning": "dee woH -e",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "hatten",
+          "baseForm": "hatten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "meine",
+          "baseForm": "mein",
+          "article": null,
+          "gender": null,
+          "pos": "possessive",
+          "grammarRole": "possessive determiner ('my' — fem. or plural)",
+          "meaning": "my",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Frau",
+          "baseForm": "Frau",
+          "article": "die",
+          "gender": "feminine",
+          "pos": "noun",
+          "grammarRole": "feminine noun (die Frau)",
+          "meaning": "woman, wife",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "und",
+          "baseForm": "und",
+          "article": null,
+          "gender": null,
+          "pos": "conjunction",
+          "grammarRole": "coordinating conjunction (does not change V2 word order)",
+          "meaning": "and",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "eine",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — fem. nom./acc.)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "schwere",
+          "baseForm": "schwere",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Erkältung",
+          "baseForm": "Erkältung",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "a cold",
+          "provenance": "18_9781118491409-bk02ch06.html"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0074",
+      "german": "Maximilian war zwei Wochen in Norwegen.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:64",
+      "phoneticGuide": null,
+      "textbookTranslation": "Maximilian was in Norway for two weeks.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Maximilian",
+          "baseForm": "Maximilian",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "war",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "1st/3rd-sg. simple past of 'sein' (to be)",
+          "meaning": "was",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "zwei",
+          "baseForm": "zwei",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "two",
+          "provenance": "16_9781118491409-bk02ch04.html"
+        },
+        {
+          "token": "Wochen",
+          "baseForm": "Woche",
+          "article": "die",
+          "gender": "feminine",
+          "pos": "noun (inflected/plural)",
+          "grammarRole": "inflected/plural form of die Woche",
+          "meaning": "dee woH -e",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Norwegen",
+          "baseForm": "Norwegen",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0075",
+      "german": "Er hatte viel Glück mit dem Wetter. Es war sonnig und warm.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:65",
+      "phoneticGuide": null,
+      "textbookTranslation": "He was very lucky with the weather. It was sunny and warm.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Er",
+          "baseForm": "er",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular masculine subject pronoun (nominative)",
+          "meaning": "he / it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "hatte",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "1st/3rd-sg. simple past of 'haben'",
+          "meaning": "had",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "viel",
+          "baseForm": "viel",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "much, a lot",
+          "provenance": "24_9781118491409-bk03ch05.html"
+        },
+        {
+          "token": "Glück",
+          "baseForm": "Glück",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "mit",
+          "baseForm": "mit",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "dative preposition (always triggers dative case)",
+          "meaning": "with",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "dem",
+          "baseForm": "der/das",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc./neuter dative: 'to/for the')",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Wetter",
+          "baseForm": "Wetter",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun",
+          "grammarRole": "neuter noun (das Wetter)",
+          "meaning": "weather",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "Es",
+          "baseForm": "es",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular neuter subject/object pronoun",
+          "meaning": "it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "war",
+          "baseForm": "sein",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "1st/3rd-sg. simple past of 'sein' (to be)",
+          "meaning": "was",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "sonnig",
+          "baseForm": "sonnig",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "sunny",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "und",
+          "baseForm": "und",
+          "article": null,
+          "gender": null,
+          "pos": "conjunction",
+          "grammarRole": "coordinating conjunction (does not change V2 word order)",
+          "meaning": "and",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "warm",
+          "baseForm": "warm",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "warm",
+          "provenance": "07_9781118491409-bk01ch03.html"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "dative"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a5:seg-0076",
+      "german": "Glück haben",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:65",
+      "phoneticGuide": null,
+      "textbookTranslation": "to be lucky",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Glück",
+          "baseForm": "Glück",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "haben",
+          "baseForm": "haben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "infinitive / plural / formal present of 'haben'",
+          "meaning": "to have / have",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0077",
+      "german": "Forming modals in simple past",
+      "contentType": "heading",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:66",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "Forming",
+          "baseForm": "Forming",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "modals",
+          "baseForm": "modals",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "in",
+          "baseForm": "in",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (into) or dat. (inside)",
+          "meaning": "in / into",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "simple",
+          "baseForm": "simple",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "past",
+          "baseForm": "past",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0078",
+      "german": "dürfen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": "to be allowed to",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "dürfen",
+          "baseForm": "dürfen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'dürfen'",
+          "meaning": "may / are allowed to",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0079",
+      "german": "können",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": "can, to be able to",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "können",
+          "baseForm": "können",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'können'",
+          "meaning": "can / to be able to",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0080",
+      "german": "mögen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": "to like",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "mögen",
+          "baseForm": "mögen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb infinitive (to like [to], to want to) [aux: haben]",
+          "meaning": "to like [to], to want to",
+          "provenance": "Appendix A"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0081",
+      "german": "müssen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": "to have to, must",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "müssen",
+          "baseForm": "müssen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'müssen'",
+          "meaning": "must / have to",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0082",
+      "german": "sollen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": "to be supposed to, should",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "sollen",
+          "baseForm": "sollen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'sollen'",
+          "meaning": "should / supposed to",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0083",
+      "german": "wollen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": "to want to",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "wollen",
+          "baseForm": "wollen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'wollen'",
+          "meaning": "want to",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0084",
+      "german": "möchten",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": "would like to",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "möchten",
+          "baseForm": "mögen",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "plural/formal polite form ('would like')",
+          "meaning": "would like",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0085",
+      "german": "mögen",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:67",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "mögen",
+          "baseForm": "mögen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb infinitive (to like [to], to want to) [aux: haben]",
+          "meaning": "to like [to], to want to",
+          "provenance": "Appendix A"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to like"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0086",
+      "german": "-te",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:70",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-te",
+          "baseForm": "-te",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0087",
+      "german": "st,",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:70",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "st",
+          "baseForm": "st",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0088",
+      "german": "-n, -t, -n,",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:70",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-n",
+          "baseForm": "-n",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "-t",
+          "baseForm": "-t",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "-n",
+          "baseForm": "-n",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0089",
+      "german": "-n.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:70",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-n",
+          "baseForm": "-n",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0090",
+      "german": "können",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:73",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "textbook_crossref",
+      "wordBreakdown": [
+        {
+          "token": "können",
+          "baseForm": "können",
+          "article": null,
+          "gender": null,
+          "pos": "modal verb",
+          "grammarRole": "infinitive / plural / formal present of 'können'",
+          "meaning": "can / to be able to",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "translated",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": "to be able to or can"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0091",
+      "german": "-te",
+      "contentType": "word",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:73",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "-te",
+          "baseForm": "-te",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": null,
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0092",
+      "german": "Eine solche Überraschung wollten wir nicht.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:76",
+      "phoneticGuide": null,
+      "textbookTranslation": "We didn’t want a surprise like that .",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Eine",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — fem. nom./acc.)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "solche",
+          "baseForm": "solche",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Überraschung",
+          "baseForm": "Überraschung",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "a surprise",
+          "provenance": "40_9781118491409-bapp04.html"
+        },
+        {
+          "token": "wollten",
+          "baseForm": "wollen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "conjugated form (ending -ten) of 'wollen'",
+          "meaning": "see the earlier section “ What Would You Like? Möchten, the Preference Verb ”",
+          "provenance": "morphology+lexicon"
+        },
+        {
+          "token": "wir",
+          "baseForm": "wir",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person plural subject pronoun (nominative)",
+          "meaning": "we",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "nicht",
+          "baseForm": "nicht",
+          "article": null,
+          "gender": null,
+          "pos": "adverb / negation",
+          "grammarRole": "negates verbs, adjectives, or whole clauses",
+          "meaning": "not",
+          "provenance": "grammar_core"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "negation"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Negation uses 'kein-' before nouns without 'the', and 'nicht' for verbs, adjectives, or whole statements."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0093",
+      "german": "Er mochte sie gern.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:77",
+      "phoneticGuide": null,
+      "textbookTranslation": "He liked her a lot.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Er",
+          "baseForm": "er",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person singular masculine subject pronoun (nominative)",
+          "meaning": "he / it",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "mochte",
+          "baseForm": "mochte",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "sie",
+          "baseForm": "sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "3rd-person 'she' or 'they' (or capitalized 'Sie' = formal 'you')",
+          "meaning": "she / they / you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "gern",
+          "baseForm": "gern",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "gladly",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0094",
+      "german": "Ich musste schnell nach Hause.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:78",
+      "phoneticGuide": null,
+      "textbookTranslation": "I had to go home quickly.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "musste",
+          "baseForm": "musste",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "schnell",
+          "baseForm": "schnell",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "quickly",
+          "provenance": "20_9781118491409-bk03ch01.html"
+        },
+        {
+          "token": "nach",
+          "baseForm": "nach",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "dative preposition ('to' cities/countries, 'after')",
+          "meaning": "after / to",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Hause",
+          "baseForm": "Haus",
+          "article": "das",
+          "gender": "neuter",
+          "pos": "noun (inflected/plural)",
+          "grammarRole": "inflected/plural form of das Haus",
+          "meaning": "the house",
+          "provenance": "morphology+lexicon"
+        }
+      ],
+      "grammarRefs": [
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "'musste' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0095",
+      "german": "Im Winter mochte ich nicht so früh aufstehen.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:80",
+      "phoneticGuide": null,
+      "textbookTranslation": "In the winter, I didn’t like to get up so early.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Im",
+          "baseForm": "in + dem",
+          "article": null,
+          "gender": null,
+          "pos": "preposition + article",
+          "grammarRole": "contraction of 'in + dem' (dative)",
+          "meaning": "in the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Winter",
+          "baseForm": "Winter",
+          "article": "der",
+          "gender": "masculine",
+          "pos": "noun",
+          "grammarRole": "masculine noun (der Winter)",
+          "meaning": "the winter",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "mochte",
+          "baseForm": "mochte",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "nicht",
+          "baseForm": "nicht",
+          "article": null,
+          "gender": null,
+          "pos": "adverb / negation",
+          "grammarRole": "negates verbs, adjectives, or whole clauses",
+          "meaning": "not",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "so",
+          "baseForm": "so",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "such, thus, so, as; as . . . as",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "früh",
+          "baseForm": "früh",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "early",
+          "provenance": "Appendix B"
+        },
+        {
+          "token": "aufstehen",
+          "baseForm": "aufstehen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to get up",
+          "provenance": "Appendix B"
+        }
+      ],
+      "grammarRefs": [
+        "negation"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Negation uses 'kein-' before nouns without 'the', and 'nicht' for verbs, adjectives, or whole statements."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0096",
+      "german": "Ich musste mich beeilen.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:81",
+      "phoneticGuide": null,
+      "textbookTranslation": "I had to hurry up.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "musste",
+          "baseForm": "musste",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "mich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "accusative / reflexive object pronoun ('me / myself')",
+          "meaning": "me",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "beeilen",
+          "baseForm": "beeilen",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "accusative",
+        "modal-verbs",
+        "reflexive-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "Accusative case marks the direct object (e.g., masculine 'der/ein' changes to 'den/einen').",
+        "'musste' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0097",
+      "german": "Vor dem Spiel durften die Fussballfans Unterschriften sammeln.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:82",
+      "phoneticGuide": null,
+      "textbookTranslation": "Before the game, the soccer fans were allowed to collect signatures.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Vor",
+          "baseForm": "vor",
+          "article": null,
+          "gender": null,
+          "pos": "two-way preposition",
+          "grammarRole": "acc. (in front of, motion) or dat. (in front of / ago)",
+          "meaning": "in front of / before / ago",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "dem",
+          "baseForm": "der/das",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc./neuter dative: 'to/for the')",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Spiel",
+          "baseForm": "Spiel",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "durften",
+          "baseForm": "durften",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "die",
+          "baseForm": "die",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — fem. nom./acc. or plural nom./acc.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Fussballfans",
+          "baseForm": "Fussballfans",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Unterschriften",
+          "baseForm": "Unterschriften",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "sammeln",
+          "baseForm": "sammeln",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "dative"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Dative case marks the indirect object ('to/for whom') or follows dative prepositions."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0098",
+      "german": "Sie konnte jeden Tag zehn Kilometer joggen.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:83",
+      "phoneticGuide": null,
+      "textbookTranslation": "She could jog ten kilometers every day.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Sie",
+          "baseForm": "Sie",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "formal 'you' (singular or plural; always capitalized)",
+          "meaning": "you (formal)",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "konnte",
+          "baseForm": "konnte",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "jeden",
+          "baseForm": "jeden",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Tag",
+          "baseForm": "Tag",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "day",
+          "provenance": "05_9781118491409-bk01ch01.html"
+        },
+        {
+          "token": "zehn",
+          "baseForm": "zehn",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Kilometer",
+          "baseForm": "Kilometer",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "kilometers",
+          "provenance": "06_9781118491409-bk01ch02.html"
+        },
+        {
+          "token": "joggen",
+          "baseForm": "joggen",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to jog",
+          "provenance": "05_9781118491409-bk01ch01.html"
+        }
+      ],
+      "grammarRefs": [
+        "word-order"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a6:seg-0099",
+      "german": "Ich musste gestern länger bei der Arbeit bleiben.",
+      "contentType": "sentence",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:84",
+      "phoneticGuide": null,
+      "textbookTranslation": "I had to stay at work later yesterday.",
+      "translationProvenance": "textbook",
+      "wordBreakdown": [
+        {
+          "token": "Ich",
+          "baseForm": "ich",
+          "article": null,
+          "gender": null,
+          "pos": "pronoun",
+          "grammarRole": "1st-person singular subject pronoun (nominative)",
+          "meaning": "I",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "musste",
+          "baseForm": "musste",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "gestern",
+          "baseForm": "gestern",
+          "article": null,
+          "gender": null,
+          "pos": "adverb",
+          "grammarRole": "time adverb",
+          "meaning": "yesterday",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "länger",
+          "baseForm": "länger",
+          "article": null,
+          "gender": null,
+          "pos": "vocabulary",
+          "grammarRole": "vocabulary",
+          "meaning": "longer",
+          "provenance": "34_9781118491409-bk04ch06.html"
+        },
+        {
+          "token": "bei",
+          "baseForm": "bei",
+          "article": null,
+          "gender": null,
+          "pos": "preposition",
+          "grammarRole": "dative preposition ('at / near / with')",
+          "meaning": "at / with / near",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "der",
+          "baseForm": "der",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "definite article ('the' — masc. nom., fem. dat./gen., or pl. gen.)",
+          "meaning": "the",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "Arbeit",
+          "baseForm": "Arbeit",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "bleiben",
+          "baseForm": "bleiben",
+          "article": null,
+          "gender": null,
+          "pos": "verb",
+          "grammarRole": "verb",
+          "meaning": "to stay, to remain",
+          "provenance": "21_9781118491409-bk03ch02.html"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "modal-verbs"
+      ],
+      "status": "extracted",
+      "needsReview": false,
+      "structurePattern": "Modal bracket: Subject + modal verb (pos. 2) + ... + main verb infinitive (end)",
+      "explanationNotes": [
+        "'musste' is a modal helper verb in position 2; the main action verb moves to the end in its base (infinitive) form."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a7:seg-0100",
+      "german": "einen rosaroten Elefant",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a7",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:86",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "einen",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — masc. accusative direct object)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "rosaroten",
+          "baseForm": "rosaroten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Elefant",
+          "baseForm": "Elefant",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "accusative"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Accusative case marks the direct object (e.g., masculine 'der/ein' changes to 'den/einen')."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a7:seg-0101",
+      "german": "einen rosaroten Elefant",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a7",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:87",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "einen",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — masc. accusative direct object)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "rosaroten",
+          "baseForm": "rosaroten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Elefant",
+          "baseForm": "Elefant",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "accusative"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Accusative case marks the direct object (e.g., masculine 'der/ein' changes to 'den/einen')."
+      ],
+      "appTranslation": null
+    },
+    {
+      "id": "33_9781118491409-bk04ch05#a7:seg-0102",
+      "german": "einen rosaroten Elefant",
+      "contentType": "phrase",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a7",
+      "sourceFile": "33_9781118491409-bk04ch05.html",
+      "sourceLocation": "block:88",
+      "phoneticGuide": null,
+      "textbookTranslation": null,
+      "translationProvenance": "none",
+      "wordBreakdown": [
+        {
+          "token": "einen",
+          "baseForm": "ein",
+          "article": null,
+          "gender": null,
+          "pos": "article",
+          "grammarRole": "indefinite article ('a/an' — masc. accusative direct object)",
+          "meaning": "a / an",
+          "provenance": "grammar_core"
+        },
+        {
+          "token": "rosaroten",
+          "baseForm": "rosaroten",
+          "article": null,
+          "gender": null,
+          "pos": "unknown",
+          "grammarRole": "unmatched token (needs review)",
+          "meaning": null,
+          "provenance": "none"
+        },
+        {
+          "token": "Elefant",
+          "baseForm": "Elefant",
+          "article": null,
+          "gender": null,
+          "pos": "noun",
+          "grammarRole": "capitalized noun (check textbook context)",
+          "meaning": null,
+          "provenance": "none"
+        }
+      ],
+      "grammarRefs": [
+        "articles-and-gender",
+        "accusative"
+      ],
+      "status": "needs_review",
+      "needsReview": true,
+      "structurePattern": "Standard statement (V2: Subject/Topic + conjugated verb in position 2)",
+      "explanationNotes": [
+        "Accusative case marks the direct object (e.g., masculine 'der/ein' changes to 'den/einen')."
+      ],
+      "appTranslation": null
+    }
+  ],
+  "rasterAssets": [
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-tb040501.png",
+      "fileName": "9781118491409-tb040501.png",
+      "src": "/book-assets/images/9781118491409-tb040501.png",
+      "kind": "table",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a2",
+      "width": 504,
+      "height": 475,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-un040501.png",
+      "fileName": "9781118491409-un040501.png",
+      "src": "/book-assets/images/9781118491409-un040501.png",
+      "kind": "chalkboard_or_figure",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "width": 504,
+      "height": 142,
+      "alt": "9781118491409-un040501.png",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-un040502.png",
+      "fileName": "9781118491409-un040502.png",
+      "src": "/book-assets/images/9781118491409-un040502.png",
+      "kind": "chalkboard_or_figure",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a3",
+      "width": 504,
+      "height": 142,
+      "alt": "9781118491409-un040502.png",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-un040503.png",
+      "fileName": "9781118491409-un040503.png",
+      "src": "/book-assets/images/9781118491409-un040503.png",
+      "kind": "chalkboard_or_figure",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "width": 504,
+      "height": 142,
+      "alt": "9781118491409-un040503.png",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-tb040502.png",
+      "fileName": "9781118491409-tb040502.png",
+      "src": "/book-assets/images/9781118491409-tb040502.png",
+      "kind": "table",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "width": 504,
+      "height": 394,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-tb040503.png",
+      "fileName": "9781118491409-tb040503.png",
+      "src": "/book-assets/images/9781118491409-tb040503.png",
+      "kind": "table",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a4",
+      "width": 504,
+      "height": 388,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-un040504.png",
+      "fileName": "9781118491409-un040504.png",
+      "src": "/book-assets/images/9781118491409-un040504.png",
+      "kind": "chalkboard_or_figure",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "width": 504,
+      "height": 142,
+      "alt": "9781118491409-un040504.png",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-un040505.png",
+      "fileName": "9781118491409-un040505.png",
+      "src": "/book-assets/images/9781118491409-un040505.png",
+      "kind": "chalkboard_or_figure",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a5",
+      "width": 504,
+      "height": 142,
+      "alt": "9781118491409-un040505.png",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-tb040504.png",
+      "fileName": "9781118491409-tb040504.png",
+      "src": "/book-assets/images/9781118491409-tb040504.png",
+      "kind": "table",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "width": 504,
+      "height": 207,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-un040506.png",
+      "fileName": "9781118491409-un040506.png",
+      "src": "/book-assets/images/9781118491409-un040506.png",
+      "kind": "chalkboard_or_figure",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a6",
+      "width": 504,
+      "height": 158,
+      "alt": "9781118491409-un040506.png",
+      "transcriptionStatus": "pending"
+    },
+    {
+      "id": "33_9781118491409-bk04ch05:9781118491409-tb040505.png",
+      "fileName": "9781118491409-tb040505.png",
+      "src": "/book-assets/images/9781118491409-tb040505.png",
+      "kind": "table",
+      "bookId": "28_9781118491409-pp04",
+      "chapterId": "33_9781118491409-bk04ch05",
+      "sectionAnchor": "a7",
+      "width": 580,
+      "height": 716,
+      "alt": "name of table",
+      "transcriptionStatus": "pending"
+    }
+  ]
+}

@@ -40,9 +40,13 @@
   - Verified `npm run build` (`tsc -b && vite build`) and `npm run audit` (`0` structural defects across all `42` chapters).
   - Ran full desktop (`1440x900`) and mobile (`390x844`) end-to-end browser QA across reading, themes/typography, distraction-free focus, contextual breakdowns, Grammar/Verbs/Dictionary references, TTS dialogue audio, inline practice exercises, vocabulary SRS, and local storage backup/restore.
   - Caught and fixed mobile right-drawer squeezing (`ContextualPanel`, `VocabularyDrawer`, and `NotesDrawer` now open as full-screen `fixed inset-0 z-40` sheets on `< 768px` and auto-close on mobile source navigation, while preserving side-by-side split-pane layout on `md:` and desktop viewports).
+- **Phase 10 — Private Multi-Device & Mobile GitHub Setup:**
+  - Enabled LAN-accessible `vite --host` / `vite preview --host` in `package.json` and `vite.config.ts` so mobile phones on the same Wi-Fi can open the reader immediately.
+  - Updated `.gitignore` for private personal sync (including `5fzmlxy5*` and `local-book-data/` while keeping `node_modules/`, `dist/`, and `_tmp_*` excluded) and added `README.md` with setup, mobile LAN, and JSON backup transfer instructions.
+  - Created private GitHub repository and pushed full workspace cleanly.
 
 ## Current Task
-- All core learning, audio, persistence, audit, and desktop/mobile checks complete (`Phase 10` GitHub repository setup awaits explicit user request/approval).
+- Ready for multi-computer clone and mobile LAN learning.
 
 ## Pending Tasks
 - **Phase 3:** Full deterministic content extraction pipeline + processing manifest + `-tb`/`-un` PNG transcription plan.

@@ -1,0 +1,16 @@
+{
+  "id": "42_9781118491409-cheat",
+  "file": "42_9781118491409-cheat.xhtml",
+  "bookId": "back-matter",
+  "chapterLabel": "",
+  "title": "Cheat Sheet",
+  "sections": [],
+  "searchableSections": [
+    {
+      "anchor": "a1",
+      "title": "Cheat Sheet",
+      "text": "To access the cheat sheet specifically for this book, go to www.dummies.com/cheatsheet/germanaio . Find out \"HOW\" at Dummies.com"
+    }
+  ],
+  "html": "\n<p class=\"copyright-text1\"><img alt=\"IFC_top\" class=\"calibre15\" data-img-kind=\"figure\" loading=\"lazy\" src=\"/book-assets/images/IFC_top.png\"/></p>\n<p class=\"heading\" id=\"a1\">To access the cheat sheet specifically for this book, go to <a class=\"calibre3\" href=\"http://www.dummies.com/cheatsheet/germanaio\" rel=\"noopener noreferrer\" target=\"_blank\">www.dummies.com/cheatsheet/germanaio</a>.</p>\n<p class=\"copyright-text1\"><img alt=\"IFC_bottom\" class=\"calibre15\" data-img-kind=\"figure\" loading=\"lazy\" src=\"/book-assets/images/IFC_bottom.png\"/></p>\n<p class=\"heading\" id=\"a2\">Find out \"HOW\" at <a class=\"calibre3\" href=\"http://www.dummies.com\" rel=\"noopener noreferrer\" target=\"_blank\">Dummies.com</a></p>\n"
+}
